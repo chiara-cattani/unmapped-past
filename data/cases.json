@@ -767,19 +767,24 @@
      "q": "Which place has an Evangelische Kapel at number 26?",
      "options": [
       {
-       "name": "Hoorn, Eikstraat (West-Friesland)",
+       "name": "Menen, Belgium",
        "verdict": "possible",
-       "why": "A 1934 newspaper item uses exactly 'Evangelische Kapel' for a building there and mentions a fence breaking beside it; the card has a plank fence at right. Weak match so far: no photo compared, no number 26 found."
+       "why": "A 1924 newspaper item reports a newly built Evangelische Kapel there. No address or photo found yet."
+      },
+      {
+       "name": "Hoorn, Eikstraat (West-Friesland)",
+       "verdict": "eliminated",
+       "why": "The Eikstraat building is the 1933-34 expressionist Eikstraatkerk at number 1: no pointed bays."
       },
       {
        "name": "Epe, Gelderland (1931)",
-       "verdict": "possible",
-       "why": "A newspaper item of 1931 mentions an Evangelische Kapel with an evangelist. No photo compared."
+       "verdict": "eliminated",
+       "why": "The chapels at Enkweg 2 (1881, 1923) have the wrong shape and number."
       },
       {
        "name": "Westerlee, Groningen (1937) or Groningen city (1925)",
        "verdict": "possible",
-       "why": "Newspaper uses of the same words. No photo compared."
+       "why": "Newspaper uses of the same words. No photo compared. The buildings could not be located yet."
       },
       {
        "name": "Stuifzand 'Bethel'",
@@ -795,6 +800,11 @@
        "name": "Antwerp, Bexstraat 13",
        "verdict": "eliminated",
        "why": "A neo-Romanesque church: wrong style."
+      },
+      {
+       "name": "Ter Apel, Viaductstraat 110",
+       "verdict": "eliminated",
+       "why": "A plastered hall with a spire."
       }
      ]
     }
@@ -834,7 +844,8 @@
    ],
    "hints": [
     "Church-service notices in old newspapers often list a chapel with its street number: search them for the exact wording.",
-    "Anyone who knows Dutch or Flemish evangelisation chapels of the 1920s-30s: a flat-topped brick facade with three pointed recesses and a stone cross on top."
+    "Anyone who knows Dutch or Flemish evangelisation chapels of the 1920s-30s: a flat-topped brick facade with three pointed recesses and a stone cross on top.",
+    "Belgian Evangelische Kapel buildings of the 1920s (Menen and other Flemish towns) are the next place to look."
    ],
    "evidence": [
     {
@@ -862,6 +873,10 @@
     {
      "date": "2026-12-18",
      "text": "Third pass: the public newspaper search interface can be queried by script. Four places use the exact words 'Evangelische Kapel' (Hoorn, Epe, Westerlee, Groningen). Hoorn's Eikstraat is the strongest, though weakly. Next: find a photo of each and check for number 26, three pointed bays and a cross."
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Fourth pass: Hoorn, Epe and Ter Apel compared and rejected; newspaper searches combining the chapel name with number 26 found nothing. New weak lead: a chapel newly built in Menen (Belgium) in 1924."
     }
    ]
   },
@@ -942,7 +957,8 @@
     "Harbour cards from Gorinchem, Rotterdam and Katwijk (bridge types do not match, as described).",
     "Guessing a place from the boats.",
     "Harlingen Oosterbrug: an iron lift bridge.",
-    "Gorinchem Lingehaven and Bussum harbour: town buildings stand behind, unlike the card."
+    "Gorinchem Lingehaven and Bussum harbour: town buildings stand behind, unlike the card.",
+    "Zoutkamp, Elburg, Middelharnis, Zierikzee: Commons views show bascule bridges, modern scenes or no bridge in frame."
    ],
    "open": [
     "Which harbour and which bridge? Dutch, Belgian or German?",
@@ -970,6 +986,10 @@
     {
      "date": "2026-12-18",
      "text": "Third pass by a fresh search agent: see the rejected list; no new candidate."
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Fourth pass: more towns compared picture to picture and rejected (see Ruled Out). Still no candidate."
     }
    ]
   },
@@ -1061,10 +1081,12 @@
     "A wooden Vecht bridge at Dalfsen: wrong region, no visual match.",
     "Applying the sibling photo's Duivendrecht answer to this photo: different scene.",
     "Hasselt: wrong era.",
-    "Bocholt Aa bridge: concrete, 1925-26."
+    "Bocholt Aa bridge: concrete, 1925-26.",
+    "Breukelen (bascule and a stone-arched bridge) and Loenen (single-span timber footbridge) on the Vecht."
    ],
    "open": [
-    "Which river or canal, and which town? Which bridge?"
+    "Which river or canal, and which town? Which bridge?",
+    "Not yet compared: Maarssen, Nigtevecht, Ouderkerk aan de Amstel, Brummen, Zutphen."
    ],
    "hints": [
     "Local-history groups along the Amstel, Gein, Angstel and Vecht: does a three-span bridge on stone piers with this railing ring a bell?",
@@ -1088,6 +1110,10 @@
     {
      "date": "2026-12-18",
      "text": "Third pass by a fresh search agent: see the rejected list; no new candidate."
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Fourth pass: more towns compared picture to picture and rejected (see Ruled Out). Still no candidate."
     }
    ]
   },
