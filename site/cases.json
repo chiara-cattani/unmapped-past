@@ -2070,13 +2070,7 @@
     "group": "Old newspapers and texts",
     "name": "Delpher",
     "url": "https://www.delpher.nl",
-    "what": "Dutch newspapers, books and magazines 1618-1995, full text."
-   },
-   {
-    "group": "Old newspapers and texts",
-    "name": "Delpher SRU search interface",
-    "url": "https://jsru.kb.nl/sru/sru",
-    "what": "The same newspapers, searchable by script at low volume."
+    "what": "Dutch newspapers, books and magazines 1618-1995, full text. Use it in a normal browser: its search services are not open to scripts or bots."
    },
    {
     "group": "Old newspapers and texts",
