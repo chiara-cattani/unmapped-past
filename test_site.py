@@ -1,0 +1,148 @@
+import hashlib
+import json
+import re
+import tempfile
+import unittest
+from pathlib import Path
+
+import build_site
+
+SITE = Path(build_site.SITE)
+DATA = json.loads((SITE / "cases.json").read_text(encoding="utf-8"))
+REQUIRED = ["id", "slug", "title", "place", "status", "status_note", "forum", "summary", "images",
+            "envelope", "questions", "clues", "steps", "rejected", "open", "hints", "evidence", "log"]
+PRIVATE_WORD_HASHES = {"4603f221898a365d", "7e68460cbff7d6cb", "c5ba4f844dc2bbf8", "f192b4920001d2c7",
+                       "388b8b9ed08c86a3", "f157a01345f243e5"}
+IMAGES_PRESENT = all((SITE / "img" / im["file"]).exists() for c in DATA["cases"] for im in c["images"])
+
+
+class DataTests(unittest.TestCase):
+    def test_case_fields_and_unique_ids(self):
+        ids = [c["id"] for c in DATA["cases"]]
+        slugs = [c["slug"] for c in DATA["cases"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(len(slugs), len(set(slugs)))
+        for c in DATA["cases"]:
+            for k in REQUIRED:
+                self.assertIn(k, c, f"{c.get('id')} missing {k}")
+            self.assertIn(c["status"], build_site.STATUS_LABEL)
+            for key, _ in build_site.SLOTS:
+                self.assertIn(c["envelope"][key]["state"], build_site.STATE_LABEL)
+            for q in c["questions"]:
+                for o in q["options"]:
+                    self.assertIn(o["verdict"], build_site.VERDICT_LABEL)
+
+    def test_no_case_is_solved_without_review_record(self):
+        # Project rule: never call a case solved without independent human review.
+        for c in DATA["cases"]:
+            if c["status"] == "confirmed":
+                self.assertTrue(c.get("reviewed_by"), f"{c['id']} confirmed without reviewed_by")
+
+    def test_every_image_has_credit_source_and_safe_name(self):
+        for c in DATA["cases"]:
+            self.assertTrue(c["images"], c["id"])
+            for im in c["images"]:
+                for k in ("file", "caption", "credit", "source"):
+                    self.assertTrue(im.get(k), f"{c['id']} image missing {k}")
+                self.assertTrue(im["source"].startswith("https://"))
+                for p in im.get("pins", []):
+                    self.assertTrue(0 <= p["x"] <= 100 and 0 <= p["y"] <= 100)
+
+    def test_no_personal_data_in_content(self):
+        text = (SITE / "cases.json").read_text(encoding="utf-8").lower()
+        self.assertNotIn("gmail", text)
+        self.assertIsNone(re.search(r"[\w.]+@[\w.]+\.\w+", text))
+        # Owner decision 2026-12-18: names and faces in historical images may be shown; we still never
+        # write private names into our own text, and no contact data may appear.
+        # The words are stored as hashes so this public file does not itself publish them.
+        words = {hashlib.sha256(w.encode()).hexdigest()[:16] for w in re.findall(r"[a-z]+", text)}
+        self.assertFalse(words & PRIVATE_WORD_HASHES)
+
+
+@unittest.skipUnless(IMAGES_PRESENT, "site/img is missing")
+class BuildTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.TemporaryDirectory()
+        cls.out = build_site.build(cls.tmp.name)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+
+    def test_pages_exist(self):
+        names = ["index.html", "method.html", "help.html", "toolkit.html", "data/cases.json", "data/sources.csv", "style.css", "game.js"] + [f"{c['slug']}.html" for c in DATA["cases"]]
+        for name in names:
+            self.assertTrue((self.out / name).exists(), name)
+
+    def test_images_are_local_and_present(self):
+        for p in self.out.glob("*.html"):
+            text = p.read_text(encoding="utf-8")
+            for src in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text):
+                self.assertTrue(src.startswith("img/"), f"{p.name}: remote or odd image {src}")
+                self.assertTrue((self.out / src).exists(), f"{p.name}: missing {src}")
+            for alt in re.findall(r'<img\b[^>]*\balt="([^"]*)"', text):
+                pass
+            self.assertNotRegex(text, r"url\(\s*['\"]?https?:", p.name)
+            self.assertNotRegex(text, r"<script[^>]+src=\"https?:", p.name)
+
+    def test_banner_and_rights_note(self):
+        for p in self.out.glob("*.html"):
+            text = p.read_text(encoding="utf-8")
+            self.assertIn("Work in progress", text, p.name)
+            self.assertIn("take it down", text, p.name)
+
+    def test_every_exhibit_shows_credit_and_source(self):
+        for c in DATA["cases"]:
+            text = (self.out / f"{c['slug']}.html").read_text(encoding="utf-8")
+            gallery = text.split('<div class="gallery">')[1].split("The Solution Envelope")[0]
+            self.assertEqual(gallery.count("Credit:"), len(c["images"]), c["id"])
+
+    def test_every_case_has_an_evidence_board_with_valid_links(self):
+        for c in DATA["cases"]:
+            b = c.get("board") or build_site.auto_board(c)
+            ids = {n["id"] for n in b["nodes"]}
+            files = {im["file"] for im in c["images"]}
+            self.assertEqual(len(ids), len(b["nodes"]), c["id"])
+            for n in b["nodes"]:
+                self.assertIn(n["kind"], ("photo", "note", "missing", "ruled"))
+                self.assertIn(n["state"], ("known", "likely", "missing"))
+                self.assertTrue(0 <= n["x"] <= 100 and 0 <= n["y"] <= 100, f"{c['id']} {n['id']}")
+                if n["kind"] == "photo":
+                    self.assertIn(n["image"], files)
+            for lk in b["links"]:
+                self.assertIn(lk["a"], ids)
+                self.assertIn(lk["b"], ids)
+                self.assertIn(lk.get("style", "solid"), ("solid", "dashed", "missing"))
+            text = (self.out / f"{c['slug']}.html").read_text(encoding="utf-8")
+            self.assertIn("The Evidence Board", text)
+            self.assertEqual(text.count('class="string '), len(b["links"]) + 3, c["id"])  # +3 legend strokes
+
+    def test_assets_are_versioned_and_strings_never_render_black(self):
+        text = (self.out / "index.html").read_text(encoding="utf-8")
+        self.assertRegex(text, r'style\.css\?v=[0-9a-f]{10}')
+        self.assertRegex(text, r'game\.js\?v=[0-9a-f]{10}')
+        for c in DATA["cases"]:
+            page = (self.out / f"{c['slug']}.html").read_text(encoding="utf-8")
+            for path in re.findall(r'<path class="string [^>]*>', page):
+                self.assertIn('fill="none"', path)  # without CSS an SVG path would fill black
+                self.assertIn("stroke=", path)
+
+    def test_escaping(self):
+        data = json.loads(json.dumps(DATA))
+        data["cases"][0]["title"] = "<script>alert(1)</script>"
+        html_text = build_site.case_page(data["cases"][0], data)
+        self.assertNotIn("<script>alert(1)</script>", html_text)
+
+    def test_index_counts_honest(self):
+        text = (self.out / "index.html").read_text(encoding="utf-8")
+        n_conf = sum(1 for c in DATA["cases"] if c["status"] == "confirmed")
+        self.assertIn(f"<b>{n_conf}</b><span>solved</span>", text)
+
+    def test_no_original_scans_published(self):
+        for p in (self.out / "img").glob("*"):
+            self.assertNotIn("original", p.name.lower())
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -7,3 +7,17 @@ Live site: https://chiara-cattani.github.io/unmapped-past/
 - Every finding is a hypothesis unless it carries the SOLVED stamp (none yet).
 - Images are historical items shown for identification and research, each with its credit and a link to its source. We have not verified the rights to every image individually. If you hold rights and want something removed, open an issue and it will be taken down.
 - Tips and sources are welcome: open an issue.
+
+## How the site is built
+
+Everything the site needs lives in this repo:
+
+- `site/cases.json`: all case files (exhibits, evidence board, envelope, suspects, trail, sources, log)
+- `site/style.css`, `site/game.js`: the look and the lightbox/notebook
+- `site/img/`: web-sized images (each credited in `cases.json`)
+- `build_site.py`: turns the data into the static site (no dependencies)
+- `test_site.py`: checks the data and the built pages
+
+On every push to `main`, GitHub Actions runs the tests, builds the site and publishes it to GitHub Pages. To preview locally: `python build_site.py` then open `site/dist/index.html` through a local web server, and run `python -m unittest -v`.
+
+The case data is free to reuse: it is also served at `/data/cases.json` and `/data/sources.csv`. Images keep the rights of their owners.
