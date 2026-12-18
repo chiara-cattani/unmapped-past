@@ -45,6 +45,44 @@
      ]
     },
     {
+     "file": "rhc-boezem-card20.jpg",
+     "caption": "Postcard 'Boezem, Dirksland' (publisher Binkhorst Zaayer, Dirksland), from the regional archive's postcard collection, which marks it as not protected by copyright. A low masonry bridge with two round arches and a white railing, water on the left, a twin-rut track on the right, a windmill with sails beyond. The same bridge type as in the mystery photo, seen from closer.",
+     "credit": "Streekarchief Goeree-Overflakkee, Collectie ansichtkaarten no. 20 (captured from the archive's public viewer)",
+     "source": "https://archieven.streekarchiefgo.nl/archief?mizig=528&mid=1&mizk_alle=Boezem+Dirksland+brug",
+     "pins": [
+      {
+       "x": 17,
+       "y": 47,
+       "label": "Arch 1"
+      },
+      {
+       "x": 27,
+       "y": 47,
+       "label": "Arch 2"
+      },
+      {
+       "x": 30,
+       "y": 27,
+       "label": "White railing"
+      },
+      {
+       "x": 41,
+       "y": 44,
+       "label": "Iron wall anchors"
+      },
+      {
+       "x": 70,
+       "y": 70,
+       "label": "Twin-rut track on the right"
+      },
+      {
+       "x": 51,
+       "y": 19,
+       "label": "Mill with sails"
+      }
+     ]
+    },
+    {
      "file": "postcard-boezemweg-1927.jpg",
      "caption": "Postcard printed \"Boezemweg Dirksland\" (seller's note: written 1927). Same two-arch bridge across the canal, a mill beyond it, the road on the right.",
      "credit": "Postcard listing on Ansichtkaartenbeurs.nl (ZH40703), publisher unknown",
@@ -168,13 +206,13 @@
     },
     "what": {
      "state": "likely",
-     "answer": "The two-arch bridge that gave access to the village (Stationsweg crossing; the Witte brug?)",
-     "note": "The bridge shape and place fit. Nobody has yet written that this bridge was the Witte brug, so the name is a guess. The mill is still open."
+     "answer": "The Witte brug: a low bridge with two masonry arches near the old tram stop, demolished in 1989",
+     "note": "A 1988 newspaper report quotes a council member praising its 'double passage with the finely bricked arches'; 1966 places it near the former tram station; 1989-90 report its demolition. An archive postcard shows the two arches. Independent human review still needed."
     },
     "when": {
      "state": "unknown",
      "answer": "Probably before the 1920s housing (a guess)",
-     "note": "Housing on Boezemweg began in 1924 and this view has almost no buildings. No dated source yet."
+     "note": "Housing on Boezemweg began in 1924 and this view has almost no buildings; the bridge stood until 1989, so it does not narrow the date much. No dated source yet."
     }
    },
    "questions": [
@@ -194,7 +232,7 @@
       {
        "name": "The polder watermill",
        "verdict": "possible",
-       "why": "Built 1731. In 1915 its tower was cut down and its sails removed (exhibit G shows the stump). Before 1915 it was taller, with sails, so it could be the near mill or the hazy one. The crop is too small to decide."
+       "why": "Built 1731. In 1915 its tower was cut down and its sails removed (exhibit G shows the stump). Before 1915 it was taller, with sails, so it could be the near mill or the hazy one. The crop is too small to decide. A 1998 newspaper report says that in 1915 it got a diesel engine and lost its sails, and its stump was finished with battlements; it was not demolished and is now a home."
       }
      ]
     },
@@ -204,7 +242,7 @@
       {
        "name": "Witte brug, by the old tram stop",
        "verdict": "prime",
-       "why": "Photo 37's caption calls it the bridge that gave access to the village, photo 36 puts the tram station and rails across the water on the Stationsweg, and the 1918 map has a crossing toward the stop. Nobody we can read says this bridge was the Witte brug, so the name is a guess."
+       "why": "Now named by sources: a 1988 report describes the Witte brug over the Boezem as a 'double passage' with bricked arches, a 1966 report places it near the former tram station, and an archive postcard 'Boezem, Dirksland' shows a two-arch masonry bridge with a white railing. It was replaced by a dam in 1989."
       },
       {
        "name": "A crossing at Staakweg",
@@ -225,7 +263,8 @@
     "Tree-lined far bank, open fields, no houses on the right.",
     "Two windmills in the distance: a tall tapering one just left of the bridge, a hazy smaller one further left.",
     "The 1927 and 1930 postcards show the same bridge, but with villas along the road: the mystery photo looks like an earlier, emptier view of the same place.",
-    "A 1974 book caption of a third view says the bridge in the middle gave access to the village, and that the hospital was later built on the far side."
+    "A 1974 book caption of a third view says the bridge in the middle gave access to the village, and that the hospital was later built on the far side.",
+    "The 1988 report is the first readable source that counts the arches: a council member born in the village praised the bridge's 'double passage' with its bricked arches."
    ],
    "steps": [
     {
@@ -265,9 +304,9 @@
     "A search-summary claim of a horse tram through Dirksland in 1878: a mix-up with Rotterdam."
    ],
    "open": [
-    "Which crossing is the bridge?",
     "Which mill is the tall one?",
-    "What year was it taken?"
+    "What year was it taken?",
+    "When the Witte brug was built (no build year found yet)."
    ],
    "hints": [
     "If you know Dirksland's history: a dated photo or plan of the bridge by the former tram stop would settle it.",
@@ -316,6 +355,26 @@
     {
      "label": "Dirksland heritage description (RCE/MIP, scanned): polder mill of 1731 west of the village, cut down in 1915; De Eendracht 1846 on Vroonweg; Het Fortuin on Westhavendijk",
      "url": "https://020apps.nl/mip/beschrijvingen/Dirksland.pdf"
+    },
+    {
+     "label": "Eilanden-Nieuws, 1 Mar 1988: council votes to replace the Witte brug over the Boezem; 'double passage with finely bricked arches'",
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19880301_005_ART_S001_CID001"
+    },
+    {
+     "label": "Eilanden-Nieuws, 5 Aug 1966: the Witte brug near the former tram station reopened after restoration",
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19660805_003_ART_S001_CID001"
+    },
+    {
+     "label": "Eilanden-Nieuws, 17 Mar 1989: the last days of the Boezem bridge (demolition for a dam)",
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19890317_002_ART_S001_CID001"
+    },
+    {
+     "label": "Eilanden-Nieuws, 6 Apr 1990: tram station and Witte brug, the two landmarks at the village entrance for over 70 years",
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19900406_005_ART_S001_CID001"
+    },
+    {
+     "label": "Streekarchief Goeree-Overflakkee: postcards and 1965 press photos of the bridge",
+     "url": "https://archieven.streekarchiefgo.nl/archief?mizig=528&mid=1&mizk_alle=Boezem+Dirksland+brug"
     }
    ],
    "log": [
@@ -342,6 +401,10 @@
     {
      "date": "2026-12-18",
      "text": "Third agent pass: the heritage description confirms the polder mill stood west of the village (so it fits a westward view) and was cut down in 1915; De Eendracht and Het Fortuin positions agree with our notes. Still no source stating the bridge's arches. The 1966 and 1989 local newspaper articles may name the bridge, but their site blocks automated readers: a person in a normal browser has to read them."
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Breakthrough on the bridge (still a hypothesis): read in a normal browser, the island newspaper describes the Witte brug as a 'double passage' with bricked arches (1988), near the former tram station (1966), demolished for a dam in 1989. The regional archive holds a copyright-free postcard of a two-arch masonry bridge on the Boezem with a track on the right and a mill with sails beyond. We checked the 1988 wording and compared the card with the mystery photo ourselves. Status stays PRIME SUSPECT until an independent person reviews it."
     }
    ],
    "board": {
@@ -469,13 +532,13 @@
      },
      {
       "id": "mbridge",
-      "kind": "missing",
+      "kind": "note",
       "x": 22,
       "y": 76,
       "w": 18,
-      "state": "missing",
-      "title": "WHICH BRIDGE?",
-      "text": "No readable source says how many arches the white bridge had. Photo 37 shows two pale openings (our reading)."
+      "state": "likely",
+      "title": "THE WITTE BRUG",
+      "text": "1988 report: 'double passage' with bricked arches. Near the old tram stop (1966). Demolished 1989. Build year still unknown."
      },
      {
       "id": "mmill",
@@ -490,8 +553,8 @@
      {
       "id": "myear",
       "kind": "missing",
-      "x": 50,
-      "y": 77,
+      "x": 62,
+      "y": 79,
       "w": 16,
       "state": "missing",
       "title": "WHEN?",
@@ -506,6 +569,16 @@
       "state": "missing",
       "title": "INDEPENDENT REVIEW",
       "text": "Until someone independent confirms the bridge, SOLVED stays locked."
+     },
+     {
+      "id": "rhc",
+      "kind": "photo",
+      "x": 44,
+      "y": 76,
+      "w": 17,
+      "state": "known",
+      "image": "rhc-boezem-card20.jpg",
+      "title": "Archive card: two arches"
      }
     ],
     "links": [
@@ -594,12 +667,6 @@
       "style": "solid"
      },
      {
-      "a": "p37",
-      "b": "mbridge",
-      "label": "1974 caption",
-      "style": "missing"
-     },
-     {
       "a": "pc30",
       "b": "myear",
       "label": "",
@@ -609,7 +676,7 @@
       "a": "mbridge",
       "b": "rev",
       "label": "",
-      "style": "missing"
+      "style": "dashed"
      },
      {
       "a": "mmill",
@@ -622,6 +689,24 @@
       "b": "rev",
       "label": "",
       "style": "missing"
+     },
+     {
+      "a": "p37",
+      "b": "mbridge",
+      "label": "1974 caption",
+      "style": "solid"
+     },
+     {
+      "a": "rhc",
+      "b": "mbridge",
+      "label": "same bridge type",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "rhc",
+      "label": "two arches, track right",
+      "style": "solid"
      }
     ]
    }
@@ -1317,6 +1402,10 @@
     {
      "label": "Village website Alteveer-Kerkenveld (old name, 1900 founding, 1912 enlargement; probably the same source as the book caption, so not independent)",
      "url": "https://alteveerkerkenveld.nl"
+    },
+    {
+     "label": "Drents Archief beeldbank: Kerkenveld (BETHEL front, same turret; 1945 onward)",
+     "url": "https://www.drentsarchief.nl/onderzoeken/beeldbank?q=Kerkenveld"
     }
    ],
    "log": [
@@ -1331,6 +1420,10 @@
     {
      "date": "2026-12-18",
      "text": "Confirmation pass: the village website repeats the old name, the 1900 evangelisation and the 1912 enlargement, with a BETHEL postcard and a side view that match the belfry turret, pantile roof and window row. Its wording matches the book caption, so it is likely one source, not two. About 25 newspaper searches found no report of the founding or the enlargement; 'Kerkenbovenveen' was still in use in 1900 and 1913. The dwelling spacing differs slightly between views: a small doubt. Still no second independent pre-1912 picture."
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Fourth pass in a normal browser: Geheugen van Drenthe has no images for Kerkenveld or Kerkenbovenveen; all 69 Drents Archief hits checked, the earliest chapel views date from 1945 onward and show the BETHEL front with the same turret; seven Kerkenveld cards on a dealer site, none before 1912. 'Bij Berry' may refer to another mystery-photo site, so H209 would be that site's number."
     }
    ],
    "board": {
