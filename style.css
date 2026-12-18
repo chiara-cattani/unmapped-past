@@ -196,3 +196,18 @@ repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#000
 .folder::after{content:"";position:absolute;top:-8px;right:22px;width:16px;height:16px;border-radius:50%;background:#b3342b;border:2px solid #fff;box-shadow:0 2px 3px #000a}
 .folder:nth-child(3n+1){transform:rotate(-1.1deg)}.folder:nth-child(3n+2){transform:rotate(.9deg)}
 .folder:hover{transform:translateY(-4px) rotate(0)}
+
+/* help wanted + toolkit */
+.wantedlist{display:grid;gap:20px;margin-top:18px}
+.wanted{display:grid;grid-template-columns:180px 1fr;gap:18px;background:var(--paper);color:var(--ink);padding:16px;border-radius:6px;box-shadow:0 6px 16px #0007}
+.wanted a{color:var(--oxblood)}
+.wthumb{position:relative;display:block;border:6px solid #fff;box-shadow:0 2px 6px #0005;height:150px;overflow:hidden}
+.wthumb img{width:100%;height:100%;object-fit:cover;filter:sepia(.3)}
+.wthumb .stamp{position:absolute;right:4px;bottom:6px;font-size:10px;padding:4px 6px}
+.wanted h3{margin:0 0 .3em}
+.wanted h4{margin:.6em 0 .2em;font:bold 12px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--oxblood)}
+.wanted ul{margin:0;padding-left:20px;font-size:15.5px}
+.gap::marker{content:"? ";color:#b3342b;font-weight:bold}
+.tip::marker{content:"\2192  ";color:#3d7a52}
+.tools li{margin:.45em 0}
+@media(max-width:600px){.wanted{grid-template-columns:1fr}}
