@@ -148,3 +148,51 @@ footer .rights{max-width:760px;margin:10px auto 0;line-height:1.5}
 .lb-close{position:fixed;top:12px;right:20px;font-size:40px;background:none;border:0;color:#fff;cursor:pointer;line-height:1}
 
 @media(max-width:600px){h1{font-size:30px}.hero h1{font-size:38px}header{flex-direction:column;gap:8px}nav a{margin:0 10px}.dossier{padding:18px 16px}}
+
+/* evidence board (cork + red thread) */
+.tally{font:15px system-ui,sans-serif;color:var(--cream);margin:.3em 0}
+.tally b{color:var(--brass2);font-size:20px}
+.blegend{display:flex;flex-wrap:wrap;gap:6px 18px;font:13px system-ui,sans-serif;color:var(--dim);margin:6px 0 10px;align-items:center}
+.blegend span{display:inline-flex;align-items:center;gap:6px}
+.corkwrap{overflow-x:auto;border:10px solid #5b3a1e;border-radius:6px;box-shadow:0 10px 28px #000a,inset 0 0 40px #0006;background:#b98a52}
+.cork{position:relative;min-width:900px;width:100%;
+background:radial-gradient(circle at 20% 30%,#cf9f64 0,transparent 40%),radial-gradient(circle at 80% 70%,#a97b45 0,transparent 45%),
+repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#0000000d 4px),#bb8c55}
+.strings{position:absolute;inset:0;width:100%;height:100%;z-index:1;overflow:visible;pointer-events:none}
+.string{fill:none;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(1px 2px 1px #0007)}
+.string.solid{stroke:#c0281f}
+.string.dashed{stroke:#c0281f;stroke-dasharray:9 7;opacity:.85}
+.string.missing{stroke:#1e1a12;stroke-dasharray:3 8;stroke-width:3.5}
+.slabel{position:absolute;z-index:4;transform:translate(-50%,-50%);font:11px/1.2 "Courier New",monospace;background:#f6ecd3;color:#5b1612;padding:2px 6px;border-radius:2px;box-shadow:0 1px 3px #0007;max-width:130px;text-align:center}
+.slabel.missing{background:#1e1a12;color:#ffd27a}
+.bnode{position:absolute;z-index:2;transform:translate(-50%,-9px) rotate(var(--tilt));margin:0;color:var(--ink);box-shadow:0 6px 12px #0008;transition:transform .12s}
+.bnode:hover{transform:translate(-50%,-9px) rotate(0) scale(1.06);z-index:6}
+.bpin{position:absolute;z-index:5;left:50%;top:-1px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 3px #000a;display:inline-block;background:#888}
+.blegend .bpin{position:static;margin:0;width:14px;height:14px}
+.bpin.known,.bnode.known .bpin{background:#2f8a4f}
+.bpin.likely,.bnode.likely .bpin{background:#e0a52b}
+.bpin.missing,.bnode.missing .bpin{background:#c0281f}
+.bnode.photo{background:#fbf6e8;padding:7px 7px 8px}
+.bnode .zoom{cursor:zoom-in}
+.bnode .pin{display:none}
+.bnode figcaption{font:11.5px/1.3 system-ui,sans-serif;margin-top:5px}
+.bnode .more{display:none}
+.lb-cap .more{display:block}
+.bnode.note,.bnode.ruled,.bnode.missing{padding:14px 10px 10px;font:12.5px/1.35 "Courier New",monospace}
+.bnode.note{background:#fff6b8}
+.bnode.note.likely{background:#ffe9a0}
+.bnode h4{margin:0 0 4px;font:bold 11px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--oxblood)}
+.bnode p{margin:0}
+.bnode.ruled{background:#e2dccb;opacity:.92}
+.bnode.ruled p{text-decoration:line-through;text-decoration-color:#b3342b88}
+.bnode.missing{background:#f1e6c9d9;border:3px dashed #8e2c25}
+.bnode.missing h4::before{content:"? ";font-size:15px}
+@media(max-width:600px){.corkwrap{border-width:5px}}
+
+/* index: folders pinned on cork */
+.board{padding:34px 26px 28px;border:10px solid #5b3a1e;border-radius:6px;box-shadow:0 10px 28px #000a,inset 0 0 40px #0006;
+background:radial-gradient(circle at 20% 30%,#cf9f64 0,transparent 40%),radial-gradient(circle at 80% 70%,#a97b45 0,transparent 45%),
+repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#0000000d 4px),#bb8c55}
+.folder::after{content:"";position:absolute;top:-8px;right:22px;width:16px;height:16px;border-radius:50%;background:#b3342b;border:2px solid #fff;box-shadow:0 2px 3px #000a}
+.folder:nth-child(3n+1){transform:rotate(-1.1deg)}.folder:nth-child(3n+2){transform:rotate(.9deg)}
+.folder:hover{transform:translateY(-4px) rotate(0)}
