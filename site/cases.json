@@ -1568,7 +1568,7 @@
    "title": "The Mill behind the New Train",
    "place": "Hilmahuister mill, Visvliet, Groningen",
    "status": "strong-candidate",
-   "status_note": "Train, line, mill type and map all fit one place. We have no photo of this mill from the 1980s yet, so it stays a hypothesis.",
+   "status_note": "Train, line, door side and map all fit one place. We have no photo of this mill from the 1980s yet, so it stays a hypothesis.",
    "forum": "https://commons.wikimedia.org/wiki/File:HUA-155580-Afbeelding_van_het_diesel-hydraulische_treinstel_nr._3212_(DH_2,_serie_3200)_van_de_N.S.jpg",
    "source_label": "Original archive record (Wikimedia Commons)",
    "summary": "The railways photographed their new diesel train in 1982 or 1983, with a mill beside the track. The record gives the number of the train, but not the place. The line it ran on leads to a mill on the border of Groningen and Friesland.",
@@ -1649,6 +1649,29 @@
      "credit": "Kadaster, via Topotijdreis; our crop and circle",
      "source": "https://www.topotijdreis.nl/",
      "pins": []
+    },
+    {
+     "file": "visvliet-viewpoint-aerial.jpg",
+     "caption": "The mill from the air today. The red mark shows the side with the door. The yellow line is our estimate of the direction the photographer looked from, the yellow area its margin.",
+     "credit": "Aerial photo: Beeldmateriaal Nederland, via PDOK, CC BY 4.0; lines ours",
+     "source": "https://www.pdok.nl/introductie/-/article/pdok-luchtfoto-rgb-open-",
+     "pins": [
+      {
+       "x": 72.5,
+       "y": 29,
+       "label": "The mill"
+      },
+      {
+       "x": 60,
+       "y": 65,
+       "label": "Railway, with a train of today"
+      },
+      {
+       "x": 31,
+       "y": 70,
+       "label": "Where the photographer may have stood"
+      }
+     ]
     }
    ],
    "envelope": {
@@ -1710,6 +1733,10 @@
     {
      "title": "Check the map",
      "text": "The map shows the mill just north of the railway, in open meadows. The front of the train is the part nearest to us, so the photographer stood to the west of it and looked north-east. The nearest house on the map lies across the road, to the north-west, and falls outside such a view."
+    },
+    {
+     "title": "Test it with the door",
+     "text": "Photos of 2014 and an aerial photo show on which side the door is: west-southwest. In the mystery photo we see that door almost straight on. So the photographer stood to the south-west of the mill. On the map that is just across the railway, beside the old level crossing. From there a train does pass in front of the mill. This test could have proved us wrong, and it did not."
     }
    ],
    "rejected": [
@@ -1757,12 +1784,24 @@
     {
      "label": "Topotijdreis (Kadaster): choose 1980 and Visvliet",
      "url": "https://www.topotijdreis.nl/"
+    },
+    {
+     "label": "The mill in 2014: canal, window and door side by side",
+     "url": "https://commons.wikimedia.org/wiki/File:Hilmahuistermolen,_Visvliet_4.jpg"
+    },
+    {
+     "label": "Open aerial photos of the Netherlands (PDOK)",
+     "url": "https://www.pdok.nl/introductie/-/article/pdok-luchtfoto-rgb-open-"
     }
    ],
    "log": [
     {
      "date": "2026-12-22",
      "text": "Found among photos of mills without a place on Wikimedia Commons. Train line, restoration and map point to the Hilmahuister mill at Visvliet."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Viewpoint reconstructed from the side of the door: just south of the railway, by the old level crossing."
     }
    ]
   },
