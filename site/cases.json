@@ -5989,6 +5989,335 @@
    }
   },
   {
+   "id": "20467213",
+   "slug": "20467213-church-on-the-mound",
+   "title": "The Church on the Mound",
+   "place": "Possibly Friens, Friesland (not proven)",
+   "status": "open",
+   "status_note": "One possible answer: Friens in Friesland. The church is almost a silhouette, so we cannot be sure.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A small church hides behind trees on a mound in the fields. The archive calls it 'View of the terp' and gives no place. Only the spire and the roof stand out against the sky.",
+   "images": [
+    {
+     "file": "mystery-20467213-terp.jpg",
+     "caption": "The mystery photo. The church is almost a silhouette.",
+     "credit": "Klaas Uilkema, undated, Rijksdienst voor het Cultureel Erfgoed no. 20467213, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 46.5,
+       "y": 30,
+       "label": "Thin spire"
+      },
+      {
+       "x": 43.5,
+       "y": 48,
+       "label": "White edge that ends in a knob"
+      },
+      {
+       "x": 75,
+       "y": 62,
+       "label": "A terp, a mound made by people"
+      }
+     ]
+    },
+    {
+     "file": "friens-compare-20467213.jpg",
+     "caption": "Left: the mystery church, enlarged. Right: the church of Friens in 1989.",
+     "credit": "Klaas Uilkema (left) and A.J. van der Wal, 1989 (right), Rijksdienst voor het Cultureel Erfgoed nos. 20467213 and 20274244, CC BY-SA 4.0, our comparison",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterieur_NOORDWESTGEVEL_-_Friens_-_20274244_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "friens-church-1989.jpg",
+     "caption": "The church of Friens in 1989, from the north-west.",
+     "credit": "A.J. van der Wal, 1989, Rijksdienst voor het Cultureel Erfgoed no. 20274244, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterieur_NOORDWESTGEVEL_-_Friens_-_20274244_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 52,
+       "y": 17,
+       "label": "Thin spire"
+      },
+      {
+       "x": 52,
+       "y": 38,
+       "label": "White ledge under the spire"
+      },
+      {
+       "x": 42.5,
+       "y": 59,
+       "label": "White edge that ends in a knob"
+      }
+     ]
+    },
+    {
+     "file": "friens-church-20467200.jpg",
+     "caption": "Friens again, in a photo from the same collection as the mystery photo.",
+     "credit": "Klaas Uilkema, undated, Rijksdienst voor het Cultureel Erfgoed no. 20467200, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Kerkje_van_Friens_-_Unknown_-_20467200_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "friens-terp-2026.jpg",
+     "caption": "The mound of Friens in 2026, seen from another side. The church looks longer here.",
+     "credit": "Agnes Monkelbaan, 2026, via Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Friens,_terpdorp_in_de_gemeente_Leeuwarden._23-03-2026._(actm.)_14.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Perhaps Friens",
+     "note": "Not proven yet."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A small church on a terp",
+     "note": "A terp is an old mound made by people to stay dry."
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Date unknown",
+     "note": "The photo in the archive is a copy made in 1991."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which church is it?",
+     "options": [
+      {
+       "name": "Friens, Friesland",
+       "verdict": "possible",
+       "why": "The spire, the ledge under it and the white edge look the same. The church seems too short, though."
+      },
+      {
+       "name": "Idaard, Friesland",
+       "verdict": "unlikely",
+       "why": "Its tower has a ridged roof, not a thin spire."
+      },
+      {
+       "name": "Roordahuizum, Friesland",
+       "verdict": "unlikely",
+       "why": "Small turrets stand around its spire."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A white edge runs down from the tower and ends in a small knob.",
+    "Other photos in the same collection show the church of Friens.",
+    "The church stands on a mound among tall trees, with open fields around it."
+   ],
+   "steps": [
+    {
+     "title": "Look at the same collection",
+     "text": "Photos with nearby numbers show Friens, so we started there."
+    },
+    {
+     "title": "Compare the outline",
+     "text": "We compared the spire, the ledge and the white edge with a photo of 1989. The distances between them are roughly the same."
+    },
+    {
+     "title": "Look for what does not fit",
+     "text": "The church looks shorter than Friens does from the side. The angle and the trees may explain that, but we have not tested it."
+    }
+   ],
+   "rejected": [
+    "Less likely: Idaard and Roordahuizum, two churches nearby. Their towers have another shape."
+   ],
+   "open": [
+    "An old photo of Friens from the fields to the north-west.",
+    "Other Frisian churches with a thin spire. We have compared only a few."
+   ],
+   "hints": [
+    "Do you live near Friens? A photo from the fields to the north-west would help a lot."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 1989, church of Friens",
+     "url": "https://commons.wikimedia.org/wiki/File:Exterieur_NOORDWESTGEVEL_-_Friens_-_20274244_-_RCE.jpg"
+    },
+    {
+     "label": "Photo 20467200, 'Little church of Friens'",
+     "url": "https://commons.wikimedia.org/wiki/File:Kerkje_van_Friens_-_Unknown_-_20467200_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 2026, the mound of Friens",
+     "url": "https://commons.wikimedia.org/wiki/File:Friens,_terpdorp_in_de_gemeente_Leeuwarden._23-03-2026._(actm.)_14.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Case opened. Friens is a possible answer, but the photo shows too little to be sure."
+    }
+   ],
+   "board": {
+    "h": 1240,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20467213-terp.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 36,
+      "y": 2,
+      "w": 26
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "'View of the terp'. No place, no date.",
+      "title": "The record",
+      "state": "known",
+      "x": 11,
+      "y": 4,
+      "w": 17
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "friens-compare-20467213.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 76,
+      "y": 2,
+      "w": 24
+     },
+     {
+      "id": "u",
+      "kind": "photo",
+      "image": "friens-church-20467200.jpg",
+      "title": "Same collection: Friens",
+      "state": "known",
+      "x": 14,
+      "y": 31,
+      "w": 17
+     },
+     {
+      "id": "r89",
+      "kind": "photo",
+      "image": "friens-church-1989.jpg",
+      "title": "Friens, 1989",
+      "state": "known",
+      "x": 80,
+      "y": 40,
+      "w": 18
+     },
+     {
+      "id": "fr",
+      "kind": "note",
+      "text": "Same outline, but the church seems too short.",
+      "title": "Friens, Friesland",
+      "state": "likely",
+      "x": 46,
+      "y": 40,
+      "w": 22
+     },
+     {
+      "id": "t26",
+      "kind": "photo",
+      "image": "friens-terp-2026.jpg",
+      "title": "The mound of Friens, 2026",
+      "state": "known",
+      "x": 46,
+      "y": 58,
+      "w": 26
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "text": "Less likely: Idaard and Roordahuizum.",
+      "title": "Set aside",
+      "state": "missing",
+      "x": 14,
+      "y": 66,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "text": "The same side, from the fields, would decide it.",
+      "title": "A view from the north-west",
+      "state": "missing",
+      "x": 46,
+      "y": 83,
+      "w": 25
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r89",
+      "label": "same outline",
+      "style": "dashed"
+     },
+     {
+      "a": "rec",
+      "b": "u",
+      "label": "same collection",
+      "style": "solid"
+     },
+     {
+      "a": "u",
+      "b": "fr",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "r89",
+      "b": "fr",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "my",
+      "b": "fr",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "fr",
+      "b": "t26",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "t26",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "u",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
+  },
+  {
    "id": "164639",
    "slug": "164639-two-goods-trains",
    "title": "The Two Goods Trains",
