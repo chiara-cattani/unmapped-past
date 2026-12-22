@@ -6611,11 +6611,14 @@
    "rejected": [
     "Cuypers-school Gothic revival: no buttresses or tracery.",
     "Sliedrecht and Giessendam churches of 1955-56: unverified summaries only, no photo checked.",
-    "Werkendam Maranathakerk: wrong province."
+    "Werkendam Maranathakerk: wrong province.",
+    "Langeweg, the Capuchin church of 1951: an eight-sided slate turret and large arched windows.",
+    "Friary churches and chapels in Velp, Biezenmortel, Babberich, Drachten, Roermond, Oostrum and Waalwijk (De Els): other towers or gables."
    ],
    "open": [
     "Delpher newspaper reports of church openings 1955-57.",
-    "A list of brothers' houses with chapels, compared by facade."
+    "A list of brothers' houses with chapels, compared by facade.",
+    "Friaries not checked yet: Venray (rebuilt after 1948), Huissen, Megen, Weert, Zenderen and Boxmeer."
    ],
    "hints": [
     "If you know churches with a four-post bell turret built in the 1930s-50s, tell us."
@@ -6634,6 +6637,10 @@
     {
      "date": "2026-12-18",
      "text": "Case opened and searched; no candidate yet."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "About a dozen friary churches compared by photo, no match. 'Alexius' was a common name for religious brothers, so it does not point to one house."
     }
    ],
    "board": {
