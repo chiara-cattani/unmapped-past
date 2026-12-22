@@ -327,6 +327,209 @@
    }
   },
   {
+   "id": "20501275",
+   "slug": "20501275-year-above-the-window",
+   "title": "The Year above the Window",
+   "place": "Jongemastraat 9, Bolsward, Friesland",
+   "status": "strong-candidate",
+   "status_note": "Old and recent photos show the same house, down to the carving. The heritage agency has not confirmed it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Bewerkte_gevel,_1740_-_Unknown_-_20501275_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A small house with rich carving, photographed in 1942. The record gives the year on the gable, 1740, but no town. The house still stands in Bolsward.",
+   "images": [
+    {
+     "file": "mystery-20501275-gable.jpg",
+     "caption": "The mystery photo of 1942. The scan is small, so the year on the panel cannot be read.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20501275, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Bewerkte_gevel,_1740_-_Unknown_-_20501275_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 74,
+       "y": 44,
+       "label": "Carved panel with the year"
+      },
+      {
+       "x": 27,
+       "y": 42,
+       "label": "Carving above the door"
+      },
+      {
+       "x": 57,
+       "y": 4,
+       "label": "Carved top of the dormer window"
+      },
+      {
+       "x": 74,
+       "y": 94,
+       "label": "Dark plate with a star, near the ground"
+      }
+     ]
+    },
+    {
+     "file": "bolsward-polstraat-1929.jpg",
+     "caption": "Polstraat 10 in Bolsward, June 1929.",
+     "credit": "Unknown photographer, 1929, Rijksdienst voor het Cultureel Erfgoed no. 20037971, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Polstr._10,_gevel_-_Bolsward_-_20037971_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 60,
+       "y": 41,
+       "label": "Carved panel with the year"
+      },
+      {
+       "x": 25,
+       "y": 39,
+       "label": "Carving above the door"
+      },
+      {
+       "x": 49,
+       "y": 8,
+       "label": "Carved top of the dormer window"
+      },
+      {
+       "x": 61,
+       "y": 83,
+       "label": "Dark plate with a star, near the ground"
+      }
+     ]
+    },
+    {
+     "file": "bolsward-jongemastraat-2015.jpg",
+     "caption": "The house in 2015. The window panes are smaller than in 1942, but the carving is the same.",
+     "credit": "Baykedevries, 2015, via Wikimedia Commons, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Woonhuis_in_Bolsward_uit_1740.JPG",
+     "pins": [
+      {
+       "x": 65,
+       "y": 45,
+       "label": "Carved panel with the year"
+      },
+      {
+       "x": 23,
+       "y": 44,
+       "label": "Carving above the door"
+      },
+      {
+       "x": 51,
+       "y": 7,
+       "label": "Carved top of the dormer window"
+      },
+      {
+       "x": 66,
+       "y": 94,
+       "label": "Dark plate with a star, near the ground"
+      }
+     ]
+    },
+    {
+     "file": "bolsward-jongemastraat-date.jpg",
+     "caption": "The panel up close in 2015. Look at the small X above the L.",
+     "credit": "Baykedevries, 2015, via Wikimedia Commons, CC BY-SA 4.0, our crop",
+     "source": "https://commons.wikimedia.org/wiki/File:Woonhuis_in_Bolsward_uit_1740.JPG",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Jongemastraat 9, Bolsward",
+     "note": "National monument no. 9834. In 1929 the address was Polstraat 10."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A house with a carved front of 1740"
+    },
+    "when": {
+     "state": "known",
+     "answer": "1942, according to the archive",
+     "note": "The record gives 1 July 1942."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which year is on the panel?",
+     "options": [
+      {
+       "name": "1740",
+       "verdict": "prime",
+       "why": "M DCC, then an L with a small X above it: ten before fifty makes forty. The inventory of 1930 also gives 1740."
+      },
+      {
+       "name": "1750",
+       "verdict": "eliminated",
+       "why": "This is what you read if you miss the small X."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The photo's own title gives a year: 1740. That is the year on the building, not of the photo.",
+    "A large carved panel hangs above the only window.",
+    "The house has one floor, but its neighbours are much taller.",
+    "The photo's number is close to that of The Gable of 1715: 20501275 and 20501271. The same photographer took both."
+   ],
+   "steps": [
+    {
+     "title": "Look at the neighbouring number",
+     "text": "We had just placed photo 20501271 in Bolsward. Photos with numbers close together were often taken on the same trip, so we searched Bolsward first."
+    },
+    {
+     "title": "Read the old inventory",
+     "text": "The national inventory of 1930 describes Polstraat 10: a carved panel with 1740 above a double window, a coat of arms above the door and a carved dormer. That is our photo in words."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Photos of 1922, 1929 and 2015 show the same carving, the same dormer, the same star near the ground and the same tall neighbours. Only small things changed, such as the window panes."
+    },
+    {
+     "title": "Find today's address",
+     "text": "Polstraat 10 and Jongemastraat 9 carry the same monument number, 9834, and the photos show one house. We have not found out when the address changed."
+    }
+   ],
+   "rejected": [
+    "The year 1750: there is a small X above the L."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or someone who knows Bolsward.",
+    "When did Polstraat 10 become Jongemastraat 9?"
+   ],
+   "hints": [
+    "A small card hangs beside the door in 1942, and not in the other photos. Do you know who lived or worked here during the war?"
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Bewerkte_gevel,_1740_-_Unknown_-_20501275_-_RCE.jpg"
+    },
+    {
+     "label": "Provisional list of Dutch monuments, Friesland (1930): Bolsward, Polstraat 10",
+     "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php"
+    },
+    {
+     "label": "Heritage photo of 1922, Polstraat 10",
+     "url": "https://commons.wikimedia.org/wiki/File:Polstr._10,_voorgevel_-_Bolsward_-_20037970_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1929, Polstraat 10",
+     "url": "https://commons.wikimedia.org/wiki/File:Polstr._10,_gevel_-_Bolsward_-_20037971_-_RCE.jpg"
+    },
+    {
+     "label": "The house in 2015",
+     "url": "https://commons.wikimedia.org/wiki/File:Woonhuis_in_Bolsward_uit_1740.JPG"
+    },
+    {
+     "label": "Jongemastraat 9 on Wikimedia Commons (monument no. 9834)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Jongemastraat_9,_Bolsward"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found through the number of another Bolsward photo. Matched with the 1930 inventory and photos of 1922, 1929 and 2015."
+    }
+   ]
+  },
+  {
    "id": "20484887",
    "slug": "20484887-mill-with-the-resting-cows",
    "title": "The Mill with the Resting Cows",
