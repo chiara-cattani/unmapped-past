@@ -1071,6 +1071,350 @@
    }
   },
   {
+   "id": "049-0978",
+   "slug": "049-0978-mill-in-the-mirror",
+   "title": "The Mill in the Mirror",
+   "place": "De Vrijheid, Beesd, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "The mill matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Molens,_lente,_Bestanddeelnr_049-0978.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A brick mill behind spring blossom, dated 1955. The record says only 'mills, spring' and the region, the Betuwe. It is hard to recognise, because the print seems to be a mirror image. Flip it, and it shows De Vrijheid in Beesd.",
+   "images": [
+    {
+     "file": "mystery-049-0978-blossom-mill.jpg",
+     "caption": "The mystery photo, as it is in the archive.",
+     "credit": "Photographer unknown / Anefo, 1955, Nationaal Archief no. 049-0978, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Molens,_lente,_Bestanddeelnr_049-0978.jpg",
+     "pins": [
+      {
+       "x": 60,
+       "y": 11,
+       "label": "Forked branch"
+      },
+      {
+       "x": 27,
+       "y": 86,
+       "label": "Horse behind the sail"
+      },
+      {
+       "x": 57,
+       "y": 84,
+       "label": "Leaning stick and post"
+      },
+      {
+       "x": 47,
+       "y": 82,
+       "label": "Arched door with a white edge"
+      }
+     ]
+    },
+    {
+     "file": "beesd-mill-1955-907-1261.jpg",
+     "caption": "Photo 907-1261, with the same date. The title says 'near Beest'.",
+     "credit": "Daan Noske / Anefo, 1955, Nationaal Archief no. 907-1261, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Bloeiende_Betuwe_bij_Beest,_molen,_Bestanddeelnr_907-1261.jpg",
+     "pins": [
+      {
+       "x": 43,
+       "y": 11,
+       "label": "Forked branch"
+      },
+      {
+       "x": 69,
+       "y": 79,
+       "label": "Horse behind the sail"
+      },
+      {
+       "x": 43,
+       "y": 77,
+       "label": "Leaning stick and post"
+      },
+      {
+       "x": 52,
+       "y": 74,
+       "label": "Arched door with a white edge"
+      }
+     ]
+    },
+    {
+     "file": "beesd-mill-flipped-compare.jpg",
+     "caption": "Left: the mystery photo, flipped by us. Right: photo 907-1261. The horse, the stick and the door are the same.",
+     "credit": "Details of Nationaal Archief / Anefo nos. 049-0978 and 907-1261, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Bloeiende_Betuwe_bij_Beest,_molen,_Bestanddeelnr_907-1261.jpg",
+     "pins": []
+    },
+    {
+     "file": "beesd-mill-1966.jpg",
+     "caption": "The mill in Beesd in March 1966, with the same arched door and small window in it.",
+     "credit": "A.J. van der Wal, 1966, Rijksdienst voor het Cultureel Erfgoed no. 20029828, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Korenmolen,_Molendijk_12,_aanzicht_-_Beesd_-_20029828_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 59,
+       "y": 74,
+       "label": "Arched door with a white edge"
+      }
+     ]
+    },
+    {
+     "file": "beesd-mill-2008.jpg",
+     "caption": "The mill De Vrijheid in 2008, with a new door.",
+     "credit": "Quistnix, 2008, via Wikimedia Commons, CC BY-SA 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Beesd_-_molen_De_Vrijheid.jpg",
+     "pins": [
+      {
+       "x": 62,
+       "y": 85,
+       "label": "Arched door with a white edge"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "De Vrijheid, Beesd",
+     "note": "On the Molendijk in Beesd."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A brick tower mill behind blossom"
+    },
+    "when": {
+     "state": "known",
+     "answer": "9 May 1955, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Which mill is it?",
+     "options": [
+      {
+       "name": "De Vrijheid, Beesd",
+       "verdict": "prime",
+       "why": "Photo 907-1261 shows the same branches, horse, stick and door at the same moment."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A brick tower with a thatched cap and an arched door with a white edge.",
+    "A harnessed horse stands behind the lowest sail.",
+    "The record gives a date, 9 May 1955, and a region, the Betuwe."
+   ],
+   "steps": [
+    {
+     "title": "Compare the mills of the region",
+     "text": "Of 27 mills in the river area, De Vrijheid in Beesd came closest. That alone was only a likeness."
+    },
+    {
+     "title": "Find the same day",
+     "text": "The archive has another photo of 9 May 1955: a mill in blossom 'near Beest'. It looked the same, but the wrong way round."
+    },
+    {
+     "title": "Flip the photo",
+     "text": "After flipping, the branches, the horse and the stick fall into place. The framing is a little different, so it may be the next picture on the film."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Nationaal Archief or a mill expert.",
+    "Which of the two prints is the right way round? The house on the left points to 907-1261.",
+    "Did Daan Noske take this photo too? The record names no photographer."
+   ],
+   "hints": [
+    "Stuck on an old photo? Try it as a mirror image."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Molens,_lente,_Bestanddeelnr_049-0978.jpg"
+    },
+    {
+     "label": "Photo 907-1261 of the same day, 'near Beest'",
+     "url": "https://commons.wikimedia.org/wiki/File:Bloeiende_Betuwe_bij_Beest,_molen,_Bestanddeelnr_907-1261.jpg"
+    },
+    {
+     "label": "Heritage photo of 1966, Molendijk, Beesd",
+     "url": "https://commons.wikimedia.org/wiki/File:Korenmolen,_Molendijk_12,_aanzicht_-_Beesd_-_20029828_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 2008, De Vrijheid",
+     "url": "https://commons.wikimedia.org/wiki/File:Beesd_-_molen_De_Vrijheid.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among mills without a place on Wikimedia Commons. The print seems to be a mirror image; another photo of the same moment names the village."
+    }
+   ],
+   "board": {
+    "h": 1380,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-049-0978-blossom-mill.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 18
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "'Mills, spring'. Betuwe, 9 May 1955.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "mir",
+      "kind": "note",
+      "text": "One of the two prints is reversed, probably this one.",
+      "title": "The mirror",
+      "state": "likely",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "ref",
+      "kind": "photo",
+      "image": "beesd-mill-1955-907-1261.jpg",
+      "title": "Same day, 'near Beest'",
+      "state": "known",
+      "x": 15,
+      "y": 30,
+      "w": 18
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "beesd-mill-flipped-compare.jpg",
+      "title": "Flipped and compared",
+      "state": "known",
+      "x": 52,
+      "y": 35,
+      "w": 30
+     },
+     {
+      "id": "p66",
+      "kind": "photo",
+      "image": "beesd-mill-1966.jpg",
+      "title": "Beesd, 1966",
+      "state": "known",
+      "x": 86,
+      "y": 28,
+      "w": 16
+     },
+     {
+      "id": "p08",
+      "kind": "photo",
+      "image": "beesd-mill-2008.jpg",
+      "title": "Beesd, 2008",
+      "state": "known",
+      "x": 86,
+      "y": 56,
+      "w": 16
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same branches, horse, stick and door.",
+      "title": "De Vrijheid, Beesd",
+      "state": "likely",
+      "x": 50,
+      "y": 62,
+      "w": 22
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The archive or a mill expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 81,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "mir",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "flipped",
+      "style": "solid"
+     },
+     {
+      "a": "mir",
+      "b": "cmp",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "rec",
+      "b": "ref",
+      "label": "same date",
+      "style": "solid"
+     },
+     {
+      "a": "ref",
+      "b": "cmp",
+      "label": "same moment",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "ref",
+      "b": "nm",
+      "label": "village in the title",
+      "style": "solid"
+     },
+     {
+      "a": "p66",
+      "b": "nm",
+      "label": "same door",
+      "style": "solid"
+     },
+     {
+      "a": "p08",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "901-3709",
    "slug": "901-3709-white-mill-from-below",
    "title": "The White Mill from Below",
