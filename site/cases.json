@@ -1071,6 +1071,607 @@
    }
   },
   {
+   "id": "20520649",
+   "slug": "20520649-gate-of-1650",
+   "title": "The Gate of 1650",
+   "place": "Weduwenhof, Elburg, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "The gate matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Poort_met_jaartal_1650_-_Unknown_-_20520649_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "An old brick gate opens onto a courtyard. The words 'ANNO 1650' stand above the arch. The archive knows the photographer and the date, but not the town.",
+   "images": [
+    {
+     "file": "mystery-20520649-gate.jpg",
+     "caption": "The mystery photo of 1942.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20520649, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Poort_met_jaartal_1650_-_Unknown_-_20520649_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 59.1,
+       "y": 22.3,
+       "label": "The words ANNO 1650"
+      },
+      {
+       "x": 59.1,
+       "y": 17.3,
+       "label": "Carved shell"
+      },
+      {
+       "x": 59.1,
+       "y": 6.1,
+       "label": "Round knob on top"
+      },
+      {
+       "x": 26.1,
+       "y": 23.4,
+       "label": "Stone ball"
+      },
+      {
+       "x": 59.1,
+       "y": 32.5,
+       "label": "Small stone above the arch"
+      }
+     ]
+    },
+    {
+     "file": "elburg-weduwenhof-1962.jpg",
+     "caption": "The gate of the Weduwenhof in Elburg, in 1962.",
+     "credit": "Gerard Dukker, 1962, Rijksdienst voor het Cultureel Erfgoed no. 20068773, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Poort_-_Elburg_-_20068773_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 52,
+       "y": 33,
+       "label": "The words ANNO 1650"
+      },
+      {
+       "x": 52,
+       "y": 30,
+       "label": "Carved shell"
+      },
+      {
+       "x": 52,
+       "y": 21,
+       "label": "Round knob on top"
+      },
+      {
+       "x": 28,
+       "y": 33,
+       "label": "Stone ball"
+      },
+      {
+       "x": 52,
+       "y": 42,
+       "label": "Small stone above the arch"
+      }
+     ]
+    },
+    {
+     "file": "elburg-gate-compare.jpg",
+     "caption": "The top of the gate. Left: the mystery photo. Right: Elburg in 1962.",
+     "credit": "Siebe Jan Bouma, 1942 (left) and Gerard Dukker, 1962 (right), Rijksdienst voor het Cultureel Erfgoed nos. 20520649 and 20068773, CC BY-SA 4.0, our comparison",
+     "source": "https://commons.wikimedia.org/wiki/File:Poort_-_Elburg_-_20068773_-_RCE.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The Weduwenhof in Elburg",
+     "note": "A court of small houses, once built for widows."
+    },
+    "what": {
+     "state": "known",
+     "answer": "The gate of a courtyard",
+     "note": ""
+    },
+    "when": {
+     "state": "known",
+     "answer": "June 1942, according to the archive",
+     "note": ""
+    }
+   },
+   "questions": [
+    {
+     "q": "Where is the gate of 1650?",
+     "options": [
+      {
+       "name": "Weduwenhof, Elburg",
+       "verdict": "prime",
+       "why": "The same date, shell, knob, stone balls and small stone above the arch."
+      },
+      {
+       "name": "Feithenhof, Elburg",
+       "verdict": "unlikely",
+       "why": "Another courtyard in the same town, with a different gate."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The date 1650 is carved above the arch, under a shell.",
+    "The archive's description starts with 'Overveluwe'. That points to the north-west of the Veluwe.",
+    "A second line of letters under the date is too small to read."
+   ],
+   "steps": [
+    {
+     "title": "Read the description again",
+     "text": "One word had been overlooked: 'Overveluwe'. It narrowed the search to a few old towns."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "A photo of 1962 shows the same gate. Even the small stone above the arch is there."
+    }
+   ],
+   "rejected": [
+    "The gate of the Feithenhof in Elburg looks different.",
+    "Less likely: the gates we saw in Harderwijk and Hattem. They look very different."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "What did the second line of letters say? In 1962 most of it was already gone."
+   ],
+   "hints": [
+    "Do you know the text on this gate in Elburg? Tell us what the second line says."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Poort_met_jaartal_1650_-_Unknown_-_20520649_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 1962, gate of the Weduwenhof",
+     "url": "https://commons.wikimedia.org/wiki/File:Poort_-_Elburg_-_20068773_-_RCE.jpg"
+    },
+    {
+     "label": "More photos of the Weduwenhof",
+     "url": "https://commons.wikimedia.org/wiki/Category:Weduwenhof_(Elburg)"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found on Wikimedia Commons without a town. One word in the description led us to Elburg, and a photo of 1962 shows the same gate."
+    }
+   ],
+   "board": {
+    "h": 1080,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20520649-gate.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 19
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "June 1942. 'Overveluwe', but no town.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "elburg-gate-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 82,
+      "y": 3,
+      "w": 27
+     },
+     {
+      "id": "r62",
+      "kind": "photo",
+      "image": "elburg-weduwenhof-1962.jpg",
+      "title": "Elburg, 1962",
+      "state": "known",
+      "x": 82,
+      "y": 38,
+      "w": 21
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same date, shell, knob, balls and small stone.",
+      "title": "The Weduwenhof in Elburg",
+      "state": "likely",
+      "x": 48,
+      "y": 48,
+      "w": 24
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "text": "The Feithenhof, another courtyard in Elburg.",
+      "title": "Set aside",
+      "state": "missing",
+      "x": 15,
+      "y": 46,
+      "w": 21
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "Which words stood under the date?",
+      "title": "The second line",
+      "state": "missing",
+      "x": 22,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The heritage agency or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 56,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r62",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r62",
+      "b": "nm",
+      "label": "name in the title",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "rec",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "20520657",
+   "slug": "20520657-gate-with-the-clock",
+   "title": "The Gate with the Clock",
+   "place": "Maarten Maartenshuis, Doorn, Utrecht",
+   "status": "strong-candidate",
+   "status_note": "The gate matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Poort_met_klok;_MM_fecit_MIMIII_-_Unknown_-_20520657_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A drive runs through a tall gate with a clock above the arch. The archive says it stands between Doorn and Maarn, but not which building it is.",
+   "images": [
+    {
+     "file": "mystery-20520657-clock-gate.jpg",
+     "caption": "The mystery photo. The date is unknown.",
+     "credit": "Photographer unknown, Rijksdienst voor het Cultureel Erfgoed no. 20520657, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Poort_met_klok;_MM_fecit_MIMIII_-_Unknown_-_20520657_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 49.9,
+       "y": 11.2,
+       "label": "Clock in a decorated frame"
+      },
+      {
+       "x": 11.4,
+       "y": 14.2,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 88.4,
+       "y": 13.2,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 49.9,
+       "y": 4.6,
+       "label": "Window sill right above the clock"
+      },
+      {
+       "x": 27.9,
+       "y": 28.4,
+       "label": "Wide round arch"
+      }
+     ]
+    },
+    {
+     "file": "maartenshuis-gatehouse-2010-detail.jpg",
+     "caption": "The gatehouse in 2010, enlarged. Clock, anchors and window sill are in the same places.",
+     "credit": "Basvb, 2010, via Wikimedia Commons, CC BY-SA 3.0 NL, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Maarten_Maartenshuis_-_Poortgebouw_2.jpg",
+     "pins": [
+      {
+       "x": 50.0,
+       "y": 47.5,
+       "label": "Clock in a decorated frame"
+      },
+      {
+       "x": 21.9,
+       "y": 50.0,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 76.6,
+       "y": 50.0,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 50.0,
+       "y": 36.3,
+       "label": "Window sill right above the clock"
+      },
+      {
+       "x": 32.8,
+       "y": 70.0,
+       "label": "Wide round arch"
+      }
+     ]
+    },
+    {
+     "file": "maartenshuis-gatehouse-2010.jpg",
+     "caption": "The whole gatehouse in 2010.",
+     "credit": "Basvb, 2010, via Wikimedia Commons, CC BY-SA 3.0 NL",
+     "source": "https://commons.wikimedia.org/wiki/File:Maarten_Maartenshuis_-_Poortgebouw_2.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Gatehouse of the Maarten Maartenshuis, Doorn",
+     "note": "The house is used for meetings today, according to Wikipedia."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A gate with a clock",
+     "note": ""
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Date unknown",
+     "note": ""
+    }
+   },
+   "questions": [
+    {
+     "q": "Which building is it?",
+     "options": [
+      {
+       "name": "Gatehouse of the Maarten Maartenshuis, Doorn",
+       "verdict": "prime",
+       "why": "The same clock, wall anchors, window sill and arch, and it stands in Doorn."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The title says 'MM fecit MIMIII'. That is Latin for 'MM made this', followed by an odd date.",
+    "The archive places the gate between Doorn and Maarn.",
+    "Two iron wall anchors with curled tops stand on either side of the clock."
+   ],
+   "steps": [
+    {
+     "title": "Follow the letters",
+     "text": "MM fits Maarten Maartens, a writer who had a house built in Doorn around 1903."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "The gatehouse of that house has the same clock, the same anchors and the same arch."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "When was the photo taken, and by whom?",
+    "Where do the letters 'MM fecit' stand? We cannot see them in the photo."
+   ],
+   "hints": [
+    "Have you visited the Maarten Maartenshuis? Tell us where the letters 'MM fecit' are."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Poort_met_klok;_MM_fecit_MIMIII_-_Unknown_-_20520657_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 2010, the gatehouse",
+     "url": "https://commons.wikimedia.org/wiki/File:Maarten_Maartenshuis_-_Poortgebouw_2.jpg"
+    },
+    {
+     "label": "The Maarten Maartenshuis on Wikipedia (in Dutch)",
+     "url": "https://nl.wikipedia.org/wiki/Maarten_Maartenshuis"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found on Wikimedia Commons without the name of the building. A photo of 2010 shows the same clock and wall anchors."
+    }
+   ],
+   "board": {
+    "h": 1120,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20520657-clock-gate.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 19
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "'Between Doorn and Maarn'. No building, no date.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "det",
+      "kind": "photo",
+      "image": "maartenshuis-gatehouse-2010-detail.jpg",
+      "title": "Same clock and anchors, 2010",
+      "state": "known",
+      "x": 82,
+      "y": 3,
+      "w": 24
+     },
+     {
+      "id": "all",
+      "kind": "photo",
+      "image": "maartenshuis-gatehouse-2010.jpg",
+      "title": "The gatehouse, 2010",
+      "state": "known",
+      "x": 82,
+      "y": 38,
+      "w": 18
+     },
+     {
+      "id": "mm",
+      "kind": "note",
+      "text": "They fit the writer Maarten Maartens.",
+      "title": "The letters MM",
+      "state": "likely",
+      "x": 16,
+      "y": 40,
+      "w": 22
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same clock, anchors, window sill and arch.",
+      "title": "Gatehouse of the Maarten Maartenshuis, Doorn",
+      "state": "likely",
+      "x": 50,
+      "y": 50,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer and the date are unknown.",
+      "title": "When and by whom?",
+      "state": "missing",
+      "x": 18,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The heritage agency or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 52,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "det",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "det",
+      "b": "all",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "rec",
+      "b": "mm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "mm",
+      "b": "nm",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "all",
+      "b": "nm",
+      "label": "name in the title",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "907-9378",
    "slug": "907-9378-bridge-on-the-cycling-tour",
    "title": "The Bridge on the Cycling Tour",
