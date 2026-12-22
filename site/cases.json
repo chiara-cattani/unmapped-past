@@ -4657,10 +4657,12 @@
    ],
    "rejected": [
     "Schiedam Grote Kerk: six photos compared, no match.",
-    "Pelgrimvaderskerk, Delfshaven: an 18th-century front, not Gothic."
+    "Pelgrimvaderskerk, Delfshaven: an 18th-century front, not Gothic.",
+    "Strijen, Sint-Lambertuskerk: the closest look-alike. But a photo of 1930 shows no door under the choir windows, and the later door is much smaller than ours.",
+    "Barendrecht: large windows with four lights, and the door is on another side."
    ],
    "open": [
-    "Everything."
+    "Old brick churches not checked yet: Delft, IJsselmonde, Ridderkerk, Maassluis, Spijkenisse, Poortugaal and the province of Utrecht."
    ],
    "hints": [
     "A pruned, candelabra-shaped tree beside a side door is memorable: local-history groups may recognise it."
@@ -4683,6 +4685,10 @@
     {
      "date": "2026-12-18",
      "text": "Card-back angle: the handwriting gives a sender in Schiedam and an addressee in Rotterdam. The back alone cannot locate the church. Nothing says the card belongs to a congregation mailing or a numbered church series."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "About fifty old churches in Zuid-Holland and Zeeland compared by photo. No match. A door hidden from the camera could have been missed."
     }
    ],
    "board": {
