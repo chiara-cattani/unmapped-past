@@ -433,7 +433,7 @@
     "where": {
      "state": "likely",
      "answer": "Jongemastraat 9, Bolsward",
-     "note": "National monument no. 9834. In 1929 the address was Polstraat 10."
+     "note": "National monument no. 9834. Until 1950 the street was called Polstraat, and this was number 10."
     },
     "what": {
      "state": "known",
@@ -483,15 +483,14 @@
     },
     {
      "title": "Find today's address",
-     "text": "Polstraat 10 and Jongemastraat 9 carry the same monument number, 9834, and the photos show one house. We have not found out when the address changed."
+     "text": "Polstraat 10 and Jongemastraat 9 carry the same monument number, 9834. A survey of Frisian monuments explains why: the Jongemastraat was called Polstraat until 1950. It also describes number 9, with its front of 1740."
     }
    ],
    "rejected": [
     "The year 1750: there is a small X above the L."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or someone who knows Bolsward.",
-    "When did Polstraat 10 become Jongemastraat 9?"
+    "A check by the Cultural Heritage Agency or someone who knows Bolsward."
    ],
    "hints": [
     "A small card hangs beside the door in 1942, and not in the other photos. Do you know who lived or worked here during the war?"
@@ -504,6 +503,10 @@
     {
      "label": "Provisional list of Dutch monuments, Friesland (1930): Bolsward, Polstraat 10",
      "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php"
+    },
+    {
+     "label": "Monuments in the Netherlands, Friesland: Bolsward (the street was Polstraat until 1950)",
+     "url": "https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0031.php"
     },
     {
      "label": "Heritage photo of 1922, Polstraat 10",
@@ -526,6 +529,10 @@
     {
      "date": "2026-12-22",
      "text": "Found through the number of another Bolsward photo. Matched with the 1930 inventory and photos of 1922, 1929 and 2015."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "The change of address is explained: the street was renamed in 1950."
     }
    ]
   },
@@ -826,7 +833,7 @@
    "title": "The Street with the Slender Spire",
    "place": "Gasthuisstraat, Doesburg, Gelderland",
    "status": "strong-candidate",
-   "status_note": "The tower matches in every detail we can see. We consider this one found, and wait for an independent check.",
+   "status_note": "The tower and a whole row of houses match. We consider this one found, and wait for an independent check.",
    "forum": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_-_Unknown_-_20522381_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "Parked cars, a man in the road and a brick tower with a slender spire. The record gives the year 1966 and the IJssel region, but no town. The neighbour in the archive box gave the town away: Doesburg.",
@@ -861,6 +868,69 @@
        "x": 49,
        "y": 84,
        "label": "Paved strip along the kerb"
+      },
+      {
+       "x": 30,
+       "y": 56,
+       "label": "Signboard on the same house"
+      },
+      {
+       "x": 63,
+       "y": 59,
+       "label": "Round road sign"
+      },
+      {
+       "x": 17,
+       "y": 31,
+       "label": "Tall house with three windows upstairs"
+      }
+     ]
+    },
+    {
+     "file": "doesburg-gasthuisstraat-1962.jpg",
+     "caption": "The Gasthuisstraat in Doesburg in 1962, four years before the mystery photo. The row of houses on the left is the same, and so are the signboard and the round road sign.",
+     "credit": "G.Th. Delemarre, 1962, Rijksdienst voor het Cultureel Erfgoed no. 20058115, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Gedeelte_noord_wand_-_Doesburg_-_20058115_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 65,
+       "y": 28,
+       "label": "Two narrow belfry openings"
+      },
+      {
+       "x": 65,
+       "y": 36,
+       "label": "Two small slits, then a band around the tower"
+      },
+      {
+       "x": 59,
+       "y": 42,
+       "label": "Church gable left of the tower"
+      },
+      {
+       "x": 75,
+       "y": 55,
+       "label": "House with a dormer at the end of the street"
+      },
+      {
+       "x": 50,
+       "y": 86,
+       "label": "Paved strip along the kerb"
+      },
+      {
+       "x": 47,
+       "y": 53,
+       "label": "Signboard on the same house"
+      },
+      {
+       "x": 84,
+       "y": 54,
+       "label": "Round road sign"
+      },
+      {
+       "x": 28,
+       "y": 30,
+       "label": "Tall house with three windows upstairs"
       }
      ]
     },
@@ -957,6 +1027,10 @@
     {
      "title": "Compare the towers",
      "text": "Doesburg has a tower with exactly these features: the Gasthuiskerk. A heritage photo of 1993 shows it from the same street. The dark brick house on the right in 1966 is not matched yet."
+    },
+    {
+     "title": "Find the street four years earlier",
+     "text": "A heritage photo of 1962 was taken a little further back in the same street. House after house matches, and so do the signboard, the round road sign and the white letters on the road."
     }
    ],
    "rejected": [
@@ -973,6 +1047,10 @@
     {
      "label": "Original photo record (Wikimedia Commons)",
      "url": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_-_Unknown_-_20522381_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1962, Doesburg",
+     "url": "https://commons.wikimedia.org/wiki/File:Gedeelte_noord_wand_-_Doesburg_-_20058115_-_RCE.jpg"
     },
     {
      "label": "Heritage photo of 1993, Doesburg",
@@ -995,6 +1073,10 @@
     {
      "date": "2026-12-22",
      "text": "Found among the unidentified locations on Wikimedia Commons. Placed in Doesburg through a neighbouring photo and a comparison of the tower."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Photo of 1962 found with the same row of houses. This is the strongest evidence so far."
     }
    ],
    "board": {
@@ -1033,8 +1115,8 @@
      {
       "id": "a",
       "kind": "photo",
-      "image": "doesburg-gasthuisstraat-1993.jpg",
-      "title": "Doesburg, 1993",
+      "image": "doesburg-gasthuisstraat-1962.jpg",
+      "title": "Doesburg, 1962",
       "state": "known",
       "x": 16,
       "y": 38,
@@ -1087,7 +1169,7 @@
      {
       "a": "my",
       "b": "a",
-      "label": "same details",
+      "label": "same houses",
       "style": "solid"
      },
      {
@@ -2017,6 +2099,10 @@
     {
      "title": "The tram argument, again",
      "text": "Later views show a raised bank for the tram on the south side. In the mystery photo that side is still a low grass slope. So a date before 1909 is probable after all, on better grounds than our first attempt."
+    },
+    {
+     "title": "The only one on the island",
+     "text": "A newspaper article of 2000 describes the stone bridge with two arches over the Boezem and calls it unique for Goeree-Overflakkee. It got its nickname from its white railings. The article dates the demolition to 1990, a year later than our other source."
     }
    ],
    "rejected": [
@@ -2088,6 +2174,10 @@
      "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19890317_002_ART_S001_CID001"
     },
     {
+     "label": "Eilanden-Nieuws, 21 Apr 2000: the stone bridge with two arches over the Boezem, the only one of its kind on the island",
+     "url": "https://zoeken.collectiezeeland.nl/issue/eni/2000-04-21/edition/null/page/19"
+    },
+    {
      "label": "Eilanden-Nieuws, 6 Apr 1990: tram station and Witte brug, the two landmarks at the village entrance for over 70 years",
      "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19900406_005_ART_S001_CID001"
     },
@@ -2136,6 +2226,10 @@
     {
      "date": "2026-12-22",
      "text": "Old maps: a single bridge on the Boezem, and both mills in place. Archive card re-read as the view from the other side. Probable date window 1846-1909. Still a hypothesis until someone independent reviews it."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Second written source for the two arches found: a newspaper article of 2000."
     }
    ],
    "board": {
@@ -2694,7 +2788,7 @@
       {
        "name": "Goorstraat, Oosterhout (Wilhelminakanaal)",
        "verdict": "possible",
-       "why": "Same shallow arch, thin columns, flat deck and grass dykes, and a loading place in the right spot. No photo of that loading place has been found."
+       "why": "Same shallow arch, thin columns, flat deck and grass dykes, and a loading place in the right spot. An old postcard of that loading place shows sailing barges and a bare dyke, but not the bridge."
       },
       {
        "name": "Another concrete arch of the same design",
@@ -2727,6 +2821,10 @@
     {
      "title": "Name the type of bridge",
      "text": "The first concrete arches over the Wilhelminakanaal, from 1910, have the same silhouette. A photo of 1911 shows one near the Goorstraat in Oosterhout, and maps show a loading place with a straight view towards it. Other bridges were built to the same design, so this is a lead and not an answer."
+    },
+    {
+     "title": "A postcard of the loading place",
+     "text": "The town's history site has a postcard of the loading place on the Wilhelminakanaal, which opened in 1912. It shows a sailing barge at the quay and a long bare dyke on the other side, as in our card. But it seems to look the other way, so the bridge is not in it. This supports the lead without proving it."
     }
    ],
    "rejected": [
@@ -2739,7 +2837,7 @@
     "Harlingen, Stationsbrug: a postcard of about 1910 shows a flat bridge with the town right behind it."
    ],
    "open": [
-    "Which of the bridges of this design is it? A photo of the Oosterhout loading place would settle it.",
+    "Which of the bridges of this design is it? We need a photo of the Oosterhout loading place that looks north, towards the bridge.",
     "The other concrete arches of the Wilhelminakanaal and the Markkanaal have not all been compared yet."
    ],
    "hints": [
@@ -2758,6 +2856,10 @@
     {
      "label": "How the Wilhelminakanaal was built (Wikipedia)",
      "url": "https://nl.wikipedia.org/wiki/Ontstaansgeschiedenis_van_het_Wilhelminakanaal"
+    },
+    {
+     "label": "Postcard of the loading place at Oosterhout, in use from 1912 (Tijdmachine Oosterhout)",
+     "url": "https://www.tijdmachineoosterhout.nl/detailview.aspx?id=6033"
     }
    ],
    "log": [
