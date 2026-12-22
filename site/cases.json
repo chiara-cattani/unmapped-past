@@ -2764,7 +2764,8 @@
     "The spire may have small gables at its base, like a Rhineland helm. At this resolution that is not certain.",
     "One window is filled with brick and carries iron S-shaped wall anchors.",
     "The 'stone portal on the right' that the poster mentions is a pair of garden gate piers at the picture's edge, not part of the church.",
-    "The 'nursery garden' reading is unproven: it could just be a vegetable garden."
+    "The 'nursery garden' reading is unproven: it could just be a vegetable garden.",
+    "Two of the gardeners wear peaked caps, all are in shirtsleeves, and behind them stands a pavilion of birch poles. German soldiers built gardens like this behind the front in the First World War. That is a lead, not proof: no badge can be read."
    ],
    "steps": [
     {
@@ -2786,11 +2787,13 @@
    ],
    "open": [
     "Whether the tower really has base gables (needs the original scan).",
-    "Any Romanesque church with a matching tower and a side hip-roof volume."
+    "Any Romanesque church with a matching tower and a side hip-roof volume.",
+    "Whether this is a soldiers' garden in northern France or Belgium, 1914-1918."
    ],
    "hints": [
     "Look through Commons categories of Romanesque village churches with Rhenish helm spires in Limburg, the Rhineland, Hesse and Alsace.",
-    "A reverse image search would help, but it sends the picture to a third party, so we have not done it."
+    "A reverse image search would help, but it sends the picture to a third party, so we have not done it.",
+    "Do you know uniforms? Tell us whether these caps are military, and from which army."
    ],
    "evidence": [
     {
@@ -2806,6 +2809,10 @@
     {
      "date": "2026-12-18",
      "text": "Case opened and searched; no candidate yet."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "New lead: possibly German soldiers gardening behind the front. No matching church found yet."
     }
    ]
   },
