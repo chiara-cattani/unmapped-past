@@ -323,6 +323,293 @@
    }
   },
   {
+   "id": "20484887",
+   "slug": "20484887-mill-with-the-resting-cows",
+   "title": "The Mill with the Resting Cows",
+   "place": "The mill at Sloten, Friesland",
+   "status": "strong-candidate",
+   "status_note": "Mill, gate and wall stand in the same position as on a dated photo. We consider this one found, and wait for an independent check.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Molen_COLL.S.J.BOUMA,GR.VOOR_42_-_Unknown_-_20484887_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Four cows in a meadow, a mill behind a wall. The record says 'town unknown', with one word in the address field: Sloten. There are two Slotens with a mill. We asked which one it is.",
+   "images": [
+    {
+     "file": "mystery-20484887-mill.jpg",
+     "caption": "The mystery photo. The scan is small, and no date is given.",
+     "credit": "Siebe Jan Bouma, undated, Rijksdienst voor het Cultureel Erfgoed no. 20484887, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Molen_COLL.S.J.BOUMA,GR.VOOR_42_-_Unknown_-_20484887_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 69,
+       "y": 70,
+       "label": "Mill with a wooden stage"
+      },
+      {
+       "x": 42,
+       "y": 76,
+       "label": "Gate with a sloping top and an arch"
+      },
+      {
+       "x": 82,
+       "y": 81,
+       "label": "Plain wall below the mill"
+      }
+     ]
+    },
+    {
+     "file": "sloten-de-kaai-1966.jpg",
+     "caption": "The mill at Sloten in Friesland in 1966, seen from closer by. Gate on the left, wall on the right, the mill on its stage behind them.",
+     "credit": "Anton Bicker Caarten, 1966, Rijksdienst voor het Cultureel Erfgoed no. 20201005, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_met_molen_op_de_wal_en_poort_-_Sloten_-_20201005_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 67,
+       "y": 59,
+       "label": "Mill with a wooden stage"
+      },
+      {
+       "x": 29,
+       "y": 65,
+       "label": "Gate with a sloping top and an arch"
+      },
+      {
+       "x": 78,
+       "y": 73,
+       "label": "Plain wall below the mill"
+      }
+     ]
+    },
+    {
+     "file": "sloten-de-kaai-2011.jpg",
+     "caption": "The same mill in 2011. Since 2006 it has been called De Kaai, from the Frisian word for key.",
+     "credit": "Gouwenaar, 2011, via Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Molen_de_Kaai_Sloten.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Sloten, Friesland",
+     "note": "From the meadow outside the town wall."
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The corn mill De Kaai, built in 1755",
+     "note": "It stands beside one of the water gates."
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Not known",
+     "note": "Other photos by the same photographer are from 1942."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which Sloten is this?",
+     "options": [
+      {
+       "name": "Sloten in Friesland",
+       "verdict": "prime",
+       "why": "A stage mill directly behind a wall, with a gate to the left of it: that is what a photo of 1966 shows there."
+      },
+      {
+       "name": "Sloten near Amsterdam",
+       "verdict": "eliminated",
+       "why": "The mill there now was built in 1991. The older one, the Riekermolen, was a drainage mill out in the polder, not on a town wall."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The mill rises from behind a wall. It stands on a town rampart, not in a field.",
+    "To the left of the wall, half in the shade, is a gate with a sloping top.",
+    "The mill has a wooden stage all around. A miller needs that when his mill stands high.",
+    "The record gives one word: Sloten. But the town is still marked as unknown."
+   ],
+   "steps": [
+    {
+     "title": "Start with the one word",
+     "text": "Sloten can be the smallest of the Frisian cities, or the village that is now part of Amsterdam. Both have a mill."
+    },
+    {
+     "title": "Look at what stands around it",
+     "text": "A gate and a wall right below a mill are rare. In Sloten in Friesland they are still there."
+    },
+    {
+     "title": "Compare with a dated photo",
+     "text": "A heritage photo of 1966 shows gate, wall and mill in the same order. Another photo from Bouma's series had already been placed at the same mill. The arch of the gate is too dark in our photo to compare in detail."
+    }
+   ],
+   "rejected": [
+    "Sloten near Amsterdam: its present mill dates from 1991, and the older one stood in the polder."
+   ],
+   "open": [
+    "In which year was the photo taken?",
+    "A check by the Cultural Heritage Agency or someone who knows Sloten."
+   ],
+   "hints": [
+    "Do you know Sloten? Tell us from which meadow you see the gate and the mill like this."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Molen_COLL.S.J.BOUMA,GR.VOOR_42_-_Unknown_-_20484887_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1966, Sloten",
+     "url": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_met_molen_op_de_wal_en_poort_-_Sloten_-_20201005_-_RCE.jpg"
+    },
+    {
+     "label": "The mill in 2011",
+     "url": "https://commons.wikimedia.org/wiki/File:Molen_de_Kaai_Sloten.jpg"
+    },
+    {
+     "label": "Another photo from the same series, placed at this mill",
+     "url": "https://commons.wikimedia.org/wiki/File:Molen_COLL.S.J.BOUMA,GR.VOOR_42_-_Unknown_-_20475547_-_RCE.jpg"
+    },
+    {
+     "label": "History of the mill De Kaai",
+     "url": "https://nl.wikipedia.org/wiki/De_Kaai"
+    },
+    {
+     "label": "The mill of Sloten near Amsterdam",
+     "url": "https://nl.wikipedia.org/wiki/Molen_van_Sloten"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among photos without a town on Wikimedia Commons. Matched with a photo of 1966 of the mill at Sloten, Friesland."
+    }
+   ],
+   "board": {
+    "h": 820,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20484887-mill.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3,
+      "w": 21
+     },
+     {
+      "id": "re",
+      "kind": "note",
+      "title": "The record",
+      "text": "Address: Sloten. Town: unknown.",
+      "state": "known",
+      "x": 14,
+      "y": 7,
+      "w": 18
+     },
+     {
+      "id": "am",
+      "kind": "note",
+      "title": "Sloten, Amsterdam",
+      "text": "Present mill: 1991. Older mill: out in the polder.",
+      "state": "known",
+      "x": 86,
+      "y": 7,
+      "w": 19
+     },
+     {
+      "id": "a",
+      "kind": "photo",
+      "image": "sloten-de-kaai-1966.jpg",
+      "title": "Sloten, 1966",
+      "state": "known",
+      "x": 16,
+      "y": 38,
+      "w": 21
+     },
+     {
+      "id": "b",
+      "kind": "photo",
+      "image": "sloten-de-kaai-2011.jpg",
+      "title": "Sloten, 2011",
+      "state": "known",
+      "x": 84,
+      "y": 38,
+      "w": 17
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "title": "De Kaai",
+      "text": "Same mill, gate and wall.",
+      "state": "likely",
+      "x": 50,
+      "y": 57,
+      "w": 20
+     },
+     {
+      "id": "rv",
+      "kind": "missing",
+      "title": "Independent check",
+      "text": "Someone who knows Sloten still has to agree.",
+      "state": "missing",
+      "x": 50,
+      "y": 80,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "re",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "am",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "re",
+      "b": "a",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "a",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "a",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "b",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "rv",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "20522381",
    "slug": "20522381-street-with-the-slender-spire",
    "title": "The Street with the Slender Spire",
