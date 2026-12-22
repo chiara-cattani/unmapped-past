@@ -202,7 +202,7 @@ def auto_board(c):
             it["y"] = y
             nodes.append(it)
     imgs = [{"id": f"i{i}", "kind": "photo", "image": im["file"], "title": _short(im["caption"], 60), "state": "known", "w": 22}
-            for i, im in enumerate(c["images"][:3])]
+            for i, im in enumerate(c["images"])]
     known = []
     for key, label in SLOTS:
         s = c["envelope"][key]
@@ -218,10 +218,15 @@ def auto_board(c):
             missing.append({"kind": "missing", "title": T(label) + "?", "text": c["envelope"][key]["answer"], "state": "missing", "w": 18})
     for t in c["open"][:2]:
         missing.append({"kind": "missing", "title": T("Still hidden"), "text": _short(t, 110), "state": "missing", "w": 18})
-    rows = [(imgs, 3), (known[:4], 41), (ruled, 62), (missing[:4], 81)]
+    # Every exhibit goes on the board, three to a row; extra rows make the board taller.
+    photo_rows = [imgs[i:i + 3] for i in range(0, len(imgs), 3)]
+    extra = 380 * max(0, len(photo_rows) - 1)
+    H = 1000 + extra
+    rows = [(r, 30 + 380 * i) for i, r in enumerate(photo_rows)]
+    rows += [(known[:4], 410 + extra), (ruled, 620 + extra), (missing[:4], 810 + extra)]
     for items, y in rows:
         if items:
-            row(items, y)
+            row(items, round(100 * y / H, 1))
     for i, n in enumerate(nodes):
         n.setdefault("id", f"n{i}")
     first = nodes[0]["id"]
@@ -234,7 +239,7 @@ def auto_board(c):
             links.append({"a": first, "b": n["id"], "label": "", "style": "missing"})
         else:
             links.append({"a": first, "b": n["id"], "label": "", "style": "dashed" if n["state"] == "likely" or n["kind"] == "ruled" else "solid"})
-    return {"h": 1000, "nodes": nodes, "links": links}
+    return {"h": H, "nodes": nodes, "links": links}
 
 
 def board_html(c):
@@ -261,7 +266,7 @@ def board_html(c):
         if n["kind"] == "photo":
             im = by_img[n["image"]]
             cards += f"""<figure class="bnode photo {E(n['state'])}" style="{style}"><i class="bpin"></i>
-<button class="zoom" type="button" aria-label="{T('Enlarge')}: {E(n.get('title', ''))}"><div class="frame"><img src="{R}img/{E(im['file'])}" alt="{E(im['caption'])}" loading="lazy">{pins_html(im.get('pins'))}</div></button>
+<button class="zoom" type="button" aria-label="{T('Enlarge')}: {E(n.get('title', ''))}"><div class="frame"><img src="{R}img/{E(im['file'])}" alt="{E(im['caption'])}">{pins_html(im.get('pins'))}</div></button>
 <figcaption><b>{E(n.get('title', ''))}</b><span class="more"><br>{E(im['caption'])}{pinlist(im.get('pins'))}<small>{T('Credit')}: {E(im['credit'])} &middot; <a href="{E(im['source'])}" rel="noopener">{T('source')}</a></small></span></figcaption></figure>"""
         else:
             word = {"note": "", "missing": T("MISSING"), "ruled": T("RULED OUT")}[n["kind"]]

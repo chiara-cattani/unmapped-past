@@ -127,6 +127,11 @@ class BuildTests(unittest.TestCase):
                 self.assertTrue(0 <= n["x"] <= 100 and 0 <= n["y"] <= 100, f"{c['id']} {n['id']}")
                 if n["kind"] == "photo":
                     self.assertIn(n["image"], files)
+            on_board = [n["image"] for n in b["nodes"] if n["kind"] == "photo"]
+            self.assertEqual(sorted(on_board), sorted(files), f"{c['id']}: every exhibit must be on the board, once")
+            linked = {i for lk in b["links"] for i in (lk["a"], lk["b"])}
+            if len(b["nodes"]) > 1:
+                self.assertEqual(ids - linked, set(), f"{c['id']}: cards without a thread")
             for lk in b["links"]:
                 self.assertIn(lk["a"], ids)
                 self.assertIn(lk["b"], ids)

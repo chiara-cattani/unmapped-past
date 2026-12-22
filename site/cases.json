@@ -534,7 +534,571 @@
      "date": "2026-12-22",
      "text": "The change of address is explained: the street was renamed in 1950."
     }
-   ]
+   ],
+   "board": {
+    "h": 1040,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20501275-gable.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 20
+     },
+     {
+      "id": "re",
+      "kind": "note",
+      "title": "The record",
+      "text": "Kleiweidestreek, Friesland. A front of 1740. No town.",
+      "state": "known",
+      "x": 14,
+      "y": 6,
+      "w": 19
+     },
+     {
+      "id": "in",
+      "kind": "note",
+      "title": "The 1930 inventory",
+      "text": "Bolsward, Polstraat 10: a carved panel with 1740 above a double window.",
+      "state": "known",
+      "x": 86,
+      "y": 6,
+      "w": 20
+     },
+     {
+      "id": "a",
+      "kind": "photo",
+      "image": "bolsward-polstraat-1929.jpg",
+      "title": "Polstraat 10, 1929",
+      "state": "known",
+      "x": 16,
+      "y": 30,
+      "w": 19
+     },
+     {
+      "id": "b",
+      "kind": "photo",
+      "image": "bolsward-jongemastraat-2015.jpg",
+      "title": "Jongemastraat 9, 2015",
+      "state": "known",
+      "x": 84,
+      "y": 30,
+      "w": 19
+     },
+     {
+      "id": "st",
+      "kind": "note",
+      "title": "One house, two addresses",
+      "text": "The Polstraat became the Jongemastraat in 1950. Both addresses have monument number 9834.",
+      "state": "known",
+      "x": 50,
+      "y": 42,
+      "w": 22
+     },
+     {
+      "id": "dt",
+      "kind": "photo",
+      "image": "bolsward-jongemastraat-date.jpg",
+      "title": "The year, close up",
+      "state": "known",
+      "x": 84,
+      "y": 67,
+      "w": 26
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "title": "Jongemastraat 9",
+      "text": "Same carving, dormer, star and neighbours.",
+      "state": "likely",
+      "x": 50,
+      "y": 63,
+      "w": 21
+     },
+     {
+      "id": "r1",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "The year 1750: there is a small X above the L.",
+      "state": "missing",
+      "x": 16,
+      "y": 69,
+      "w": 19
+     },
+     {
+      "id": "rv",
+      "kind": "missing",
+      "title": "Independent check",
+      "text": "Someone who knows Bolsward still has to agree.",
+      "state": "missing",
+      "x": 50,
+      "y": 83,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "re",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "in",
+      "label": "same words",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "a",
+      "label": "same carving",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "b",
+      "label": "same carving",
+      "style": "solid"
+     },
+     {
+      "a": "a",
+      "b": "st",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "st",
+      "b": "b",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "b",
+      "b": "dt",
+      "label": "close-up",
+      "style": "solid"
+     },
+     {
+      "a": "st",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "dt",
+      "b": "nm",
+      "label": "small X: 1740",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "r1",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "rv",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "164394",
+   "slug": "164394-crossing-with-half-barriers",
+   "title": "The Crossing with Half Barriers",
+   "place": "Wijnvoorden, between Wijhe and Zwolle, Overijssel",
+   "status": "strong-candidate",
+   "status_note": "Two photos from the same archive, with the place in the title, show the same crossing, down to the stains on a stone. The archive has not confirmed it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:HUA-164394-Gezicht_op_een_met_AHOB_s_Automatische_Halve_Overwegbomen_beveiligde_spoorwegovergang.jpg",
+   "source_label": "Original archive record (Wikimedia Commons)",
+   "summary": "In November 1954 a railway photographer caught the barriers of a level crossing halfway. The archive describes the barriers but not the place. Two other photos in the same archive give it away.",
+   "images": [
+    {
+     "file": "mystery-164394-crossing.jpg",
+     "caption": "The mystery photo. Both barriers are halfway.",
+     "credit": "Nederlandse Spoorwegen, November 1954, Het Utrechts Archief no. 164394, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-164394-Gezicht_op_een_met_AHOB_s_Automatische_Halve_Overwegbomen_beveiligde_spoorwegovergang.jpg",
+     "pins": [
+      {
+       "x": 5,
+       "y": 54,
+       "label": "Two farmhouses across the track"
+      },
+      {
+       "x": 10.8,
+       "y": 79,
+       "label": "White marker stone"
+      },
+      {
+       "x": 38,
+       "y": 36.5,
+       "label": "Warning sign for the overhead wires"
+      },
+      {
+       "x": 83,
+       "y": 26,
+       "label": "Frame that carries the wires"
+      }
+     ]
+    },
+    {
+     "file": "wijnvoorden-168774.jpg",
+     "caption": "Photo 168774, titled Wijnvoorden. It was taken from almost the same spot.",
+     "credit": "Nederlandse Spoorwegen, 17 November 1954, Het Utrechts Archief no. 168774, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-168774-Afbeelding_van_de_met_AHOB_s_beveiligde_spoorwegovergang_te_Wijnvoorden_tussen_Wijhe_en_Zwolle_.jpg",
+     "pins": [
+      {
+       "x": 5,
+       "y": 78,
+       "label": "Two farmhouses across the track"
+      },
+      {
+       "x": 38,
+       "y": 58,
+       "label": "Warning sign for the overhead wires"
+      },
+      {
+       "x": 83,
+       "y": 46,
+       "label": "Frame that carries the wires"
+      }
+     ]
+    },
+    {
+     "file": "wijnvoorden-168773.jpg",
+     "caption": "Photo 168773, also titled Wijnvoorden, taken a few steps away.",
+     "credit": "Nederlandse Spoorwegen, 17 November 1954, Het Utrechts Archief no. 168773, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-168773-Afbeelding_van_de_met_AHOB's_beveiligde_spoorwegovergang_te_Wijnvoorden_(tussen_Wijhe_en_Zwolle).jpg",
+     "pins": [
+      {
+       "x": 7,
+       "y": 65,
+       "label": "Two farmhouses across the track"
+      },
+      {
+       "x": 4.7,
+       "y": 90,
+       "label": "White marker stone"
+      },
+      {
+       "x": 39.5,
+       "y": 40,
+       "label": "Warning sign for the overhead wires"
+      },
+      {
+       "x": 90,
+       "y": 29,
+       "label": "Frame that carries the wires"
+      }
+     ]
+    },
+    {
+     "file": "wijnvoorden-marker-stone.jpg",
+     "caption": "The marker stone, enlarged. Left: the mystery photo. Right: photo 168773. The dark stains are in the same places.",
+     "credit": "Nederlandse Spoorwegen, 1954, Het Utrechts Archief nos. 164394 and 168773, CC0, our crops",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-168773-Afbeelding_van_de_met_AHOB's_beveiligde_spoorwegovergang_te_Wijnvoorden_(tussen_Wijhe_en_Zwolle).jpg",
+     "pins": []
+    },
+    {
+     "file": "wijnvoorden-map-1955.jpg",
+     "caption": "The map of 1955. Circle: the main road crosses the railway. The name Wijnvoorden is at the bottom right.",
+     "credit": "Kadaster, via Topotijdreis; our crop and circle",
+     "source": "https://www.topotijdreis.nl/",
+     "pins": []
+    },
+    {
+     "file": "wijnvoorden-viewpoint-aerial.jpg",
+     "caption": "The crossing today. The yellow lines show our estimate of the 1954 view, looking north-east.",
+     "credit": "Aerial photo: Beeldmateriaal Nederland, via PDOK, CC BY 4.0; lines ours",
+     "source": "https://www.pdok.nl/introductie/-/article/pdok-luchtfoto-rgb-open-",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The main-road crossing at Wijnvoorden, north of Wijhe"
+    },
+    "what": {
+     "state": "known",
+     "answer": "A level crossing with automatic half barriers"
+    },
+    "when": {
+     "state": "known",
+     "answer": "November 1954, according to the archive",
+     "note": "The two matching photos are dated 17 November 1954."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which crossing is it?",
+     "options": [
+      {
+       "name": "Wijnvoorden",
+       "verdict": "prime",
+       "why": "The houses, the hut, the road lines, the frames and even the stains on the stone match two photos titled Wijnvoorden."
+      },
+      {
+       "name": "One of the other early half barriers",
+       "verdict": "eliminated",
+       "why": "There were only eleven such crossings at the end of 1954. The direct match with Wijnvoorden leaves no room for the others."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "Half barriers were brand new. A railway history site counts eleven crossings with them at the end of 1954, and names Wijnvoorden.",
+    "A brick road curves to the right, with a cycle path beside it.",
+    "Fruit trees stand behind the crossing. The map of 1955 shows orchards there."
+   ],
+   "steps": [
+    {
+     "title": "Search the same archive",
+     "text": "Railway photographers rarely took just one photo. We looked for other photos of half barriers from November 1954."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Photos 168773 and 168774 show the same houses, hut, signs, fences and road lines. Only the traffic and the barriers differ."
+    },
+    {
+     "title": "Look at the stone",
+     "text": "Signs and barriers look alike everywhere, but stains do not. The white stone has the same dark stains in both photos."
+    },
+    {
+     "title": "Find the spot on the map",
+     "text": "North of Wijhe the main road crosses the railway at a slant and bends to the right. The crossing is still there, with the cycle path on the same side."
+    }
+   ],
+   "rejected": [
+    "Another early crossing with half barriers: the match with Wijnvoorden is too exact."
+   ],
+   "open": [
+    "A check by Het Utrechts Archief or someone who knows Wijhe.",
+    "Was this photo also taken on 17 November 1954? Its record gives only the month."
+   ],
+   "hints": [
+    "Do you know the two farmhouses on the left, or do you have an old photo of this crossing?"
+   ],
+   "evidence": [
+    {
+     "label": "Original archive record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:HUA-164394-Gezicht_op_een_met_AHOB_s_Automatische_Halve_Overwegbomen_beveiligde_spoorwegovergang.jpg"
+    },
+    {
+     "label": "Archive photo 168774, Wijnvoorden",
+     "url": "https://commons.wikimedia.org/wiki/File:HUA-168774-Afbeelding_van_de_met_AHOB_s_beveiligde_spoorwegovergang_te_Wijnvoorden_tussen_Wijhe_en_Zwolle_.jpg"
+    },
+    {
+     "label": "Archive photo 168773, Wijnvoorden",
+     "url": "https://commons.wikimedia.org/wiki/File:HUA-168773-Afbeelding_van_de_met_AHOB's_beveiligde_spoorwegovergang_te_Wijnvoorden_(tussen_Wijhe_en_Zwolle).jpg"
+    },
+    {
+     "label": "History of half barriers in the Netherlands (seinwezen.net, in Dutch)",
+     "url": "https://seinwezen.net/index.php/geschiedenis/40-jaar-halve-overwegbomen"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among railway photos without a place on Wikimedia Commons. Matched with two photos titled Wijnvoorden and located on the map of 1955."
+    }
+   ],
+   "board": {
+    "h": 1200,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-164394-crossing.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2.1,
+      "w": 28
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Half barriers, November 1954, Dutch Railways. No place.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 3.2,
+      "w": 18
+     },
+     {
+      "id": "hb",
+      "kind": "note",
+      "text": "Eleven crossings had half barriers at the end of 1954. Wijnvoorden was one.",
+      "title": "Brand new",
+      "state": "known",
+      "x": 86,
+      "y": 3.2,
+      "w": 18
+     },
+     {
+      "id": "p74",
+      "kind": "photo",
+      "image": "wijnvoorden-168774.jpg",
+      "title": "Photo 168774",
+      "state": "known",
+      "x": 16,
+      "y": 29.0,
+      "w": 25
+     },
+     {
+      "id": "st",
+      "kind": "photo",
+      "image": "wijnvoorden-marker-stone.jpg",
+      "title": "The same stone, twice",
+      "state": "known",
+      "x": 50,
+      "y": 29.0,
+      "w": 22
+     },
+     {
+      "id": "p73",
+      "kind": "photo",
+      "image": "wijnvoorden-168773.jpg",
+      "title": "Photo 168773",
+      "state": "known",
+      "x": 84,
+      "y": 29.0,
+      "w": 25
+     },
+     {
+      "id": "mp",
+      "kind": "photo",
+      "image": "wijnvoorden-map-1955.jpg",
+      "title": "Map of 1955",
+      "state": "known",
+      "x": 16,
+      "y": 55.9,
+      "w": 24
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same houses, hut, signs, road lines and stone. The road bends the same way on the map.",
+      "title": "Wijnvoorden",
+      "state": "likely",
+      "x": 50,
+      "y": 57.0,
+      "w": 22
+     },
+     {
+      "id": "ai",
+      "kind": "photo",
+      "image": "wijnvoorden-viewpoint-aerial.jpg",
+      "title": "The crossing today",
+      "state": "likely",
+      "x": 84,
+      "y": 55.9,
+      "w": 26
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "A check by the archive or someone who knows Wijhe.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 33,
+      "y": 85,
+      "w": 22
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "Probably 17 November 1954, like the other two photos.",
+      "title": "The exact day",
+      "state": "missing",
+      "x": 67,
+      "y": 85,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "hb",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p74",
+      "label": "almost the same spot",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "st",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p73",
+      "label": "same scene",
+      "style": "solid"
+     },
+     {
+      "a": "st",
+      "b": "p73",
+      "label": "same stains",
+      "style": "solid"
+     },
+     {
+      "a": "p74",
+      "b": "nm",
+      "label": "named in the title",
+      "style": "solid"
+     },
+     {
+      "a": "p73",
+      "b": "nm",
+      "label": "named in the title",
+      "style": "solid"
+     },
+     {
+      "a": "mp",
+      "b": "nm",
+      "label": "same bend",
+      "style": "solid"
+     },
+     {
+      "a": "ai",
+      "b": "nm",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
   },
   {
    "id": "20484887",
@@ -1080,7 +1644,7 @@
     }
    ],
    "board": {
-    "h": 820,
+    "h": 1000,
     "nodes": [
      {
       "id": "my",
@@ -1119,7 +1683,7 @@
       "title": "Doesburg, 1962",
       "state": "known",
       "x": 16,
-      "y": 38,
+      "y": 32,
       "w": 22
      },
      {
@@ -1129,8 +1693,18 @@
       "title": "Doesburg, 2020",
       "state": "known",
       "x": 84,
-      "y": 38,
+      "y": 33,
       "w": 22
+     },
+     {
+      "id": "c",
+      "kind": "photo",
+      "image": "doesburg-gasthuisstraat-1993.jpg",
+      "title": "Doesburg, 1993",
+      "state": "known",
+      "x": 16,
+      "y": 63,
+      "w": 21
      },
      {
       "id": "nm",
@@ -1139,7 +1713,7 @@
       "text": "Same spire, openings, slits and gable.",
       "state": "likely",
       "x": 50,
-      "y": 52,
+      "y": 47,
       "w": 20
      },
      {
@@ -1149,7 +1723,7 @@
       "text": "Someone who knows Doesburg still has to agree.",
       "state": "missing",
       "x": 50,
-      "y": 78,
+      "y": 74,
       "w": 24
      }
     ],
@@ -1201,6 +1775,12 @@
       "b": "rv",
       "label": "",
       "style": "missing"
+     },
+     {
+      "a": "c",
+      "b": "nm",
+      "label": "same tower",
+      "style": "solid"
      }
     ]
    },
@@ -1803,7 +2383,250 @@
      "date": "2026-12-22",
      "text": "Viewpoint reconstructed from the side of the door: just south of the railway, by the old level crossing."
     }
-   ]
+   ],
+   "board": {
+    "h": 1200,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-155580-train-mill.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 28
+     },
+     {
+      "id": "tr",
+      "kind": "note",
+      "title": "The train",
+      "text": "Trainset 3212, new in 1981 or 1982, for the quiet lines in the north.",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "ln",
+      "kind": "note",
+      "title": "The line",
+      "text": "From March 1982 these trains ran between Groningen and Leeuwarden.",
+      "state": "known",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "d",
+      "kind": "photo",
+      "image": "mystery-155580-detail.jpg",
+      "title": "The mill, enlarged",
+      "state": "known",
+      "x": 50,
+      "y": 27,
+      "w": 17
+     },
+     {
+      "id": "p10",
+      "kind": "photo",
+      "image": "visvliet-hilmahuister-2010.jpg",
+      "title": "Visvliet, 2010",
+      "state": "known",
+      "x": 16,
+      "y": 27,
+      "w": 19
+     },
+     {
+      "id": "p14",
+      "kind": "photo",
+      "image": "visvliet-hilmahuister-2014.jpg",
+      "title": "Visvliet, 2014",
+      "state": "known",
+      "x": 84,
+      "y": 26,
+      "w": 23
+     },
+     {
+      "id": "mp",
+      "kind": "photo",
+      "image": "visvliet-map-1980.jpg",
+      "title": "Map of 1980",
+      "state": "known",
+      "x": 17,
+      "y": 52,
+      "w": 25
+     },
+     {
+      "id": "ai",
+      "kind": "photo",
+      "image": "visvliet-viewpoint-aerial.jpg",
+      "title": "The viewpoint, from the air",
+      "state": "known",
+      "x": 82,
+      "y": 49,
+      "w": 28
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "title": "Hilmahuister mill",
+      "text": "Same rod, sail openings, white band and door. The side of the door fits too.",
+      "state": "likely",
+      "x": 50,
+      "y": 53,
+      "w": 22
+     },
+     {
+      "id": "r1",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Koningslaagte at Zuidwolde: too far from the track and not in open land.",
+      "state": "missing",
+      "x": 15,
+      "y": 75,
+      "w": 19
+     },
+     {
+      "id": "r3",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "The Westerhorner mill: raised ground with buildings and a sluice.",
+      "state": "missing",
+      "x": 85,
+      "y": 75,
+      "w": 19
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "title": "The trees",
+      "text": "The row of trees in the background has not been matched yet.",
+      "state": "missing",
+      "x": 31,
+      "y": 88,
+      "w": 22
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "title": "A photo of the time",
+      "text": "A photo of this mill from about 1978 to 1990 would settle it.",
+      "state": "missing",
+      "x": 50,
+      "y": 75,
+      "w": 22
+     },
+     {
+      "id": "m3",
+      "kind": "missing",
+      "title": "Independent check",
+      "text": "A check by the archive or someone who knows Visvliet.",
+      "state": "missing",
+      "x": 69,
+      "y": 88,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "tr",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "tr",
+      "b": "ln",
+      "label": "ran here",
+      "style": "solid"
+     },
+     {
+      "a": "ln",
+      "b": "p14",
+      "label": "seen from the train",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "d",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "d",
+      "b": "p10",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "d",
+      "b": "p14",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "mp",
+      "b": "nm",
+      "label": "beside the railway",
+      "style": "solid"
+     },
+     {
+      "a": "p14",
+      "b": "ai",
+      "label": "side of the door",
+      "style": "solid"
+     },
+     {
+      "a": "ai",
+      "b": "nm",
+      "label": "viewpoint fits",
+      "style": "dashed"
+     },
+     {
+      "a": "p10",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "d",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "r1",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "r3",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m3",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
   },
   {
    "id": "8474",
@@ -2272,13 +3095,13 @@
     }
    ],
    "board": {
-    "h": 1420,
+    "h": 1560,
     "nodes": [
      {
       "id": "my",
       "kind": "photo",
       "x": 50,
-      "y": 3,
+      "y": 2.7,
       "w": 22,
       "state": "known",
       "image": "mystery-8474.jpg",
@@ -2288,7 +3111,7 @@
       "id": "cam",
       "kind": "note",
       "x": 15,
-      "y": 4,
+      "y": 3.6,
       "w": 17,
       "state": "known",
       "title": "What the photo shows",
@@ -2298,7 +3121,7 @@
       "id": "mills",
       "kind": "photo",
       "x": 85,
-      "y": 4,
+      "y": 3.6,
       "w": 16,
       "state": "known",
       "image": "mystery-8474-mills.jpg",
@@ -2308,7 +3131,7 @@
       "id": "pc27",
       "kind": "photo",
       "x": 16,
-      "y": 26,
+      "y": 23.7,
       "w": 15,
       "state": "likely",
       "image": "postcard-boezemweg-1927.jpg",
@@ -2318,7 +3141,7 @@
       "id": "pc30",
       "kind": "photo",
       "x": 36,
-      "y": 26,
+      "y": 23.7,
       "w": 15,
       "state": "likely",
       "image": "postcard-boezemweg-1930.jpg",
@@ -2328,7 +3151,7 @@
       "id": "one",
       "kind": "note",
       "x": 26,
-      "y": 39.5,
+      "y": 35.5,
       "w": 15,
       "state": "likely",
       "title": "One source, not two",
@@ -2338,17 +3161,27 @@
       "id": "map",
       "kind": "photo",
       "x": 63,
-      "y": 26,
+      "y": 23.7,
       "w": 15,
       "state": "likely",
       "image": "map-1880-boezem.jpg",
       "title": "1880 map: one bridge, three mills"
      },
      {
+      "id": "m18",
+      "kind": "photo",
+      "image": "map-1918-boezem.jpg",
+      "title": "Map of 1918",
+      "state": "known",
+      "x": 84,
+      "y": 86,
+      "w": 16
+     },
+     {
       "id": "p37",
       "kind": "photo",
       "x": 13,
-      "y": 53,
+      "y": 50,
       "w": 15,
       "state": "likely",
       "image": "local-history-37.jpg",
@@ -2358,7 +3191,7 @@
       "id": "p31",
       "kind": "photo",
       "x": 33,
-      "y": 53,
+      "y": 50,
       "w": 15,
       "state": "likely",
       "image": "local-history-31.jpg",
@@ -2368,7 +3201,7 @@
       "id": "p36",
       "kind": "photo",
       "x": 53,
-      "y": 53,
+      "y": 50,
       "w": 15,
       "state": "likely",
       "image": "local-history-36.jpg",
@@ -2378,7 +3211,7 @@
       "id": "p32",
       "kind": "photo",
       "x": 73,
-      "y": 53,
+      "y": 50,
       "w": 15,
       "state": "likely",
       "image": "local-history-32.jpg",
@@ -2388,7 +3221,7 @@
       "id": "p33",
       "kind": "photo",
       "x": 91,
-      "y": 53,
+      "y": 50,
       "w": 14,
       "state": "likely",
       "image": "local-history-33.jpg",
@@ -2398,7 +3231,7 @@
       "id": "mbridge",
       "kind": "note",
       "x": 22,
-      "y": 76,
+      "y": 69.2,
       "w": 18,
       "state": "likely",
       "title": "THE WITTE BRUG?",
@@ -2408,7 +3241,7 @@
       "id": "mmill",
       "kind": "note",
       "x": 80,
-      "y": 76,
+      "y": 69.2,
       "w": 19,
       "state": "likely",
       "title": "THE TWO MILLS",
@@ -2418,7 +3251,7 @@
       "id": "myear",
       "kind": "note",
       "x": 62,
-      "y": 79,
+      "y": 71.9,
       "w": 16,
       "state": "likely",
       "title": "WHEN?",
@@ -2428,7 +3261,7 @@
       "id": "rev",
       "kind": "missing",
       "x": 50,
-      "y": 89,
+      "y": 81.0,
       "w": 24,
       "state": "missing",
       "title": "INDEPENDENT REVIEW",
@@ -2438,7 +3271,7 @@
       "id": "rhc",
       "kind": "photo",
       "x": 44,
-      "y": 76,
+      "y": 69.2,
       "w": 17,
       "state": "known",
       "image": "rhc-boezem-card20.jpg",
@@ -2570,6 +3403,18 @@
       "a": "my",
       "b": "rhc",
       "label": "two arches",
+      "style": "solid"
+     },
+     {
+      "a": "mmill",
+      "b": "m18",
+      "label": "both on the map",
+      "style": "solid"
+     },
+     {
+      "a": "myear",
+      "b": "m18",
+      "label": "tram line shown",
       "style": "solid"
      }
     ]
@@ -2922,7 +3767,196 @@
      "date": "2026-12-22",
      "text": "First real lead: the bridge has the design of the 1910-11 concrete arches of the Wilhelminakanaal, and Oosterhout has a loading place with the right view. Harlingen rejected."
     }
-   ]
+   ],
+   "board": {
+    "h": 1060,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "harbour-8456.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 30
+     },
+     {
+      "id": "bo",
+      "kind": "note",
+      "title": "The boats",
+      "text": "Sailing barges were everywhere. They do not point to a place.",
+      "state": "known",
+      "x": 13,
+      "y": 5,
+      "w": 18
+     },
+     {
+      "id": "pc",
+      "kind": "note",
+      "title": "A postcard",
+      "text": "Loading place at Oosterhout, in use from 1912: a barge and a bare dyke, but no bridge.",
+      "state": "known",
+      "x": 87,
+      "y": 5,
+      "w": 19
+     },
+     {
+      "id": "d",
+      "kind": "photo",
+      "image": "harbour-8456-bridge.jpg",
+      "title": "The bridge, enlarged",
+      "state": "known",
+      "x": 50,
+      "y": 30,
+      "w": 20
+     },
+     {
+      "id": "br",
+      "kind": "photo",
+      "image": "bridge-oosterhout-1911.jpg",
+      "title": "Bridge at Oosterhout, 1911",
+      "state": "known",
+      "x": 16,
+      "y": 30,
+      "w": 24
+     },
+     {
+      "id": "mp",
+      "kind": "photo",
+      "image": "map-1935-oosterhout.jpg",
+      "title": "The canal at Oosterhout, map view of 1935",
+      "state": "known",
+      "x": 84,
+      "y": 29,
+      "w": 22
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "title": "Oosterhout?",
+      "text": "The same design of bridge, and a loading place with a straight view. The spot is not proven.",
+      "state": "likely",
+      "x": 50,
+      "y": 55,
+      "w": 22
+     },
+     {
+      "id": "r1",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Harlingen Oosterbrug: an iron lift bridge.",
+      "state": "missing",
+      "x": 16,
+      "y": 63,
+      "w": 19
+     },
+     {
+      "id": "r2",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Gorinchem Lingehaven and Bussum harbour: town buildings stand behind, unlike the card.",
+      "state": "missing",
+      "x": 84,
+      "y": 64,
+      "w": 19
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "title": "The view north",
+      "text": "A photo of the Oosterhout loading place that shows the bridge.",
+      "state": "missing",
+      "x": 32,
+      "y": 81,
+      "w": 23
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "title": "The other bridges",
+      "text": "The other arches of this design have not all been compared.",
+      "state": "missing",
+      "x": 68,
+      "y": 81,
+      "w": 23
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "bo",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "my",
+      "b": "pc",
+      "label": "barge and dyke",
+      "style": "dashed"
+     },
+     {
+      "a": "pc",
+      "b": "mp",
+      "label": "loading place",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "d",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "d",
+      "b": "br",
+      "label": "same design",
+      "style": "solid"
+     },
+     {
+      "a": "br",
+      "b": "nm",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "mp",
+      "b": "nm",
+      "label": "straight view",
+      "style": "dashed"
+     },
+     {
+      "a": "d",
+      "b": "nm",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "r1",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "r2",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
   },
   {
    "id": "8381g",
