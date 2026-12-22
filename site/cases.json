@@ -323,6 +323,309 @@
    }
   },
   {
+   "id": "20522381",
+   "slug": "20522381-street-with-the-slender-spire",
+   "title": "The Street with the Slender Spire",
+   "place": "Gasthuisstraat, Doesburg, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "The tower matches in every detail we can see. We consider this one found, and wait for an independent check.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_-_Unknown_-_20522381_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Parked cars, a man in the road and a brick tower with a slender spire. The record gives the year 1966 and the IJssel region, but no town. The neighbour in the archive box gave the town away: Doesburg.",
+   "images": [
+    {
+     "file": "mystery-20522381-street.jpg",
+     "caption": "The mystery photo of 1966. The people are not identified.",
+     "credit": "B. Rozendaal, 1966, Rijksdienst voor het Cultureel Erfgoed no. 20522381, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_-_Unknown_-_20522381_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 45,
+       "y": 27,
+       "label": "Two narrow belfry openings"
+      },
+      {
+       "x": 45,
+       "y": 37,
+       "label": "Two small slits, then a band around the tower"
+      },
+      {
+       "x": 38,
+       "y": 38,
+       "label": "Church gable left of the tower"
+      },
+      {
+       "x": 53,
+       "y": 57,
+       "label": "House with a dormer at the end of the street"
+      },
+      {
+       "x": 49,
+       "y": 84,
+       "label": "Paved strip along the kerb"
+      }
+     ]
+    },
+    {
+     "file": "doesburg-gasthuisstraat-1993.jpg",
+     "caption": "The Gasthuisstraat in Doesburg in May 1993, with the tower of the Gasthuiskerk. The camera stands in another part of the same street.",
+     "credit": "Paul van Galen, 1993, Rijksdienst voor het Cultureel Erfgoed no. 20284353, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_-_Doesburg_-_20284353_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 41,
+       "y": 35,
+       "label": "Two narrow belfry openings"
+      },
+      {
+       "x": 41,
+       "y": 43,
+       "label": "Two small slits, then a band around the tower"
+      },
+      {
+       "x": 35,
+       "y": 46,
+       "label": "Church gable left of the tower"
+      },
+      {
+       "x": 48,
+       "y": 61,
+       "label": "House with a dormer at the end of the street"
+      },
+      {
+       "x": 52,
+       "y": 88,
+       "label": "Paved strip along the kerb"
+      }
+     ]
+    },
+    {
+     "file": "doesburg-gasthuisstraat-2020.jpg",
+     "caption": "The same street in 2020. On the left is the Waag, at the end the same tower.",
+     "credit": "Roger Veringmeier, 2020, via Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gasthuisstraat_met_links_de_Waag_en_op_de_achtergrond_de_Gasthuiskerk_Doesburg.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Gasthuisstraat, Doesburg",
+     "note": "Looking towards the Gasthuiskerk."
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The tower of the Gasthuiskerk",
+     "note": ""
+    },
+    "when": {
+     "state": "known",
+     "answer": "1966, according to the archive",
+     "note": "The cars fit that decade."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which town on the IJssel has this tower?",
+     "options": [
+      {
+       "name": "Gasthuisstraat, Doesburg",
+       "verdict": "prime",
+       "why": "The spire, the openings, the slits, the band and the church gable are all in the same place."
+      },
+      {
+       "name": "Kampen, Buitenkerk",
+       "verdict": "eliminated",
+       "why": "That tower is much broader and its spire is shorter."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "High in the tower are two narrow openings, close together.",
+    "The church stands to the left of the tower, with its gable against it.",
+    "The record says only 'IJsselstreek': the region along the river IJssel.",
+    "The photo has a neighbour: three numbers earlier, the same photographer took a town hall and a hotel."
+   ],
+   "steps": [
+    {
+     "title": "Try the towns on the IJssel",
+     "text": "Kampen came first. The Buitenkerk has a tower at the end of a street too, but it is much broader."
+    },
+    {
+     "title": "Look at the neighbours in the archive",
+     "text": "Photo 20522378, by the same photographer, was also filed as 'unknown'. It shows the hotel Hof Gelria, and other volunteers had already placed it in Doesburg."
+    },
+    {
+     "title": "Compare the towers",
+     "text": "Doesburg has a tower with exactly these features: the Gasthuiskerk. A heritage photo of 1993 shows it from the same street. The dark brick house on the right in 1966 is not matched yet."
+    }
+   ],
+   "rejected": [
+    "Kampen, Buitenkerk: broader tower, shorter spire."
+   ],
+   "open": [
+    "From which house number was the photo taken?",
+    "A check by the Cultural Heritage Agency or someone who knows Doesburg."
+   ],
+   "hints": [
+    "Do you know Doesburg? Look for the dark brick house with the tall shop window on the right."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_-_Unknown_-_20522381_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1993, Doesburg",
+     "url": "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_-_Doesburg_-_20284353_-_RCE.jpg"
+    },
+    {
+     "label": "The Gasthuisstraat in 2020",
+     "url": "https://commons.wikimedia.org/wiki/File:Gasthuisstraat_met_links_de_Waag_en_op_de_achtergrond_de_Gasthuiskerk_Doesburg.jpg"
+    },
+    {
+     "label": "Neighbouring photo 20522378: town hall and hotel Hof Gelria",
+     "url": "https://commons.wikimedia.org/wiki/File:Stadhuis_en_hotel_%22HOF_GELRIA%22_-_Unknown_-_20522378_-_RCE.jpg"
+    },
+    {
+     "label": "The Gasthuiskerk from the side, 2015",
+     "url": "https://commons.wikimedia.org/wiki/File:20150410_Gasthuiskerk_Doesburg.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among the unidentified locations on Wikimedia Commons. Placed in Doesburg through a neighbouring photo and a comparison of the tower."
+    }
+   ],
+   "board": {
+    "h": 820,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20522381-street.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3,
+      "w": 26
+     },
+     {
+      "id": "re",
+      "kind": "note",
+      "title": "The record",
+      "text": "IJssel region, 1966. Town unknown.",
+      "state": "known",
+      "x": 13,
+      "y": 7,
+      "w": 18
+     },
+     {
+      "id": "nb",
+      "kind": "note",
+      "title": "The neighbour",
+      "text": "Photo 20522378: hotel Hof Gelria, Doesburg.",
+      "state": "known",
+      "x": 87,
+      "y": 7,
+      "w": 19
+     },
+     {
+      "id": "a",
+      "kind": "photo",
+      "image": "doesburg-gasthuisstraat-1993.jpg",
+      "title": "Doesburg, 1993",
+      "state": "known",
+      "x": 16,
+      "y": 38,
+      "w": 22
+     },
+     {
+      "id": "b",
+      "kind": "photo",
+      "image": "doesburg-gasthuisstraat-2020.jpg",
+      "title": "Doesburg, 2020",
+      "state": "known",
+      "x": 84,
+      "y": 38,
+      "w": 22
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "title": "Gasthuiskerk",
+      "text": "Same spire, openings, slits and gable.",
+      "state": "likely",
+      "x": 50,
+      "y": 52,
+      "w": 20
+     },
+     {
+      "id": "rv",
+      "kind": "missing",
+      "title": "Independent check",
+      "text": "Someone who knows Doesburg still has to agree.",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "re",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nb",
+      "label": "same batch",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "a",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "nb",
+      "b": "b",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "a",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "b",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "rv",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "160496",
    "slug": "160496-mill-and-electric-train",
    "title": "The Mill and the Electric Train",
