@@ -5316,6 +5316,10 @@
     {
      "date": "2026-12-22",
      "text": "New lead: possibly German soldiers gardening behind the front. No matching church found yet."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "The French heritage registers were searched by text for a church of chalk and brick. Nothing useful came up. A clue about the region would help."
     }
    ],
    "board": {
@@ -5824,14 +5828,20 @@
     {
      "title": "Compare picture to picture",
      "text": "Nothing is listed as a candidate until a facade or structure has been compared with the photo."
+    },
+    {
+     "title": "Look through the mill databases",
+     "text": "We looked at more than 500 pictures of watermills in Voeren, the east of the province of Liège and Dutch South Limburg. No mill has both a timber wheel and a brick wall on dressed stone next to it. Many mills have no old picture online, so they are not ruled out."
     }
    ],
    "rejected": [
-    "The Janssen mill at 's-Gravenvoeren: today's wheel is metal. Only deprioritised, not compared."
+    "The Janssen mill at 's-Gravenvoeren: today's wheel is metal. Only deprioritised, not compared.",
+    "Saive, Saivelette and Housse (Liège): a different wheel, wall or setting.",
+    "Molen op de Meulenberg, 's-Gravenvoeren: a metal wheel and a different wall."
    ],
    "open": [
     "A mill whose timber wheel, flume and wall can be compared with this picture.",
-    "The molendatabase by province still has to be browsed by hand."
+    "Mills not checked yet: the west of the province of Liège, Namur, Belgian Luxembourg and the Eifel."
    ],
    "hints": [
     "The molendatabase can be filtered by province and drive type; looking for overshot timber wheels recorded before 1930 would help."
@@ -5850,6 +5860,10 @@
     {
      "date": "2026-12-18",
      "text": "Case opened and searched; no candidate yet."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "More than 500 mill pictures checked, no match. The search moves on to other regions."
     }
    ],
    "board": {

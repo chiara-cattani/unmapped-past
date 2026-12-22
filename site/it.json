@@ -749,7 +749,6 @@
  "The poster says the family on the walkway belong to the mill; the group above do not.": "Secondo chi ha pubblicato la foto, la famiglia sulla passerella è quella del mulino; il gruppo in alto no.",
  "The Janssen mill at 's-Gravenvoeren: today's wheel is metal. Only deprioritised, not compared.": "Il mulino Janssen a 's-Gravenvoeren: la ruota di oggi è di metallo. Solo messo in secondo piano, non confrontato.",
  "A mill whose timber wheel, flume and wall can be compared with this picture.": "Un mulino di cui si possano confrontare ruota in legno, canale e muro con questa immagine.",
- "The molendatabase by province still has to be browsed by hand.": "La Molendatabase va ancora sfogliata a mano, provincia per provincia.",
  "The molendatabase can be filtered by province and drive type; looking for overshot timber wheels recorded before 1930 would help.": "La Molendatabase si può filtrare per provincia e tipo di azionamento; aiuterebbe cercare ruote di legno alimentate dall'alto documentate prima del 1930.",
  "Dutch mill database": "Banca dati dei mulini olandesi",
  "House Number 82": "Numero civico 82",
@@ -1197,5 +1196,12 @@
  "Dongen, Tilburg and Son have only movable bridges near the harbour. The arch at Oirschot has thick supports.": "Dongen, Tilburg e Son hanno solo ponti mobili vicino al porto. L'arco di Oirschot ha sostegni spessi.",
  "The quay on the left": "La banchina a sinistra",
  "The photo has a quay on the left. The 1935 map puts the loading place on the right.": "Nella foto la banchina è a sinistra. La mappa del 1935 mette il luogo di carico a destra.",
- "Cold case with a strong lead: the bridge matches the concrete arch at Oosterhout, the canal bends the same way, and the other harbours we checked are ruled out. A photo that shows harbour and bridge together is still missing.": "Caso freddo con una pista forte: il ponte corrisponde all'arco in cemento di Oosterhout, il canale piega dallo stesso lato e gli altri porti controllati sono esclusi. Manca ancora una foto che mostri insieme porto e ponte."
+ "Cold case with a strong lead: the bridge matches the concrete arch at Oosterhout, the canal bends the same way, and the other harbours we checked are ruled out. A photo that shows harbour and bridge together is still missing.": "Caso freddo con una pista forte: il ponte corrisponde all'arco in cemento di Oosterhout, il canale piega dallo stesso lato e gli altri porti controllati sono esclusi. Manca ancora una foto che mostri insieme porto e ponte.",
+ "Look through the mill databases": "Sfogliare le banche dati dei mulini",
+ "We looked at more than 500 pictures of watermills in Voeren, the east of the province of Liège and Dutch South Limburg. No mill has both a timber wheel and a brick wall on dressed stone next to it. Many mills have no old picture online, so they are not ruled out.": "Abbiamo guardato più di 500 immagini di mulini ad acqua a Voeren, nell'est della provincia di Liegi e nel Limburgo meridionale olandese. Nessun mulino ha sia una ruota di legno sia, accanto, un muro di mattoni su pietra squadrata. Di molti mulini non c'è una foto antica online, quindi non sono esclusi.",
+ "Saive, Saivelette and Housse (Liège): a different wheel, wall or setting.": "Saive, Saivelette e Housse (Liegi): ruota, muro o ambiente diversi.",
+ "Molen op de Meulenberg, 's-Gravenvoeren: a metal wheel and a different wall.": "Molen op de Meulenberg, 's-Gravenvoeren: ruota di metallo e muro diverso.",
+ "Mills not checked yet: the west of the province of Liège, Namur, Belgian Luxembourg and the Eifel.": "Mulini non ancora controllati: l'ovest della provincia di Liegi, Namur, il Lussemburgo belga e l'Eifel.",
+ "More than 500 mill pictures checked, no match. The search moves on to other regions.": "Controllate più di 500 immagini di mulini, nessuna corrispondenza. La ricerca continua in altre regioni.",
+ "The French heritage registers were searched by text for a church of chalk and brick. Nothing useful came up. A clue about the region would help.": "Cercata nei registri francesi del patrimonio, per testo, una chiesa in pietra calcarea bianca e mattoni. Nessun risultato utile. Servirebbe un indizio sulla regione."
 }

@@ -401,7 +401,6 @@
  "The poster says the family on the walkway belong to the mill; the group above do not.": "Volgens de plaatser hoort het gezin op de loopbrug bij de molen; de groep erboven niet.",
  "The Janssen mill at 's-Gravenvoeren: today's wheel is metal. Only deprioritised, not compared.": "De molen van Janssen in 's-Gravenvoeren: het rad van nu is van metaal. Alleen lager op de lijst gezet, niet vergeleken.",
  "A mill whose timber wheel, flume and wall can be compared with this picture.": "Een molen waarvan het houten rad, de goot en de muur met deze foto kunnen worden vergeleken.",
- "The molendatabase by province still has to be browsed by hand.": "De molendatabase moet nog per provincie met de hand worden doorgenomen.",
  "The molendatabase can be filtered by province and drive type; looking for overshot timber wheels recorded before 1930 would help.": "De molendatabase kan worden gefilterd op provincie en aandrijving; zoeken naar houten bovenslagraderen die vóór 1930 zijn vastgelegd, zou helpen.",
  "Dutch mill database": "Nederlandse molendatabase",
  "House Number 82": "Huisnummer 82",
@@ -1198,5 +1197,12 @@
  "Dongen, Tilburg and Son have only movable bridges near the harbour. The arch at Oirschot has thick supports.": "Dongen, Tilburg en Son hebben alleen beweegbare bruggen bij de haven. De boog in Oirschot heeft dikke steunen.",
  "The quay on the left": "De kade links",
  "The photo has a quay on the left. The 1935 map puts the loading place on the right.": "Op de foto ligt de kade links. De kaart van 1935 zet de losplaats rechts.",
- "Cold case with a strong lead: the bridge matches the concrete arch at Oosterhout, the canal bends the same way, and the other harbours we checked are ruled out. A photo that shows harbour and bridge together is still missing.": "Cold case met een sterk spoor: de brug lijkt op de betonnen boog bij Oosterhout, het kanaal buigt dezelfde kant op en de andere havens die we bekeken zijn uitgesloten. Een foto met haven én brug samen ontbreekt nog."
+ "Cold case with a strong lead: the bridge matches the concrete arch at Oosterhout, the canal bends the same way, and the other harbours we checked are ruled out. A photo that shows harbour and bridge together is still missing.": "Cold case met een sterk spoor: de brug lijkt op de betonnen boog bij Oosterhout, het kanaal buigt dezelfde kant op en de andere havens die we bekeken zijn uitgesloten. Een foto met haven én brug samen ontbreekt nog.",
+ "Look through the mill databases": "De molendatabases doorkijken",
+ "We looked at more than 500 pictures of watermills in Voeren, the east of the province of Liège and Dutch South Limburg. No mill has both a timber wheel and a brick wall on dressed stone next to it. Many mills have no old picture online, so they are not ruled out.": "We bekeken meer dan 500 afbeeldingen van watermolens in Voeren, het oosten van de provincie Luik en Zuid-Limburg. Geen enkele molen heeft én een houten rad én een bakstenen muur op natuursteen ernaast. Van veel molens staat geen oude foto online; die zijn dus niet uitgesloten.",
+ "Saive, Saivelette and Housse (Liège): a different wheel, wall or setting.": "Saive, Saivelette en Housse (Luik): een ander rad, een andere muur of een andere omgeving.",
+ "Molen op de Meulenberg, 's-Gravenvoeren: a metal wheel and a different wall.": "Molen op de Meulenberg, 's-Gravenvoeren: een metalen rad en een andere muur.",
+ "Mills not checked yet: the west of the province of Liège, Namur, Belgian Luxembourg and the Eifel.": "Nog niet bekeken: molens in het westen van de provincie Luik, Namen, Belgisch-Luxemburg en de Eifel.",
+ "More than 500 mill pictures checked, no match. The search moves on to other regions.": "Meer dan 500 molenfoto's bekeken, geen match. De zoektocht gaat verder in andere streken.",
+ "The French heritage registers were searched by text for a church of chalk and brick. Nothing useful came up. A clue about the region would help.": "In de Franse erfgoedregisters op tekst gezocht naar een kerk van krijtsteen en baksteen. Dat leverde niets bruikbaars op. Een aanwijzing over de streek zou helpen."
 }
