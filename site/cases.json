@@ -1071,6 +1071,409 @@
    }
   },
   {
+   "id": "907-9378",
+   "slug": "907-9378-bridge-on-the-cycling-tour",
+   "title": "The Bridge on the Cycling Tour",
+   "place": "Drawbridge in Purmerend, Noord-Holland",
+   "status": "strong-candidate",
+   "status_note": "The bridge and the house beside it match in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9378.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Riders in the Tour of the Netherlands cross a drawbridge on 8 August 1956. The record names the race, but not the place. Another photo of the same day shows the same bridge, and its caption says Purmerend.",
+   "images": [
+    {
+     "file": "mystery-907-9378-bridge.jpg",
+     "caption": "The mystery photo. The white area is damage on the negative.",
+     "credit": "Harry Pot / Anefo, 1956, Nationaal Archief no. 907-9378, CC0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9378.jpg",
+     "pins": [
+      {
+       "x": 11,
+       "y": 35,
+       "label": "Window shaped like a clover leaf"
+      },
+      {
+       "x": 12,
+       "y": 68,
+       "label": "Door with a patterned window above it"
+      },
+      {
+       "x": 59,
+       "y": 46,
+       "label": "Round openings in the bridge"
+      },
+      {
+       "x": 92,
+       "y": 49,
+       "label": "Sign with the limit of 8000 kg"
+      }
+     ]
+    },
+    {
+     "file": "mystery-907-9383-bridge.jpg",
+     "caption": "A second mystery photo of the same bridge, number 907-9383.",
+     "credit": "Harry Pot / Anefo, 1956, Nationaal Archief no. 907-9383, CC0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9383.jpg",
+     "pins": [
+      {
+       "x": 7,
+       "y": 34,
+       "label": "Window shaped like a clover leaf"
+      },
+      {
+       "x": 8,
+       "y": 67,
+       "label": "Door with a patterned window above it"
+      },
+      {
+       "x": 55,
+       "y": 47,
+       "label": "Round openings in the bridge"
+      },
+      {
+       "x": 85,
+       "y": 51,
+       "label": "Sign with the limit of 8000 kg"
+      }
+     ]
+    },
+    {
+     "file": "purmerend-bridge-907-9360.jpg",
+     "caption": "Photo 907-9360, same day, same photographer. The caption says 'passing through Purmerend'.",
+     "credit": "Harry Pot / Anefo, 1956, Nationaal Archief no. 907-9360, CC0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Derde_etappe_Ronde_van_Nederland_Doorkomst_Purmerend,_Bestanddeelnr_907-9360.jpg",
+     "pins": [
+      {
+       "x": 5,
+       "y": 35,
+       "label": "Window shaped like a clover leaf"
+      },
+      {
+       "x": 6,
+       "y": 53,
+       "label": "Door with a patterned window above it"
+      },
+      {
+       "x": 24,
+       "y": 40,
+       "label": "Round openings in the bridge"
+      },
+      {
+       "x": 57,
+       "y": 49,
+       "label": "Sign with the limit of 8000 kg"
+      }
+     ]
+    },
+    {
+     "file": "mystery-907-9381-tower.jpg",
+     "caption": "Photo 907-9381 of the same stage, also without a place. The tower gives it away.",
+     "credit": "Harry Pot / Anefo, 1956, Nationaal Archief no. 907-9381, CC0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9381.jpg",
+     "pins": [
+      {
+       "x": 20,
+       "y": 26,
+       "label": "Lookout at the top"
+      },
+      {
+       "x": 27,
+       "y": 45,
+       "label": "Tall strip of glass"
+      },
+      {
+       "x": 31,
+       "y": 61,
+       "label": "Flat roof at the foot"
+      }
+     ]
+    },
+    {
+     "file": "afsluitdijk-monument-2019.jpg",
+     "caption": "The monument on the Afsluitdijk in 2019, seen from the other side.",
+     "credit": "Agnes Monkelbaan, 2019, via Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Monument_afsluitdijk_en_omgeving_28-06-2019._(actm.)_01.jpg",
+     "pins": [
+      {
+       "x": 60,
+       "y": 22,
+       "label": "Lookout at the top"
+      },
+      {
+       "x": 51,
+       "y": 41,
+       "label": "Tall strip of glass"
+      },
+      {
+       "x": 45,
+       "y": 68,
+       "label": "Flat roof at the foot"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Drawbridge in Purmerend",
+     "note": "We do not know the name of the bridge yet."
+    },
+    "what": {
+     "state": "known",
+     "answer": "The third stage of the Tour of the Netherlands"
+    },
+    "when": {
+     "state": "known",
+     "answer": "8 August 1956, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Where is the drawbridge?",
+     "options": [
+      {
+       "name": "Purmerend",
+       "verdict": "prime",
+       "why": "A photo with that name shows the same house, window, door, bridge and signs."
+      }
+     ]
+    },
+    {
+     "q": "Where is the white tower in photo 907-9381?",
+     "options": [
+      {
+       "name": "Monument on the Afsluitdijk",
+       "verdict": "prime",
+       "why": "The same white tower, lookout, strip of glass and flat roof, with water behind it."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A house with a window shaped like a clover leaf stands right beside the bridge.",
+    "A traffic sign limits the weight to 8000 kg.",
+    "The record names the race and the stage, so there may be more photos of that day."
+   ],
+   "steps": [
+    {
+     "title": "Collect the photos of that day",
+     "text": "The photographer followed the race. One of his other photos has a place in the caption: Purmerend."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "The house, the clover-leaf window, the door, the bridge and both signs are the same."
+    },
+    {
+     "title": "Follow the race",
+     "text": "Another photo of the stage without a place shows a white tower. That one is easy: the monument on the Afsluitdijk."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Nationaal Archief or someone who knows Purmerend.",
+    "Which bridge in Purmerend is it?",
+    "The town rests on one caption from 1956. We have not compared other bridges."
+   ],
+   "hints": [
+    "Do you know Purmerend? Tell us the name of the bridge with the clover-leaf window beside it."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9378.jpg"
+    },
+    {
+     "label": "Second mystery photo, no. 907-9383",
+     "url": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9383.jpg"
+    },
+    {
+     "label": "Photo 907-9360, 'passing through Purmerend'",
+     "url": "https://commons.wikimedia.org/wiki/File:Derde_etappe_Ronde_van_Nederland_Doorkomst_Purmerend,_Bestanddeelnr_907-9360.jpg"
+    },
+    {
+     "label": "Photo 907-9381, the white tower",
+     "url": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9381.jpg"
+    },
+    {
+     "label": "Photo of 2019, monument on the Afsluitdijk",
+     "url": "https://commons.wikimedia.org/wiki/File:Monument_afsluitdijk_en_omgeving_28-06-2019._(actm.)_01.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Three photos of one cycling stage without a place, found on Wikimedia Commons. Two show the bridge in Purmerend, one the monument on the Afsluitdijk."
+    }
+   ],
+   "board": {
+    "h": 1300,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-907-9378-bridge.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 36,
+      "y": 2,
+      "w": 24
+     },
+     {
+      "id": "m2p",
+      "kind": "photo",
+      "image": "mystery-907-9383-bridge.jpg",
+      "title": "The same bridge again",
+      "state": "known",
+      "x": 66,
+      "y": 2,
+      "w": 24
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Third stage, Tour of the Netherlands, 1956. No place.",
+      "title": "The record",
+      "state": "known",
+      "x": 11,
+      "y": 4,
+      "w": 17
+     },
+     {
+      "id": "ref",
+      "kind": "photo",
+      "image": "purmerend-bridge-907-9360.jpg",
+      "title": "Same day: 'Purmerend'",
+      "state": "known",
+      "x": 50,
+      "y": 33,
+      "w": 20
+     },
+     {
+      "id": "tw",
+      "kind": "photo",
+      "image": "mystery-907-9381-tower.jpg",
+      "title": "Same stage, a white tower",
+      "state": "known",
+      "x": 14,
+      "y": 34,
+      "w": 22
+     },
+     {
+      "id": "mon",
+      "kind": "photo",
+      "image": "afsluitdijk-monument-2019.jpg",
+      "title": "The Afsluitdijk, 2019",
+      "state": "known",
+      "x": 14,
+      "y": 58,
+      "w": 24
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same house, window, door and signs.",
+      "title": "Drawbridge in Purmerend",
+      "state": "likely",
+      "x": 50,
+      "y": 64,
+      "w": 22
+     },
+     {
+      "id": "nm2",
+      "kind": "note",
+      "text": "Same tower, lookout and strip of glass.",
+      "title": "Monument on the Afsluitdijk",
+      "state": "likely",
+      "x": 14,
+      "y": 81,
+      "w": 22
+     },
+     {
+      "id": "br",
+      "kind": "missing",
+      "text": "Which bridge in Purmerend is it?",
+      "title": "The name of the bridge",
+      "state": "missing",
+      "x": 84,
+      "y": 62,
+      "w": 20
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The archive or someone from Purmerend still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 58,
+      "y": 83,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "m2p",
+      "label": "same bridge",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "ref",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "m2p",
+      "b": "ref",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "rec",
+      "b": "tw",
+      "label": "same stage",
+      "style": "solid"
+     },
+     {
+      "a": "ref",
+      "b": "nm",
+      "label": "place in the caption",
+      "style": "solid"
+     },
+     {
+      "a": "tw",
+      "b": "mon",
+      "label": "same tower",
+      "style": "solid"
+     },
+     {
+      "a": "mon",
+      "b": "nm2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "br",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "049-0978",
    "slug": "049-0978-mill-in-the-mirror",
    "title": "The Mill in the Mirror",
