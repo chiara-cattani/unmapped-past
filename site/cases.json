@@ -5989,6 +5989,313 @@
    }
   },
   {
+   "id": "164639",
+   "slug": "164639-two-goods-trains",
+   "title": "The Two Goods Trains",
+   "place": "Unknown, perhaps near Rotterdam",
+   "status": "open",
+   "status_note": "No candidate yet. The skyline is full of clues, so somebody who knew this city can probably name it.",
+   "forum": "https://commons.wikimedia.org/wiki/File:HUA-164639-Afbeelding_van_twee_op_elkaar_gebotste_goederentreinen,_vermoedelijk_in_de_omgeving_van_Rotterdam.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Two goods trains have collided on a railway outside a city. Broken wagons lie across the track, full of gravel. The archive thinks this may be near Rotterdam, but is not sure.",
+   "images": [
+    {
+     "file": "mystery-164639-collision.jpg",
+     "caption": "The mystery photo. The city lies on the horizon.",
+     "credit": "Vereenigde Fotobureaux, 1938-1955, Het Utrechts Archief no. 164639, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-164639-Afbeelding_van_twee_op_elkaar_gebotste_goederentreinen,_vermoedelijk_in_de_omgeving_van_Rotterdam.jpg",
+     "pins": [
+      {
+       "x": 49.4,
+       "y": 29.5,
+       "label": "Tall pale block"
+      },
+      {
+       "x": 82.5,
+       "y": 33,
+       "label": "Large box-shaped building"
+      },
+      {
+       "x": 12,
+       "y": 46.5,
+       "label": "A second railway line"
+      },
+      {
+       "x": 92,
+       "y": 38,
+       "label": "Allotment gardens"
+      }
+     ]
+    },
+    {
+     "file": "mystery-164639-skyline-left.jpg",
+     "caption": "The skyline to the left of the trains, enlarged.",
+     "credit": "Vereenigde Fotobureaux, 1938-1955, Het Utrechts Archief no. 164639, public domain, our crop",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-164639-Afbeelding_van_twee_op_elkaar_gebotste_goederentreinen,_vermoedelijk_in_de_omgeving_van_Rotterdam.jpg",
+     "pins": [
+      {
+       "x": 92,
+       "y": 25,
+       "label": "Tall pale block"
+      },
+      {
+       "x": 66.5,
+       "y": 25,
+       "label": "Two factory chimneys"
+      },
+      {
+       "x": 45,
+       "y": 75,
+       "label": "Allotment gardens"
+      }
+     ]
+    },
+    {
+     "file": "mystery-164639-skyline-right.jpg",
+     "caption": "The skyline to the right of the trains, enlarged.",
+     "credit": "Vereenigde Fotobureaux, 1938-1955, Het Utrechts Archief no. 164639, public domain, our crop",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-164639-Afbeelding_van_twee_op_elkaar_gebotste_goederentreinen,_vermoedelijk_in_de_omgeving_van_Rotterdam.jpg",
+     "pins": [
+      {
+       "x": 9,
+       "y": 38,
+       "label": "Long building with a grid front"
+      },
+      {
+       "x": 54,
+       "y": 42,
+       "label": "Large box-shaped building"
+      },
+      {
+       "x": 89.5,
+       "y": 48,
+       "label": "Chimney that narrows to the top"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "unknown",
+     "answer": "No place yet",
+     "note": "'Near Rotterdam' is a guess by the archive."
+    },
+    "what": {
+     "state": "known",
+     "answer": "Two goods trains after a collision",
+     "note": ""
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Between 1938 and 1955, according to the archive",
+     "note": ""
+    }
+   },
+   "questions": [],
+   "clues": [
+    "A tall pale block stands above the city. There seems to be lettering on its roof, but we cannot read it.",
+    "Two railway lines run side by side here and bend apart. Both have overhead wires.",
+    "There are allotment gardens on both sides of the railway.",
+    "The wagon numbers NS 83022 and NS 81156 are easy to read."
+   ],
+   "steps": [
+    {
+     "title": "Study the skyline",
+     "text": "We enlarged the horizon and wrote down every chimney and large building from left to right."
+    },
+    {
+     "title": "Look for the accident",
+     "text": "A few web searches found no report of this collision. We have not searched old newspapers yet."
+    },
+    {
+     "title": "Compare the large buildings",
+     "text": "We compared the tall block with three old mills and silos, and the long building with a factory in Rotterdam. None of them matched."
+    }
+   ],
+   "rejected": [
+    "Less likely: the Maassilo and the flour mill at the Rijnhaven, both in Rotterdam. We only compared photos of today.",
+    "Less likely: the flour mill De Sleutels in Leiden. Its corners are round. We only compared photos of today.",
+    "Less likely: the Van Nelle factory in Rotterdam for the long building. Its glass runs in horizontal bands."
+   ],
+   "open": [
+    "The name of the tall pale block, or an old photo that shows it.",
+    "A newspaper report about the collision.",
+    "Other cities. We have not compared The Hague, Amsterdam, Utrecht, Haarlem or Schiedam yet."
+   ],
+   "hints": [
+    "Do you recognise the tall building with letters on the roof? Tell us which city it is."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:HUA-164639-Afbeelding_van_twee_op_elkaar_gebotste_goederentreinen,_vermoedelijk_in_de_omgeving_van_Rotterdam.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Case opened. Four large buildings compared, no match yet."
+    }
+   ],
+   "board": {
+    "h": 960,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-164639-collision.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 26
+     },
+     {
+      "id": "sl",
+      "kind": "photo",
+      "image": "mystery-164639-skyline-left.jpg",
+      "title": "Skyline, left",
+      "state": "known",
+      "x": 17,
+      "y": 4,
+      "w": 28
+     },
+     {
+      "id": "sr",
+      "kind": "photo",
+      "image": "mystery-164639-skyline-right.jpg",
+      "title": "Skyline, right",
+      "state": "known",
+      "x": 83,
+      "y": 4,
+      "w": 28
+     },
+     {
+      "id": "tb",
+      "kind": "note",
+      "text": "Perhaps a silo or a flour mill. The letters on the roof are unreadable.",
+      "title": "Tall pale block",
+      "state": "known",
+      "x": 17,
+      "y": 40,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Between 1938 and 1955, 'probably near Rotterdam'.",
+      "title": "The record",
+      "state": "likely",
+      "x": 50,
+      "y": 44,
+      "w": 22
+     },
+     {
+      "id": "fr",
+      "kind": "note",
+      "text": "A large box-shaped building stands to the right of it.",
+      "title": "Long building with a grid front",
+      "state": "known",
+      "x": 83,
+      "y": 40,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "text": "Less likely: Maassilo, Rijnhaven, De Sleutels and Van Nelle.",
+      "title": "Set aside",
+      "state": "missing",
+      "x": 17,
+      "y": 73,
+      "w": 23
+     },
+     {
+      "id": "city",
+      "kind": "missing",
+      "text": "One name for the tall building would probably settle it.",
+      "title": "Which city is it?",
+      "state": "missing",
+      "x": 50,
+      "y": 73,
+      "w": 23
+     },
+     {
+      "id": "np",
+      "kind": "missing",
+      "text": "Old newspapers may name the place and the day.",
+      "title": "A newspaper report",
+      "state": "missing",
+      "x": 83,
+      "y": 73,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "sl",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "sr",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "sl",
+      "b": "tb",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "sr",
+      "b": "fr",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "tb",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "fr",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "rec",
+      "b": "city",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "tb",
+      "b": "city",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "rec",
+      "b": "np",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "2793g",
    "slug": "2793g-evangelische-kapel",
    "title": "The Chapel Marked No. 26",
