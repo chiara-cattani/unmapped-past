@@ -355,9 +355,9 @@ def person(data):
 
 
 ABOUT = [
-    ("en", "About", "{a} is a statistical programmer and an independent researcher of Dutch history. Unmapped Past is her project. She collects old photographs and postcards, mostly from the Netherlands, whose place nobody has identified, and tries to locate them with free public sources: archives, old newspapers and maps. Every step of the reasoning, the dead ends included, is shown on the case pages, so anyone can check the work or help."),
-    ("nl", "Over", "{a} is statistisch programmeur en onafhankelijk onderzoeker van de Nederlandse geschiedenis. Unmapped Past is haar project. Ze verzamelt oude foto's en ansichtkaarten, meestal uit Nederland, waarvan niemand weet waar ze gemaakt zijn, en zoekt die plekken op met vrij toegankelijke bronnen: archieven, oude kranten en kaarten. Elke stap van de redenering, ook de doodlopende sporen, staat op de dossierpagina's, zodat iedereen het werk kan controleren of kan helpen."),
-    ("it", "Chi sono", "{a} è una programmatrice statistica e ricercatrice indipendente di storia olandese. Unmapped Past è il suo progetto: raccoglie fotografie e cartoline storiche, per lo più dei Paesi Bassi, di cui nessuno conosce il luogo, e cerca di individuarlo con fonti pubbliche gratuite come archivi, giornali d'epoca e mappe. Ogni passo del ragionamento, compresi i vicoli ciechi, è visibile nelle pagine dei casi, così chiunque può verificare il lavoro o dare una mano."),
+    ("en", "About", "{a} is a statistical programmer and an independent researcher of Dutch history. Unmapped Past is her project. She collects old photographs and postcards, mostly from the Netherlands, whose place nobody has identified, and tries to locate them with free public sources: archives, old newspapers and maps. Every step of the reasoning, the dead ends included, is shown on the case pages, so anyone can check the work or help. AI tools help with searching, comparing and writing; each case links to its sources, so every claim can be checked."),
+    ("nl", "Over", "{a} is statistisch programmeur en onafhankelijk onderzoeker van de Nederlandse geschiedenis. Unmapped Past is haar project. Ze verzamelt oude foto's en ansichtkaarten, meestal uit Nederland, waarvan niemand weet waar ze gemaakt zijn, en zoekt die plekken op met vrij toegankelijke bronnen: archieven, oude kranten en kaarten. Elke stap van de redenering, ook de doodlopende sporen, staat op de dossierpagina's, zodat iedereen het werk kan controleren of kan helpen. AI-hulpmiddelen helpen bij het zoeken, vergelijken en schrijven; elke zaak verwijst naar de bronnen, zodat elke bewering te controleren is."),
+    ("it", "Chi sono", "{a} è una programmatrice statistica e ricercatrice indipendente di storia olandese. Unmapped Past è il suo progetto: raccoglie fotografie e cartoline storiche, per lo più dei Paesi Bassi, di cui nessuno conosce il luogo, e cerca di individuarlo con fonti pubbliche gratuite come archivi, giornali d'epoca e mappe. Ogni passo del ragionamento, compresi i vicoli ciechi, è visibile nelle pagine dei casi, così chiunque può verificare il lavoro o dare una mano. Strumenti di IA aiutano a cercare, confrontare e scrivere; ogni caso rimanda alle fonti, così ogni affermazione si può controllare."),
 ]
 
 
@@ -425,7 +425,7 @@ def toolkit_page(data):
         groups.setdefault(r["group"], []).append(r)
     out = ""
     for g, items in groups.items():
-        lis = "".join(f'<li><a href="{E(r["url"])}" rel="noopener">{E(r["name"])}</a> &ndash; {E(r["what"])}</li>' for r in items)
+        lis = "".join(f'<li><a href="{E(r["url"])}" rel="noopener">{E(r["name"])}</a> - {E(r["what"])}</li>' for r in items)
         out += f"<h2>{E(g)}</h2><ul class='tools'>{lis}</ul>"
     steps = "".join(f"<li>{E(t)}</li>" for t in data["method"]["recipe"])
     body = f"""

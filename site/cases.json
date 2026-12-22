@@ -15,7 +15,7 @@
    "title": "The Bridge with Two Arches",
    "place": "Dirksland, Netherlands (the village was already given by the poster)",
    "status": "strong-candidate",
-   "status_note": "Our prime suspect: Boezemweg, the Boezem canal and probably the Witte brug. This is a hypothesis: the mill and the year are still open, and no expert has reviewed it.",
+   "status_note": "Our prime suspect: Boezemweg, the Boezem canal and probably the Witte brug. This is a hypothesis: the exact year is still open, and no expert has reviewed it.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15460",
    "summary": "A sepia photograph has sat unsolved on a Dutch forum since August 2024. The back of the card says Dirksland, so the village is not our find. Our hypothesis: it shows De Boezem, the canal beside Boezemweg, looking west towards the two-arch bridge that gave access to the village.",
    "images": [
@@ -49,7 +49,7 @@
     },
     {
      "file": "rhc-boezem-card20.jpg",
-     "caption": "Postcard 'Boezem, Dirksland' (publisher Binkhorst Zaayer, Dirksland), from the regional archive's postcard collection, which marks it as not protected by copyright. A low masonry bridge with two round arches and a white railing, water on the left, a twin-rut track on the right, a windmill with sails beyond. The same bridge type as in the mystery photo, seen from closer.",
+     "caption": "Postcard 'Boezem, Dirksland' (publisher Binkhorst Zaayer, Dirksland), from the regional archive's postcard collection, which marks it as not protected by copyright. A low masonry bridge with two round arches and a white railing, water on the left, a twin-rut track on the right, a windmill with sails beyond. Most likely the same bridge seen from the other side, looking east, with a mill that resembles Het Fortuin.",
      "credit": "Streekarchief Goeree-Overflakkee, Collectie ansichtkaarten no. 20 (captured from the archive's public viewer)",
      "source": "https://archieven.streekarchiefgo.nl/archief?mizig=528&mid=1&mizk_alle=Boezem+Dirksland+brug",
      "pins": [
@@ -76,7 +76,7 @@
       {
        "x": 70,
        "y": 70,
-       "label": "Twin-rut track on the right"
+       "label": "Track with two ruts"
       },
       {
        "x": 51,
@@ -199,13 +199,46 @@
      "caption": "Local-history photo 36: the Stationsweg. The tram station is on the right, the Boezem in the foreground and the tram rails behind it (per the caption). The rails are on the village side, south of the canal. The people are not identified.",
      "credit": "Dirksland in oude ansichten, deel 1, photo 36 (scan on geschiedenisvandirksland.com), photographer unknown",
      "source": "https://www.geschiedenisvandirksland.com/pics/anzicht1/02-36.html"
+    },
+    {
+     "file": "map-1880-boezem.jpg",
+     "caption": "The Boezem on the 1880 map view of Topotijdreis (our crop): a single bridge (Br) at the village road, and three mills. We have not read the survey date of the sheet itself.",
+     "credit": "Source: Kadaster, via Topotijdreis; crop and labels ours",
+     "source": "https://www.topotijdreis.nl",
+     "pins": [
+      {
+       "x": 81,
+       "y": 51,
+       "label": "Bridge"
+      },
+      {
+       "x": 87,
+       "y": 53,
+       "label": "Likely position of the camera"
+      },
+      {
+       "x": 51,
+       "y": 58,
+       "label": "De Eendracht"
+      },
+      {
+       "x": 37,
+       "y": 71,
+       "label": "Polder watermill"
+      },
+      {
+       "x": 91,
+       "y": 46,
+       "label": "Het Fortuin"
+      }
+     ]
     }
    ],
    "envelope": {
     "where": {
      "state": "likely",
      "answer": "Boezemweg, Dirksland, camera facing west",
-     "note": "Printed captions on three views of the road, and a 1974 book caption that describes the same canal, road and bridge."
+     "note": "Printed captions on three views of the road and a 1974 book caption describe the same canal, road and bridge. An old map marks a single bridge on the Boezem at this spot and has two mills where the photo shows them."
     },
     "what": {
      "state": "likely",
@@ -213,19 +246,19 @@
      "note": "A 1988 newspaper report quotes a council member praising its 'double passage with the finely laid brick arches'; 1966 places it near the former tram station; 1989-90 report its demolition. An archive postcard shows the two arches. Independent human review still needed."
     },
     "when": {
-     "state": "unknown",
-     "answer": "Probably before the 1920s housing (a guess)",
-     "note": "Housing on Boezemweg began in 1924 and this view has almost no buildings; the bridge stood until 1989, so it does not narrow the date much. No dated source yet."
+     "state": "likely",
+     "answer": "Probably between 1846 and 1909",
+     "note": "De Eendracht was built in 1846. The raised bank that carried the tram from 1909 is not there yet. This is a reading of the landscape, not a dated source."
     }
    },
    "questions": [
     {
-     "q": "Which mill stands beyond the bridge?",
+     "q": "Which mill stands just left of the bridge?",
      "options": [
       {
        "name": "De Eendracht (Vroonweg)",
-       "verdict": "possible",
-       "why": "A slim whitewashed tower with a gallery (exhibit I), 1846. It lies west of the bridge, which fits a westward view, and the 1918 map has a mill symbol at the canal's west corner. By eye it does not clearly match the dark tapering near mill."
+       "verdict": "prime",
+       "why": "A tower with a gallery, built in 1846 (exhibit I). Seen from the north bank looking west, the old map puts it just left of the bridge, where the larger mill stands in the photo. The angle fits only roughly."
       },
       {
        "name": "Het Fortuin (Molendijk)",
@@ -235,7 +268,7 @@
       {
        "name": "The polder watermill",
        "verdict": "possible",
-       "why": "Built 1731. Exhibit H shows it complete, with cap and sails. In 1915 a diesel engine took over: cap and sails were removed, the tower was partly taken down and the stump was finished with battlements. So before 1915 it could be the near mill or the hazy one. The crop is too small to decide."
+       "why": "Built in 1731, complete with cap and sails until 1915 (exhibit H). The old map puts it further west at the end of the Boezem, so further left in the view. That is where the photo has its second, hazier mill, so this is probably the far one."
       }
      ]
     },
@@ -254,8 +287,8 @@
       },
       {
        "name": "Some other crossing",
-       "verdict": "possible",
-       "why": "A small waterway joined the Boezem, so other crossings may have existed."
+       "verdict": "unlikely",
+       "why": "The 1880 map view marks only one bridge over the Boezem."
       }
      ]
     }
@@ -297,18 +330,30 @@
     {
      "title": "A third view",
      "text": "Photo 37 in the same local-history book is printed Dirksland, Boezemweg and shows the same canal-left, road-right view with the bridge ahead. Its 1974 caption calls it the bridge that gave access to the village. Enlarged, the bridge shows two rounded openings. It probably belongs to the same postcard family, so we count it with the two cards as one source. The independent part is the book caption."
+    },
+    {
+     "title": "Put the mills on the map",
+     "text": "The 1880 map view shows three mills. Stand on the north bank just east of the bridge and look west: one mill is behind you, and the other two fall to the left of the bridge, one near and one far. That is the order in the photograph."
+    },
+    {
+     "title": "A card that looks back",
+     "text": "We first read the archive card (exhibit B) as a closer view from the same side. Its mill has no gallery, like Het Fortuin, so the card most likely looks east, from the other side of the bridge. The two arches still count; the track on the right does not."
+    },
+    {
+     "title": "The tram argument, again",
+     "text": "Later views show a raised bank for the tram on the south side. In the mystery photo that side is still a low grass slope. So a date before 1909 is probable after all, on better grounds than our first attempt."
     }
    ],
    "rejected": [
     "Het Fortuin as the visible mill (it would be behind the camera).",
     "The 1918 map as proof of the bridge shape (too coarse).",
     "Treating the Witte brug identification as proven: the sources describe the bridge, not the mystery photo.",
-    "'No tram rails, so before 1909' as a date: the rails are on the south side and absent in later views too.",
+    "'No tram rails, so before 1909': missing rails alone prove nothing. The missing tram bank is a better argument (see The Trail).",
     "A search-summary claim of a horse tram through Dirksland in 1878: a mix-up with Rotterdam."
    ],
    "open": [
-    "Which mill is the tall one?",
-    "What year was it taken?",
+    "Is the mill beside the bridge really De Eendracht? A measured comparison is still missing.",
+    "In exactly which year was it taken?",
     "When the Witte brug was built (no build year found yet)."
    ],
    "hints": [
@@ -374,6 +419,10 @@
     {
      "label": "Streekarchief Goeree-Overflakkee: postcards and 1965 press photos of the bridge",
      "url": "https://archieven.streekarchiefgo.nl/archief?mizig=528&mid=1&mizk_alle=Boezem+Dirksland+brug"
+    },
+    {
+     "label": "Topotijdreis (Kadaster): choose 1880 and Dirksland",
+     "url": "https://www.topotijdreis.nl"
     }
    ],
    "log": [
@@ -408,6 +457,10 @@
     {
      "date": "2026-12-22",
      "text": "Correction: photo 32 shows the polder mill before 1915, with its sails, not the later stump. Caption, exhibit letters and a street-name date corrected."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Old maps: a single bridge on the Boezem, and both mills in place. Archive card re-read as the view from the other side. Probable date window 1846-1909. Still a hypothesis until someone independent reviews it."
     }
    ],
    "board": {
@@ -478,10 +531,10 @@
       "kind": "photo",
       "x": 63,
       "y": 26,
-      "w": 19,
+      "w": 15,
       "state": "likely",
-      "image": "map-1918-boezem.jpg",
-      "title": "1918 map: Boezem canal"
+      "image": "map-1880-boezem.jpg",
+      "title": "1880 map: one bridge, three mills"
      },
      {
       "id": "p37",
@@ -545,23 +598,23 @@
      },
      {
       "id": "mmill",
-      "kind": "missing",
+      "kind": "note",
       "x": 80,
       "y": 76,
       "w": 19,
-      "state": "missing",
-      "title": "WHICH MILL?",
-      "text": "De Eendracht (1846, still standing) or the polder mill (1731, shortened in 1915)?"
+      "state": "likely",
+      "title": "THE TWO MILLS",
+      "text": "Near: probably De Eendracht (1846). Far: probably the polder mill (1731). The old map has both in the right places."
      },
      {
       "id": "myear",
-      "kind": "missing",
+      "kind": "note",
       "x": 62,
       "y": 79,
       "w": 16,
-      "state": "missing",
+      "state": "likely",
       "title": "WHEN?",
-      "text": "No dated source for the photograph. We do not guess a year."
+      "text": "Probably 1846-1909: the mill stands, the tram bank does not yet."
      },
      {
       "id": "rev",
@@ -618,7 +671,7 @@
      {
       "a": "my",
       "b": "map",
-      "label": "geometry fits",
+      "label": "bridge and mills fit",
       "style": "solid"
      },
      {
@@ -643,13 +696,13 @@
       "a": "p32",
       "b": "mmill",
       "label": "",
-      "style": "missing"
+      "style": "dashed"
      },
      {
       "a": "p33",
       "b": "mmill",
       "label": "",
-      "style": "missing"
+      "style": "dashed"
      },
      {
       "a": "pc27",
@@ -670,10 +723,10 @@
       "style": "solid"
      },
      {
-      "a": "pc30",
+      "a": "p36",
       "b": "myear",
       "label": "",
-      "style": "missing"
+      "style": "dashed"
      },
      {
       "a": "mbridge",
@@ -685,13 +738,13 @@
       "a": "mmill",
       "b": "rev",
       "label": "",
-      "style": "missing"
+      "style": "dashed"
      },
      {
       "a": "myear",
       "b": "rev",
       "label": "",
-      "style": "missing"
+      "style": "dashed"
      },
      {
       "a": "p37",
@@ -702,13 +755,13 @@
      {
       "a": "rhc",
       "b": "mbridge",
-      "label": "same bridge type",
+      "label": "two arches named",
       "style": "solid"
      },
      {
       "a": "my",
       "b": "rhc",
-      "label": "two arches, track right",
+      "label": "two arches",
       "style": "solid"
      }
     ]
@@ -888,9 +941,9 @@
    "id": "8456",
    "slug": "8456-harbour-bridge",
    "title": "The Shallow Arch over the Harbour",
-   "place": "Unknown",
+   "place": "Possibly Oosterhout, Noord-Brabant (a first lead)",
    "status": "open",
-   "status_note": "Cold case. No candidate yet.",
+   "status_note": "Cold case with a first lead: the bridge design matches the early concrete arches of the Wilhelminakanaal. Which bridge it is has not been proven.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15437",
    "summary": "Moored sailing cargo vessels fill a narrow harbour, and a shallow arch carries a near-horizontal railing across the water in the distance. There is no place name anywhere.",
    "images": [
@@ -912,31 +965,72 @@
      "caption": "Close-up of the bridge, supplied by the poster.",
      "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
      "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15437"
+    },
+    {
+     "file": "bridge-oosterhout-1911.jpg",
+     "caption": "The concrete arch near the Goorstraat in Oosterhout, on 3 July 1911. Compare the thin columns and the flat deck with the bridge on the mystery card.",
+     "credit": "Arnaud Pistoor & Zn, via Wikimedia Commons (CC0)",
+     "source": "https://commons.wikimedia.org/wiki/File:Benedenste_pand_met_vaste_boogbrug_nabij_de_Goorstraat_te_Oosterhout._Stand_van_,_Bestanddeelnr_544.jpg"
+    },
+    {
+     "file": "map-1935-oosterhout.jpg",
+     "caption": "Oosterhout on the 1935 map view: a loading place (Losplaats) with a straight view along the canal to the bridge (Br), about 500 metres away.",
+     "credit": "Source: Kadaster, via Topotijdreis",
+     "source": "https://www.topotijdreis.nl",
+     "pins": [
+      {
+       "x": 32,
+       "y": 50,
+       "label": "Bridge"
+      },
+      {
+       "x": 31,
+       "y": 71,
+       "label": "Loading place"
+      }
+     ]
     }
    ],
    "envelope": {
     "where": {
      "state": "unknown",
-     "answer": "No place name",
-     "note": "Sailing barges worked all over the Netherlands, so the boats alone prove nothing."
+     "answer": "Possibly the loading place at Oosterhout, looking along the Wilhelminakanaal",
+     "note": "The bridge design matches. The exact bridge and the viewpoint are not proven."
     },
     "what": {
-     "state": "known",
-     "answer": "A shallow-arch bridge over a harbour channel",
+     "state": "likely",
+     "answer": "A reinforced-concrete arch bridge with a flat deck on thin columns",
      "note": "Slender arch, near-horizontal railing."
     },
     "when": {
      "state": "unknown",
-     "answer": "Maybe 1905-1925 (a guess)",
+     "answer": "Probably after 1910, when these arches were first built on this canal (only if the lead is right)",
      "note": "From the style of the photo card only."
     }
    },
-   "questions": [],
+   "questions": [
+    {
+     "q": "Which bridge is it?",
+     "options": [
+      {
+       "name": "Goorstraat, Oosterhout (Wilhelminakanaal)",
+       "verdict": "possible",
+       "why": "Same shallow arch, thin columns, flat deck and grass dykes, and a loading place in the right spot. No photo of that loading place has been found."
+      },
+      {
+       "name": "Another concrete arch of the same design",
+       "verdict": "possible",
+       "why": "The design was repeated on this canal and on the Markkanaal, so the shape alone does not decide it."
+      }
+     ]
+    }
+   ],
    "clues": [
     "A very shallow, slender pale arch in the distance, carrying a level railing on thin posts, with short ramps up from the banks. It could be reinforced concrete or light steel.",
     "A straight, narrow channel with a long, empty, flat-topped grass dyke on the left and almost no skyline.",
     "Sailing cargo barges moored in rows on both sides; a timber landing stage, a barge-mounted derrick and a few men on the left bank (anonymous).",
-    "A ruled-back photo card that was never posted, so probably 1905 or later (a guess from the card's look, about 1905-1925)."
+    "A ruled-back photo card that was never posted, so probably 1905 or later (a guess from the card's look, about 1905-1925).",
+    "Look closely at the arch: thin columns stand between it and the flat deck. That is typical of early reinforced-concrete arch bridges."
    ],
    "steps": [
     {
@@ -952,8 +1046,8 @@
      "text": "A fishing-harbour photo in the Zuiderzeemuseum collection has a small lift bridge, which does not match. Harbour postcards from Gorinchem, Rotterdam and Katwijk that turned up were not a match on bridge type."
     },
     {
-     "title": "Next",
-     "text": "Read the compendium chapters on arch bridges by eye, search regional image banks (Zeeuws Archief, Stadsarchief Rotterdam) and the Bruggenstichting archive, and check Belgian heritage inventories for early concrete arches."
+     "title": "Name the type of bridge",
+     "text": "The first concrete arches over the Wilhelminakanaal, from 1910, have the same silhouette. A photo of 1911 shows one near the Goorstraat in Oosterhout, and maps show a loading place with a straight view towards it. Other bridges were built to the same design, so this is a lead and not an answer."
     }
    ],
    "rejected": [
@@ -962,11 +1056,12 @@
     "Guessing a place from the boats.",
     "Harlingen Oosterbrug: an iron lift bridge.",
     "Gorinchem Lingehaven and Bussum harbour: town buildings stand behind, unlike the card.",
-    "Zoutkamp, Elburg, Middelharnis, Zierikzee: Commons views show bascule bridges, modern scenes or no bridge in frame."
+    "Zoutkamp, Elburg, Middelharnis, Zierikzee: Commons views show bascule bridges, modern scenes or no bridge in frame.",
+    "Harlingen, Stationsbrug: a postcard of about 1910 shows a flat bridge with the town right behind it."
    ],
    "open": [
-    "Which harbour and which bridge? Dutch, Belgian or German?",
-    "Harlingen Stationsbrug is still untested."
+    "Which of the bridges of this design is it? A photo of the Oosterhout loading place would settle it.",
+    "The other concrete arches of the Wilhelminakanaal and the Markkanaal have not all been compared yet."
    ],
    "hints": [
     "Bridge historians: an early slender concrete or steel arch with ramps over a harbour channel, c. 1905-1925. Does this ring a bell?",
@@ -976,6 +1071,14 @@
     {
      "label": "Forum thread 8456",
      "url": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15437"
+    },
+    {
+     "label": "Photo of the Oosterhout bridge, 3 July 1911 (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Benedenste_pand_met_vaste_boogbrug_nabij_de_Goorstraat_te_Oosterhout._Stand_van_,_Bestanddeelnr_544.jpg"
+    },
+    {
+     "label": "How the Wilhelminakanaal was built (Wikipedia)",
+     "url": "https://nl.wikipedia.org/wiki/Ontstaansgeschiedenis_van_het_Wilhelminakanaal"
     }
    ],
    "log": [
@@ -994,6 +1097,10 @@
     {
      "date": "2026-12-18",
      "text": "Fourth pass: more towns compared picture to picture and rejected (see Ruled Out). Still no candidate."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "First real lead: the bridge has the design of the 1910-11 concrete arches of the Wilhelminakanaal, and Oosterhout has a loading place with the right view. Harlingen rejected."
     }
    ]
   },
@@ -1156,7 +1263,7 @@
     },
     {
      "file": "church-4839g-back.jpg",
-     "caption": "The back of the card, as posted on the forum. Postmark Rotterdam, 30 December 1940, a slogan cancel promoting the child welfare stamps, \"Drukwerk\" (printed matter, so cheap postage), the number 145 at top left, an addressee in Rotterdam and, bottom left, a sender address in Schiedam. So the card travelled between two cities; the church itself need not be near either.",
+     "caption": "The back of the card, as posted on the forum. Postmark Rotterdam, 30 December 1940, a slogan cancel promoting the child welfare stamps, \"Drukwerk\" (printed matter, so cheap postage), the number 145 at top left, an addressee in Rotterdam and, bottom left, a sender address in Schiedam. So the card travelled between two cities; the church itself need not be near either. Names and street addresses are blacked out.",
      "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
      "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=11003",
      "pins": [
@@ -1372,7 +1479,8 @@
     "The door carries a Bible line: 'Bewaar uwen voet als gij ten huize Gods ingaat' (Ecclesiastes 4:17, old Dutch Bible). It names no place, but it tells you this is a church of the Calvinist tradition.",
     "Turret and cock: a steep square turret with an open belfry sits on the ridge at the front of the roof. The 1930s comparison photo shows the same turret.",
     "The dwelling beside the chapel (gabled dormer, two chimneys, shutters) matches a house next to the chapel in the 1930s photo: a lay preacher lived beside such chapels.",
-    "The front gable is the difference. The card has a round window and an arched panel; the 1930s photo has rectangular windows and the word BETHEL. The local-history caption says the chapel was enlarged in 1912, so the card may show it before."
+    "The front gable is the difference. The card has a round window and an arched panel; the 1930s photo has rectangular windows and the word BETHEL. The local-history caption says the chapel was enlarged in 1912, so the card may show it before.",
+    "The old name has not disappeared: a street in Kerkenveld is still called Kerkenbovenveen."
    ],
    "steps": [
     {
@@ -1454,6 +1562,10 @@
     {
      "date": "2026-12-18",
      "text": "Fourth pass in a normal browser: Geheugen van Drenthe has no images for Kerkenveld or Kerkenbovenveen; all 69 Drents Archief hits checked, the earliest chapel views date from 1945 onward and show the BETHEL front with the same turret; seven Kerkenveld cards on a dealer site, none before 1912. 'Bij Berry' may refer to another mystery-photo site, so H209 would be that site's number."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Added the surviving street name. Old maps turn out to be too coarse to show the shape of the chapel."
     }
    ],
    "board": {
@@ -2049,7 +2161,7 @@
   "statuses": {
    "confirmed": "Solved: independent human review agrees. None yet.",
    "strong-candidate": "Prime suspect: several independent clues agree, but key details are still open.",
-   "open": "Cold case: no usable candidate yet.",
+   "open": "Cold case: no strong candidate yet.",
    "rejected": "Closed: disproved."
   },
   "principles": [
