@@ -34,6 +34,7 @@ def T(s):
 
 STATUS_LABEL = {"confirmed": "Solved", "strong-candidate": "Prime suspect", "open": "Cold case", "rejected": "Closed"}
 STAMP = {"confirmed": "SOLVED", "strong-candidate": "PRIME SUSPECT", "open": "COLD CASE", "rejected": "CLOSED"}
+PLURAL = {"strong-candidate": "prime suspects", "open": "cold cases"}
 STATUS_ORDER = ["confirmed", "strong-candidate", "open", "rejected"]
 VERDICT_LABEL = {"prime": "Prime suspect", "possible": "Possible", "unlikely": "Unlikely",
                  "eliminated": "Eliminated", "herring": "Red herring"}
@@ -58,6 +59,7 @@ PAGE = """<!doctype html>
 <link rel="alternate" hreflang="en" href="{alt_en}">
 <link rel="alternate" hreflang="nl" href="{alt_nl}">
 <link rel="alternate" hreflang="x-default" href="{alt_en}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233b2415'/%3E%3Cpath d='M16 5l10 11-10 11L6 16z' fill='%23e0a52b'/%3E%3C/svg%3E">
 {jsonld}<link rel="stylesheet" href="{root}style.css?v={ver}">
 </head><body>
 <header><a class="brand" href="index.html"><span class="mono">&#9670;</span> {site_name}</a>
@@ -68,7 +70,7 @@ PAGE = """<!doctype html>
 <p>{site_name} &middot; {t_by} <a href="about.html">{author}</a> &middot; {t_updated} {updated}</p>
 <p class="rights">{t_rights1} <a href="{feedback}">{t_rights2}</a> {t_rights3}</p>
 </footer>
-<div id="lightbox" class="lightbox" hidden><button class="lb-close" aria-label="{t_close}">&times;</button><div class="lb-body"></div></div>
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="{t_enlarge}" hidden><button class="lb-close" aria-label="{t_close}">&times;</button><div class="lb-body"></div></div>
 <script src="{root}game.js?v={ver}"></script>
 </body></html>
 """
@@ -103,7 +105,7 @@ def page(title, body, data, desc="", path="", jsonld=None, image="mystery-8474.j
         switch_label="English" if LANG == "nl" else "Nederlands",
         t_board=T("The Case Board"), t_help=T("Help wanted"), t_tool=T("Toolkit"), t_how=T("How to play"), t_about=T("About"),
         t_banner=T("Work in progress. Every finding is a hypothesis unless it carries the SOLVED stamp."),
-        t_by=T("a project by"), t_updated=T("updated"), t_close=T("Close"),
+        t_by=T("a project by"), t_updated=T("updated"), t_close=T("Close"), t_enlarge=T("Enlarge"),
         t_rights1=T("Images are historical items shown for identification and research. Each one carries its credit and a link to its source. We have not verified the rights to every image individually. If you hold rights and want something removed,"),
         t_rights2=T("tell us here"), t_rights3=T("and we will take it down. We do not try to identify private people in these images."),
         site_name=E(data["site"]["name"]), updated=E(data["site"]["updated"]),
@@ -165,7 +167,7 @@ def questions_html(c):
         for oi, o in enumerate(q["options"]):
             oid = f"{c['id']}-{qi}-{oi}"
             opts += f"""<li class="suspect {E(o['verdict'])}" data-key="{E(oid)}">
-<button type="button" class="token" aria-label="{T('Mark in your notebook')}: {E(o['name'])}"><span class="tk"></span></button>
+<button type="button" class="token" data-marks="{T('maybe')}|{T('no')}|{T('yes')}" aria-label="{T('Mark in your notebook')}: {E(o['name'])}"><span class="tk"></span></button>
 <div class="sbody"><strong>{E(o['name'])}</strong> <span class="tag {E(o['verdict'])}">{E(T(VERDICT_LABEL[o['verdict']]))}</span>
 <p>{E(o['why'])}</p></div></li>"""
         out += f"""<div class="question"><h3>{E(q['q'])}</h3>
@@ -239,7 +241,7 @@ def board_html(c):
         st = lk.get("style", "solid")
         paths += f'<path class="string {E(st)}" {STRING_ATTR[st]} d="M{x1:.1f},{y1:.1f} Q{mx:.1f},{my + 14:.1f} {x2:.1f},{y2:.1f}"/>'
         if lk.get("label"):
-            labels += (f'<span class="slabel {E(st)}" style="left:{(a["x"] + z["x"]) / 2:.1f}%;'
+            labels += (f'<span class="slabel {E(st)}" data-c="{x1:.0f},{y1:.0f},{mx:.0f},{my + 14:.0f},{x2:.0f},{y2:.0f},{H}" style="left:{(a["x"] + z["x"]) / 2:.1f}%;'
                        f'top:{((a["y"] + z["y"]) / 2) + 14 * 100 / H / 2 + 0.6:.1f}%">{E(lk["label"])}</span>')
     count = {"known": 0, "likely": 0, "missing": 0}
     for n in b["nodes"]:
@@ -260,8 +262,8 @@ def board_html(c):
               f'<span><i class="bpin missing"></i> {T("missing")}</span><span><svg width="38" height="8"><path class="string solid" fill="none" stroke="#c0281f" stroke-width="3" stroke-linecap="round" d="M0,4 L38,4"/></svg> ' + T("supported link") + '</span>'
               '<span><svg width="38" height="8"><path class="string dashed" fill="none" stroke="#c0281f" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 7" d="M0,4 L38,4"/></svg> ' + T("guess") + '</span>'
               '<span><svg width="38" height="8"><path class="string missing" fill="none" stroke="#1e1a12" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 8" d="M0,4 L38,4"/></svg> ' + T("the gap") + '</span></div>')
-    tally = (f'<p class="tally"><b>{count["known"]}</b> {T("known")} &middot; <b>{count["likely"]}</b> {T("hypotheses")} &middot; '
-             f'<b>{count["missing"]}</b> {T("missing")}</p>')
+    tally = (f'<p class="tally"><b>{count["known"]}</b> {T("known")} &middot; <b>{count["likely"]}</b> {T("hypothesis") if count["likely"] == 1 else T("hypotheses")} &middot; '
+             f'<b>{count["missing"]}</b> {T("missing") if count["missing"] == 1 else T("are missing").replace("are ", "")}</p>')
     return f"""<h2>{T('The Evidence Board')}</h2>
 <p class="hintline">{T('Follow the red thread. Click any photograph to enlarge it. Dashed cards are what we are still missing. On a phone, swipe sideways.')}</p>
 {tally}{legend}
@@ -288,7 +290,7 @@ def case_page(c, data):
 <p class="place">{E(c['place'])}</p></div>{stamp(c['status'])}</div>
 <p class="statusnote">{E(c['status_note'])}</p>
 <p class="summary">{E(c['summary'])}</p>
-<p><a href="{E(c['forum'])}" rel="noopener">{T('Original forum thread')}</a></p>
+<p><a href="{E(c['forum'])}" rel="noopener">{E(c.get('source_label') or T('Original forum thread'))}</a></p>
 </section>
 {board_html(c)}
 <h2>{T('The Exhibits')}</h2><p class="hintline">{T('Click an exhibit to look closer. Numbered pins mark what to look at.')}</p>
@@ -315,14 +317,14 @@ def card(c):
     return f"""<a class="folder" href="{E(c['slug'])}.html">
 <div class="tab">{T('CASE')} {E(c['id'])}</div>
 <div class="thumb"><img src="{R}img/{E(thumb['file'])}" alt="" loading="lazy">{stamp(c['status'])}</div>
-<h3>{E(c['title'])}</h3><p>{E(c['summary'][:150].rstrip())}{'...' if len(c['summary']) > 150 else ''}</p>
+<h3>{E(c['title'])}</h3><p>{E(_short(c['summary'], 150))}</p>
 <div class="minislots">{slots}</div></a>"""
 
 
 def index_page(data):
     cases = sorted(data["cases"], key=lambda c: STATUS_ORDER.index(c["status"]))
     counts = {s: sum(1 for c in cases if c["status"] == s) for s in STATUS_ORDER}
-    stats = "".join(f"<div class='stat'><b>{counts[s]}</b><span>{T(STATUS_LABEL[s]).lower()}</span></div>" for s in STATUS_ORDER)
+    stats = "".join(f"<div class='stat'><b>{counts[s]}</b><span>{(T(PLURAL[s]) if counts[s] != 1 and s in PLURAL else T(STATUS_LABEL[s]).lower())}</span></div>" for s in STATUS_ORDER)
     body = f"""
 <section class="hero">
 <p class="eyebrow">{T('A game of historical detection')}</p>
@@ -364,10 +366,10 @@ ABOUT = [
 def about_page(data):
     site = data["site"]
     a = site["author"]
-    secs = "".join(f'<section lang="{lg}"><h2>{E(h)}</h2><p>{E(t.format(a=a))}</p></section>' for lg, h, t in ABOUT)
+    secs = "".join(f'<section lang="{lg}"><h2>{E(h)}</h2><p>{E(t.format(a=a))}</p></section>' for lg, h, t in ABOUT if lg == LANG)
     body = f"""
 <h1>{E(a)}</h1>
-<p class="lead">{T('Statistical programmer and independent researcher of Dutch history')} &middot; Nederlandse geschiedenis &middot; storia olandese</p>
+<p class="lead">{T('Statistical programmer and independent researcher of Dutch history')}</p>
 {secs}
 <h2>Contact</h2>
 <p>{T('Tips, sources and corrections:')} <a href="{E(site['feedback_url'])}" rel="noopener">{T('the public issue tracker')}</a>. {T('Homepage:')} <a href="https://chiara-cattani.github.io/">chiara-cattani.github.io</a>. {T('Code and data:')} <a href="{E(site['author_url'])}" rel="noopener">github.com/chiara-cattani</a>.</p>
