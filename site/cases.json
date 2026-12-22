@@ -714,6 +714,688 @@
    }
   },
   {
+   "id": "20524701",
+   "slug": "20524701-merchants-house-with-cellar-doors",
+   "title": "The Merchant's House with the Cellar Doors",
+   "place": "Wierdijk 16, Enkhuizen, Noord-Holland",
+   "status": "strong-candidate",
+   "status_note": "The whole front matches detail by detail. We consider this one found, and wait for an independent check.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Koopmanswoningen_-_Unknown_-_20524701_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "In 1942 a photographer recorded an old merchant's house with a cut-off gable. The record says only 'Noord-Holland, city unknown'. Six years later a museum photographed the same house, before it was restored.",
+   "images": [
+    {
+     "file": "mystery-20524701-cellar-doors.jpg",
+     "caption": "The mystery photo of 1942. The shutters are closed.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20524701, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Koopmanswoningen_-_Unknown_-_20524701_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 26,
+       "y": 35,
+       "label": "Tall windows with small panes"
+      },
+      {
+       "x": 39,
+       "y": 18,
+       "label": "Single window high in the gable"
+      },
+      {
+       "x": 38,
+       "y": 85,
+       "label": "Cellar door with a stone frame"
+      },
+      {
+       "x": 63,
+       "y": 65,
+       "label": "Door frame of the house next door"
+      },
+      {
+       "x": 8,
+       "y": 53,
+       "label": "Plastered house on the left"
+      }
+     ]
+    },
+    {
+     "file": "mystery-20524700-same-street.jpg",
+     "caption": "A second mystery photo, number 20524700. It shows the same house from further back.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20524700, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Koopmanswoning_-_Unknown_-_20524700_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "enkhuizen-wierdijk16-1948.jpg",
+     "caption": "The Wierdijk in Enkhuizen in 1948, before the restoration. The windows, stone bands, cellar doors and the house on the left are the same.",
+     "credit": "Zuiderzeemuseum, 1948, no. F055165, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gebouwen_Binnenmuseum_Wierdijk_voor_restauratie_zuiderzeemuseum_F055165.tif",
+     "pins": [
+      {
+       "x": 26,
+       "y": 38,
+       "label": "Tall windows with small panes"
+      },
+      {
+       "x": 51,
+       "y": 27,
+       "label": "Single window high in the gable"
+      },
+      {
+       "x": 46,
+       "y": 80,
+       "label": "Cellar door with a stone frame"
+      },
+      {
+       "x": 96,
+       "y": 63,
+       "label": "Door frame of the house next door"
+      },
+      {
+       "x": 4,
+       "y": 72,
+       "label": "Plastered house on the left"
+      }
+     ]
+    },
+    {
+     "file": "enkhuizen-wierdijk16-1975.jpg",
+     "caption": "Wierdijk 16 in July 1975, after the restoration. The gable was rebuilt much higher. The lower part is still the same.",
+     "credit": "Gerard Dukker, 1975, Rijksdienst voor het Cultureel Erfgoed no. 20071141, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:16,_voorgevel_-_Enkhuizen_-_20071141_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 32,
+       "y": 71,
+       "label": "Tall windows with small panes"
+      },
+      {
+       "x": 44,
+       "y": 91,
+       "label": "Cellar door with a stone frame"
+      },
+      {
+       "x": 89,
+       "y": 75,
+       "label": "Door frame of the house next door"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Wierdijk 16, Enkhuizen",
+     "note": "The Zuiderzeemuseum lists it among its own buildings."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A merchant's house, before its restoration"
+    },
+    "when": {
+     "state": "known",
+     "answer": "1942, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Which house is it?",
+     "options": [
+      {
+       "name": "Wierdijk 16, Enkhuizen",
+       "verdict": "prime",
+       "why": "The photo of 1948 shows the same windows, stone bands, cellar doors, rails and neighbours."
+      },
+      {
+       "name": "Breedstraat 41 or 43, Enkhuizen",
+       "verdict": "eliminated",
+       "why": "These fronts also have stone bands, but the gables and doors are different."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The top of the gable is cut off in a straight slope, with one small window.",
+    "Pale stone bands run through the dark brick, a style of the 16th and 17th centuries.",
+    "Three cellar openings at street level: a place to store goods.",
+    "The record groups the photo under Drechterland, the region around Enkhuizen."
+   ],
+   "steps": [
+    {
+     "title": "Follow the photographer",
+     "text": "Other photos by the same man, with the same date, show Enkhuizen. So we looked there first."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "The museum photo of 1948 fits window by window. Even the rails and the white post at the cellar door are there."
+    },
+    {
+     "title": "Explain the difference",
+     "text": "In 1975 the gable is much higher. The 1948 photo is titled 'before restoration', which explains why the old cut-off gable is gone."
+    }
+   ],
+   "rejected": [
+    "Breedstraat 41 and 43, Enkhuizen: different gables and doors.",
+    "Other old fronts on the Dijk and the Wierdijk: other windows and gables."
+   ],
+   "open": [
+    "A check by the Zuiderzeemuseum or the Cultural Heritage Agency.",
+    "When exactly was the gable rebuilt?"
+   ],
+   "hints": [
+    "Do you know the Wierdijk? Compare the lower half of number 16 with the photo of 1942."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Koopmanswoningen_-_Unknown_-_20524701_-_RCE.jpg"
+    },
+    {
+     "label": "Second mystery photo, no. 20524700",
+     "url": "https://commons.wikimedia.org/wiki/File:Koopmanswoning_-_Unknown_-_20524700_-_RCE.jpg"
+    },
+    {
+     "label": "Museum photo of 1948, Wierdijk, before restoration",
+     "url": "https://commons.wikimedia.org/wiki/File:Gebouwen_Binnenmuseum_Wierdijk_voor_restauratie_zuiderzeemuseum_F055165.tif"
+    },
+    {
+     "label": "Another museum photo of 1948",
+     "url": "https://commons.wikimedia.org/wiki/File:Gebouwen_Binnenmuseum_Wierdijk_voor_restauratie_zuiderzeemuseum_F055162.tif"
+    },
+    {
+     "label": "Heritage photo of 1975, Wierdijk 16",
+     "url": "https://commons.wikimedia.org/wiki/File:16,_voorgevel_-_Enkhuizen_-_20071141_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Two photos without a place, found on Wikimedia Commons. Both show Wierdijk 16 in Enkhuizen, matched with museum photos of 1948."
+    }
+   ],
+   "board": {
+    "h": 1240,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20524701-cellar-doors.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 30
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Merchants' houses, 1942. City unknown.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 18
+     },
+     {
+      "id": "ph",
+      "kind": "note",
+      "text": "His other photos with this date show Enkhuizen.",
+      "title": "The photographer",
+      "state": "known",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "m2p",
+      "kind": "photo",
+      "image": "mystery-20524700-same-street.jpg",
+      "title": "The same house, further back",
+      "state": "known",
+      "x": 16,
+      "y": 29,
+      "w": 20
+     },
+     {
+      "id": "p48",
+      "kind": "photo",
+      "image": "enkhuizen-wierdijk16-1948.jpg",
+      "title": "Wierdijk, 1948",
+      "state": "known",
+      "x": 50,
+      "y": 29,
+      "w": 20
+     },
+     {
+      "id": "p75",
+      "kind": "photo",
+      "image": "enkhuizen-wierdijk16-1975.jpg",
+      "title": "Wierdijk 16, 1975",
+      "state": "known",
+      "x": 84,
+      "y": 29,
+      "w": 20
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same windows, stone bands, cellar doors and neighbours.",
+      "title": "Wierdijk 16, Enkhuizen",
+      "state": "likely",
+      "x": 50,
+      "y": 62,
+      "w": 22
+     },
+     {
+      "id": "ro",
+      "kind": "ruled",
+      "text": "Breedstraat 41 and 43: different gables and doors.",
+      "title": "Ruled out",
+      "state": "missing",
+      "x": 16,
+      "y": 63,
+      "w": 20
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The museum or the heritage agency still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 82,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "ph",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "m2p",
+      "label": "same house",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p48",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "p48",
+      "b": "p75",
+      "label": "restored",
+      "style": "solid"
+     },
+     {
+      "a": "p48",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "p75",
+      "b": "nm",
+      "label": "address in the title",
+      "style": "solid"
+     },
+     {
+      "a": "m2p",
+      "b": "nm",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "ro",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "20515311",
+   "slug": "20515311-door-with-overlapping-circles",
+   "title": "The Door with the Overlapping Circles",
+   "place": "Breedstraat 43, Enkhuizen, Noord-Holland",
+   "status": "strong-candidate",
+   "status_note": "Every detail around the door matches, down to a small plate on the wall. We consider this one found, and wait for an independent check.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A front door between striped brick arches, photographed in 1942. The record describes the door but not the town. The window above it, with two overlapping circles, is still there.",
+   "images": [
+    {
+     "file": "mystery-20515311-door.jpg",
+     "caption": "The mystery photo of 1942.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20515311, CC BY-SA 4.0, cropped, name plates blurred",
+     "source": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 58,
+       "y": 30,
+       "label": "Window with two overlapping circles"
+      },
+      {
+       "x": 91,
+       "y": 12,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 93,
+       "y": 61,
+       "label": "Small plate on the wall"
+      },
+      {
+       "x": 28,
+       "y": 90,
+       "label": "Stone block at the foot of the pillar"
+      }
+     ]
+    },
+    {
+     "file": "enkhuizen-breedstraat43-heritage.jpg",
+     "caption": "The whole front of Breedstraat 43, in an undated heritage photo. The door is on the right.",
+     "credit": "Rijksdienst voor het Cultureel Erfgoed no. 20070625 (C. Hoogendijk), undated, CC BY-SA 4.0, cropped, name plate blurred",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Enkhuizen_-_20070625_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 79,
+       "y": 60,
+       "label": "Window with two overlapping circles"
+      },
+      {
+       "x": 90,
+       "y": 53,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 92,
+       "y": 71,
+       "label": "Small plate on the wall"
+      },
+      {
+       "x": 69,
+       "y": 81,
+       "label": "Stone block at the foot of the pillar"
+      }
+     ]
+    },
+    {
+     "file": "enkhuizen-breedstraat43-window-compare.jpg",
+     "caption": "The window above the door, enlarged. Left: the mystery photo. Right: Breedstraat 43.",
+     "credit": "Details of Rijksdienst voor het Cultureel Erfgoed nos. 20515311 and 20070625, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Enkhuizen_-_20070625_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "enkhuizen-breedstraat43-today.jpg",
+     "caption": "A recent photo of Breedstraat 43. The bars of the window are now dark, but the circles are the same.",
+     "credit": "Parsifal2000, via Wikimedia Commons, CC BY-SA 3.0 NL, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Enkhuizen_Breedstraat_43.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Breedstraat 43, Enkhuizen",
+     "note": "National monument no. 14982."
+    },
+    "what": {
+     "state": "known",
+     "answer": "The front door of an old house with striped arches"
+    },
+    "when": {
+     "state": "known",
+     "answer": "1942, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Whose door is it?",
+     "options": [
+      {
+       "name": "Breedstraat 43, Enkhuizen",
+       "verdict": "prime",
+       "why": "The same circles, arches, wall anchor, stone blocks and even the same plate on the wall."
+      },
+      {
+       "name": "Breedstraat 41, next door",
+       "verdict": "eliminated",
+       "why": "It also has striped arches, but the window above the door has pointed shapes and the door is carved."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "Two overlapping circles in the window above the door: a rare pattern.",
+    "Light and dark bands on the pillars, under striped arches.",
+    "The record groups the photo under Drechterland, the region around Enkhuizen."
+   ],
+   "steps": [
+    {
+     "title": "Follow the photographer",
+     "text": "Other photos by the same man, with the same date, show Enkhuizen. So we looked there first."
+    },
+    {
+     "title": "Find the neighbour",
+     "text": "He also photographed Breedstraat 41, and that record does name the street. At its edge you see the striped pillar of number 43."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "An older heritage photo of number 43 shows the same circles, wall anchor, door studs and plate on the wall."
+    }
+   ],
+   "rejected": [
+    "Breedstraat 41, Enkhuizen: another window above the door and a carved door."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or someone who knows Enkhuizen.",
+    "A second small plate, left of the door in 1942, is not on the later photo."
+   ],
+   "hints": [
+    "Do you know another door with this pattern? Tell us, because that would weaken our match."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of Breedstraat 43, undated",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Enkhuizen_-_20070625_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 1942 of the neighbour, Breedstraat 41",
+     "url": "https://commons.wikimedia.org/wiki/File:Burgerwoning,_speklagen_-_Unknown_-_20524703_-_RCE.jpg"
+    },
+    {
+     "label": "Recent photo of Breedstraat 43",
+     "url": "https://commons.wikimedia.org/wiki/File:Enkhuizen_Breedstraat_43.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among photos of doors without a place on Wikimedia Commons. Matched with an older and a recent photo of Breedstraat 43."
+    }
+   ],
+   "board": {
+    "h": 1240,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20515311-door.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 21
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Striped brick, arches, decorated window above the door, 1942. City unknown.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "nb",
+      "kind": "note",
+      "text": "The same photographer took Breedstraat 41 too, and that record names the street.",
+      "title": "The house next door",
+      "state": "known",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "hp",
+      "kind": "photo",
+      "image": "enkhuizen-breedstraat43-heritage.jpg",
+      "title": "Breedstraat 43, undated",
+      "state": "known",
+      "x": 16,
+      "y": 34,
+      "w": 22
+     },
+     {
+      "id": "cw",
+      "kind": "photo",
+      "image": "enkhuizen-breedstraat43-window-compare.jpg",
+      "title": "The same window, twice",
+      "state": "known",
+      "x": 50,
+      "y": 38,
+      "w": 26
+     },
+     {
+      "id": "td",
+      "kind": "photo",
+      "image": "enkhuizen-breedstraat43-today.jpg",
+      "title": "Breedstraat 43, recent",
+      "state": "known",
+      "x": 84,
+      "y": 36,
+      "w": 24
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same circles, arches, wall anchor and plate.",
+      "title": "Breedstraat 43, Enkhuizen",
+      "state": "likely",
+      "x": 50,
+      "y": 62,
+      "w": 22
+     },
+     {
+      "id": "ro",
+      "kind": "ruled",
+      "text": "Breedstraat 41: another window above the door.",
+      "title": "Ruled out",
+      "state": "missing",
+      "x": 84,
+      "y": 63,
+      "w": 20
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "Someone who knows Enkhuizen still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 82,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nb",
+      "label": "same day",
+      "style": "dashed"
+     },
+     {
+      "a": "my",
+      "b": "cw",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "hp",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "hp",
+      "b": "cw",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cw",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "hp",
+      "b": "nm",
+      "label": "address in the record",
+      "style": "solid"
+     },
+     {
+      "a": "td",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "ro",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "164394",
    "slug": "164394-crossing-with-half-barriers",
    "title": "The Crossing with Half Barriers",
