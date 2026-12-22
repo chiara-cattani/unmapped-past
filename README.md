@@ -2,7 +2,7 @@
 
 A detective-game style casebook for old photographs whose location nobody has identified. Each case page shows the exhibits, clue cards, a Where/What/When solution envelope, suspects, and the full trail of reasoning, including dead ends.
 
-Live site: https://chiara-cattani.github.io/unmapped-past/
+Live site: https://chiara-cattani.github.io/unmapped-past/ (English) and https://chiara-cattani.github.io/unmapped-past/nl/ (Nederlands). A project by Chiara Cattani.
 
 - Every finding is a hypothesis unless it carries the SOLVED stamp (none yet).
 - Images are historical items shown for identification and research, each with its credit and a link to its source. We have not verified the rights to every image individually. If you hold rights and want something removed, open an issue and it will be taken down.
@@ -15,7 +15,8 @@ Everything the site needs lives in this repo:
 - `site/cases.json`: all case files (exhibits, evidence board, envelope, suspects, trail, sources, log)
 - `site/style.css`, `site/game.js`: the look and the lightbox/notebook
 - `site/img/`: web-sized images (each credited in `cases.json`)
-- `build_site.py`: turns the data into the static site (no dependencies)
+- `site/nl.json`, `site/nl_ui.json`: the Dutch translation of the case texts and of the interface (a test fails if a text has no translation)
+- `build_site.py`: turns the data into the static site, English at the root and Dutch under `nl/`, plus `sitemap.xml` (no dependencies)
 - `test_site.py`: checks the data and the built pages
 
 On every push to `main`, GitHub Actions runs the tests, builds the site and publishes it to GitHub Pages. To preview locally: `python build_site.py` then open `site/dist/index.html` through a local web server, and run `python -m unittest -v`.

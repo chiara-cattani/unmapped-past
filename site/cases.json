@@ -2,7 +2,10 @@
  "site": {
   "name": "Unmapped Past",
   "tagline": "Old photographs. No names. A detective's notebook open to everyone.",
-  "updated": "2026-12-18",
+  "author": "Chiara Cattani",
+  "author_url": "https://github.com/chiara-cattani",
+  "base_url": "https://chiara-cattani.github.io/unmapped-past/",
+  "updated": "2026-12-22",
   "feedback_url": "https://github.com/chiara-cattani/unmapped-past/issues"
  },
  "cases": [

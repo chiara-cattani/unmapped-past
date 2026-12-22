@@ -17,6 +17,24 @@ IMAGES_PRESENT = all((SITE / "img" / im["file"]).exists() for c in DATA["cases"]
 
 
 class DataTests(unittest.TestCase):
+    def test_every_text_has_a_dutch_translation(self):
+        missing = []
+
+        def walk(o, key=None):
+            if isinstance(o, str):
+                if o and not o.startswith("http") and key not in build_site.KEEP and o != DATA["site"]["name"] \
+                        and o not in build_site.CONTENT_NL:
+                    missing.append(o)
+            elif isinstance(o, dict):
+                for k, v in o.items():
+                    if k not in build_site.KEEP:
+                        walk(v, k)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v, key)
+        walk(DATA)
+        self.assertEqual(missing, [], "add these to site/nl.json")
+
     def test_case_fields_and_unique_ids(self):
         ids = [c["id"] for c in DATA["cases"]]
         slugs = [c["slug"] for c in DATA["cases"]]
@@ -133,6 +151,33 @@ class BuildTests(unittest.TestCase):
         data["cases"][0]["title"] = "<script>alert(1)</script>"
         html_text = build_site.case_page(data["cases"][0], data)
         self.assertNotIn("<script>alert(1)</script>", html_text)
+
+    def test_dutch_pages_and_language_links(self):
+        for p in self.out.glob("*.html"):
+            nl = self.out / "nl" / p.name
+            self.assertTrue(nl.exists(), nl)
+            en_text, nl_text = p.read_text(encoding="utf-8"), nl.read_text(encoding="utf-8")
+            self.assertIn('<html lang="en">', en_text)
+            self.assertIn('<html lang="nl">', nl_text)
+            for t in (en_text, nl_text):
+                self.assertIn('hreflang="nl"', t)
+                self.assertIn('hreflang="en"', t)
+            self.assertIn("Werk in uitvoering", nl_text, nl.name)
+            self.assertIn("halen we het weg", nl_text, nl.name)
+            self.assertIn('href="../style.css', nl_text)
+        self.assertEqual(build_site.MISSING, set(), "interface text without Dutch translation")
+
+    def test_author_about_page_and_sitemap(self):
+        about = (self.out / "about.html").read_text(encoding="utf-8")
+        self.assertIn("Chiara Cattani", about)
+        self.assertIn('"@type": "Person"', about)
+        for p in self.out.glob("*.html"):
+            self.assertIn('<meta name="author" content="Chiara Cattani">', p.read_text(encoding="utf-8"), p.name)
+        sitemap = (self.out / "sitemap.xml").read_text(encoding="utf-8")
+        for p in self.out.glob("*.html"):
+            name = "" if p.name == "index.html" else p.name
+            self.assertIn(f"<loc>{DATA['site']['base_url']}{name}</loc>", sitemap)
+            self.assertIn(f"<loc>{DATA['site']['base_url']}nl/{name}</loc>", sitemap)
 
     def test_index_counts_honest(self):
         text = (self.out / "index.html").read_text(encoding="utf-8")
