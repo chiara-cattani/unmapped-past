@@ -1074,12 +1074,12 @@
    "id": "907-9378",
    "slug": "907-9378-bridge-on-the-cycling-tour",
    "title": "The Bridge on the Cycling Tour",
-   "place": "Drawbridge in Purmerend, Noord-Holland",
+   "place": "Beemsterbrug, Purmerend, Noord-Holland",
    "status": "strong-candidate",
    "status_note": "The bridge and the house beside it match in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
    "forum": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9378.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "Riders in the Tour of the Netherlands cross a drawbridge on 8 August 1956. The record names the race, but not the place. Another photo of the same day shows the same bridge, and its caption says Purmerend.",
+   "summary": "Riders in the Tour of the Netherlands cross a drawbridge on 8 August 1956. The record names the race, but not the place. Another photo of the same day shows the same bridge, and its caption says Purmerend. Old postcards add the name: the Beemsterbrug.",
    "images": [
     {
      "file": "mystery-907-9378-bridge.jpg",
@@ -1215,8 +1215,8 @@
    "envelope": {
     "where": {
      "state": "likely",
-     "answer": "Drawbridge in Purmerend",
-     "note": "We do not know the name of the bridge yet."
+     "answer": "Beemsterbrug, Purmerend",
+     "note": "According to a local history site, the bridge was taken down in 1962."
     },
     "what": {
      "state": "known",
@@ -1232,7 +1232,7 @@
      "q": "Where is the drawbridge?",
      "options": [
       {
-       "name": "Purmerend",
+       "name": "Beemsterbrug, Purmerend",
        "verdict": "prime",
        "why": "A photo with that name shows the same house, window, door, bridge and signs."
       }
@@ -1264,6 +1264,10 @@
      "text": "The house, the clover-leaf window, the door, the bridge and both signs are the same."
     },
     {
+     "title": "Find the name",
+     "text": "Two old postcards on a local history site show the same bridge, one of them with the same house. Both are printed 'Purmerend, Beemsterbrug'."
+    },
+    {
      "title": "Follow the race",
      "text": "Another photo of the stage without a place shows a white tower. That one is easy: the monument on the Afsluitdijk."
     }
@@ -1271,11 +1275,10 @@
    "rejected": [],
    "open": [
     "A check by the Nationaal Archief or someone who knows Purmerend.",
-    "Which bridge in Purmerend is it?",
-    "The town rests on one caption from 1956. We have not compared other bridges."
+    "We have not compared other bridges of this type."
    ],
    "hints": [
-    "Do you know Purmerend? Tell us the name of the bridge with the clover-leaf window beside it."
+    "Do you know Purmerend? Tell us if the house with the clover-leaf window is still there."
    ],
    "evidence": [
     {
@@ -1295,6 +1298,10 @@
      "url": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9381.jpg"
     },
     {
+     "label": "Postcards of the Beemsterbrug (Purmerend in het Verleden)",
+     "url": "https://www.purmerendsverleden.nl/straten/a-tm-e/de-oude-beemsterbrug/"
+    },
+    {
      "label": "Photo of 2019, monument on the Afsluitdijk",
      "url": "https://commons.wikimedia.org/wiki/File:Monument_afsluitdijk_en_omgeving_28-06-2019._(actm.)_01.jpg"
     }
@@ -1303,6 +1310,10 @@
     {
      "date": "2026-12-22",
      "text": "Three photos of one cycling stage without a place, found on Wikimedia Commons. Two show the bridge in Purmerend, one the monument on the Afsluitdijk."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "The bridge has a name: the Beemsterbrug, found on two old postcards."
     }
    ],
    "board": {
@@ -1372,7 +1383,7 @@
       "id": "nm",
       "kind": "note",
       "text": "Same house, window, door and signs.",
-      "title": "Drawbridge in Purmerend",
+      "title": "Beemsterbrug, Purmerend",
       "state": "likely",
       "x": 50,
       "y": 64,
@@ -1390,12 +1401,12 @@
      },
      {
       "id": "br",
-      "kind": "missing",
-      "text": "Which bridge in Purmerend is it?",
-      "title": "The name of the bridge",
-      "state": "missing",
+      "kind": "note",
+      "text": "Two old postcards of this bridge say 'Purmerend, Beemsterbrug'.",
+      "title": "The name",
+      "state": "known",
       "x": 84,
-      "y": 62,
+      "y": 33,
       "w": 20
      },
      {
@@ -1459,10 +1470,16 @@
       "style": "solid"
      },
      {
-      "a": "nm",
+      "a": "br",
+      "b": "nm",
+      "label": "name on the postcards",
+      "style": "solid"
+     },
+     {
+      "a": "ref",
       "b": "br",
-      "label": "",
-      "style": "missing"
+      "label": "same bridge",
+      "style": "solid"
      },
      {
       "a": "nm",
