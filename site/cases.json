@@ -1071,6 +1071,369 @@
    }
   },
   {
+   "id": "901-3709",
+   "slug": "901-3709-white-mill-from-below",
+   "title": "The White Mill from Below",
+   "place": "Haastrechtse Molen, Gouda, Zuid-Holland",
+   "status": "strong-candidate",
+   "status_note": "The mill matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Molens_Molens,_Bestanddeelnr_901-3709.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A white tower mill, photographed from close below. The record says only 'Mills'. Another photo from the same series does name its mill: the Haastrechtse Molen in Gouda. We think it is the same one.",
+   "images": [
+    {
+     "file": "mystery-901-3709-white-mill.jpg",
+     "caption": "The mystery photo. It shows only the upper part of the mill.",
+     "credit": "Charles Breijer / Anefo, Nationaal Archief no. 901-3709, CC0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Molens_Molens,_Bestanddeelnr_901-3709.jpg",
+     "pins": [
+      {
+       "x": 58,
+       "y": 29,
+       "label": "Bands under the cap"
+      },
+      {
+       "x": 59,
+       "y": 39,
+       "label": "Small window just below"
+      },
+      {
+       "x": 38,
+       "y": 33,
+       "label": "Carved board under the sails"
+      },
+      {
+       "x": 65,
+       "y": 66,
+       "label": "Second window"
+      }
+     ]
+    },
+    {
+     "file": "gouda-mill-same-series.jpg",
+     "caption": "Photo 901-3703 from the same series. This record does name the mill. The sails stand in the same position.",
+     "credit": "Charles Breijer / Anefo, Nationaal Archief no. 901-3703, CC0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Molens,_de_Haastrechtse_molen_bij_Gouda_Molens,_de_Haastrechtse_molen_bij_Gouda,_Bestanddeelnr_901-3703.jpg",
+     "pins": [
+      {
+       "x": 66,
+       "y": 29,
+       "label": "Bands under the cap"
+      },
+      {
+       "x": 62,
+       "y": 36,
+       "label": "Small window just below"
+      },
+      {
+       "x": 63,
+       "y": 49,
+       "label": "Second window"
+      }
+     ]
+    },
+    {
+     "file": "gouda-mill-1957.jpg",
+     "caption": "The Haastrechtse Molen in September 1957.",
+     "credit": "Anton Bicker Caarten, 1957, Rijksdienst voor het Cultureel Erfgoed no. 20099768, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Molen_van_polder_Beneden-Haastrecht,_poldermolen_met_stelling_-_Haastrecht_-_20099768_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 63,
+       "y": 43,
+       "label": "Bands under the cap"
+      },
+      {
+       "x": 62,
+       "y": 48,
+       "label": "Small window just below"
+      },
+      {
+       "x": 62,
+       "y": 56,
+       "label": "Second window"
+      }
+     ]
+    },
+    {
+     "file": "gouda-mill-2002.jpg",
+     "caption": "The mill in 2002. The colours have changed, but the carved board is still there.",
+     "credit": "Frank Terpstra, 2002, Rijksdienst voor het Cultureel Erfgoed no. 20538342, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Ronde_stenen_stellingmolen_schuin_van_voren_gefotografeerd_-_AMR_Molenfoto_-_20538342_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 63,
+       "y": 48,
+       "label": "Bands under the cap"
+      },
+      {
+       "x": 56,
+       "y": 55,
+       "label": "Small window just below"
+      },
+      {
+       "x": 39,
+       "y": 49,
+       "label": "Carved board under the sails"
+      },
+      {
+       "x": 56,
+       "y": 67,
+       "label": "Second window"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Haastrechtse Molen, Gouda",
+     "note": "The records call it a drainage mill of the Beneden-Haastrecht polder."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A round white tower mill"
+    },
+    "when": {
+     "state": "likely",
+     "answer": "In or before 1946, not in winter",
+     "note": "The archive says 12 January 1946. But the tree in the other photo is full of leaves."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which mill is it?",
+     "options": [
+      {
+       "name": "Haastrechtse Molen, Gouda",
+       "verdict": "prime",
+       "why": "The same bands, windows, carved board and beams. A photo from the same series names it."
+      },
+      {
+       "name": "The other mills in this series",
+       "verdict": "unlikely",
+       "why": "Photos 901-3705 to 901-3708 show wooden or thatched mills, or only details."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A round white tower with several raised bands under the cap.",
+    "One small window just below the bands, and a larger one lower down.",
+    "The photo number is close to 901-3703, which has a place."
+   ],
+   "steps": [
+    {
+     "title": "Look at the neighbours in the archive",
+     "text": "Photo 901-3703 is by the same photographer, with the same date. It is labelled as the Haastrechtse Molen near Gouda. The next number is a mill in Workum, so a number alone proves nothing."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "The bands, windows and beams are the same in 1957 and 2002. The carved board under the sails is also there in 2002."
+    },
+    {
+     "title": "Question the date",
+     "text": "In January a tree has no leaves. So 12 January 1946 is probably the date of filing, not of the photo."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Nationaal Archief or a mill expert.",
+    "We have not compared every white tower mill in the Netherlands.",
+    "When was the photo really taken?"
+   ],
+   "hints": [
+    "Do you know another white mill with these bands and this carved board? Tell us, because that would weaken our match."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Molens_Molens,_Bestanddeelnr_901-3709.jpg"
+    },
+    {
+     "label": "Photo 901-3703 from the same series, with the name",
+     "url": "https://commons.wikimedia.org/wiki/File:Molens,_de_Haastrechtse_molen_bij_Gouda_Molens,_de_Haastrechtse_molen_bij_Gouda,_Bestanddeelnr_901-3703.jpg"
+    },
+    {
+     "label": "Heritage photo of 1957, Haastrechtse Molen",
+     "url": "https://commons.wikimedia.org/wiki/File:Molen_van_polder_Beneden-Haastrecht,_poldermolen_met_stelling_-_Haastrecht_-_20099768_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 2002, Haastrechtse Molen",
+     "url": "https://commons.wikimedia.org/wiki/File:Ronde_stenen_stellingmolen_schuin_van_voren_gefotografeerd_-_AMR_Molenfoto_-_20538342_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among mills without a place on Wikimedia Commons. Matched with four details and a labelled photo from the same series."
+    }
+   ],
+   "board": {
+    "h": 1300,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-901-3709-white-mill.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 27
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "'Mills'. No place.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "dt",
+      "kind": "note",
+      "text": "12 January 1946, but the tree has leaves. Probably the filing date.",
+      "title": "The date",
+      "state": "likely",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "ser",
+      "kind": "photo",
+      "image": "gouda-mill-same-series.jpg",
+      "title": "Same series, with the name",
+      "state": "known",
+      "x": 84,
+      "y": 32,
+      "w": 25
+     },
+     {
+      "id": "p57",
+      "kind": "photo",
+      "image": "gouda-mill-1957.jpg",
+      "title": "Gouda, 1957",
+      "state": "known",
+      "x": 16,
+      "y": 30,
+      "w": 18
+     },
+     {
+      "id": "p02",
+      "kind": "photo",
+      "image": "gouda-mill-2002.jpg",
+      "title": "Gouda, 2002",
+      "state": "known",
+      "x": 50,
+      "y": 32,
+      "w": 20
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same bands, windows, beams and carved board.",
+      "title": "Haastrechtse Molen, Gouda",
+      "state": "likely",
+      "x": 50,
+      "y": 64,
+      "w": 22
+     },
+     {
+      "id": "ro",
+      "kind": "ruled",
+      "text": "The other mills in the series: wooden or thatched.",
+      "title": "Less likely",
+      "state": "missing",
+      "x": 16,
+      "y": 66,
+      "w": 20
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The archive or a mill expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 83,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "dt",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "dt",
+      "b": "ser",
+      "label": "tree with leaves",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "ser",
+      "label": "same sail position",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p57",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p02",
+      "label": "same carved board",
+      "style": "solid"
+     },
+     {
+      "a": "ser",
+      "b": "nm",
+      "label": "name in the record",
+      "style": "solid"
+     },
+     {
+      "a": "p57",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "p02",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "ro",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "20511247",
    "slug": "20511247-pump-of-1799",
    "title": "The Pump of 1799",
