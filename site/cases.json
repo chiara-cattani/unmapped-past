@@ -1396,6 +1396,361 @@
    }
   },
   {
+   "id": "8194g",
+   "slug": "8194g-church-or-school-82",
+   "title": "House Number 82",
+   "place": "Capuchin friary, Dorpsweg 82, Rotterdam-Charlois, Zuid-Holland",
+   "status": "strong-candidate",
+   "status_note": "A postcard with the street name shows the same porch, and the address has the same number: 82. We consider this one found, and wait for an independent check.",
+   "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
+   "summary": "The forum title says only 'church or school at house number 82'. It turns out to be both close and not quite right: the porch belongs to the former friary next to a church, on the Dorpsweg in Rotterdam.",
+   "images": [
+    {
+     "file": "building-8194g.jpg",
+     "caption": "A brick porch with a Gothic arch, concrete canopy hoods, wrought-iron gates and a plate reading 82. A family group poses in front; they are not identified.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
+     "pins": [
+      {
+       "x": 86,
+       "y": 38,
+       "label": "House number plate: 82"
+      },
+      {
+       "x": 49,
+       "y": 14,
+       "label": "Gothic arch of the porch"
+      },
+      {
+       "x": 12,
+       "y": 28,
+       "label": "Concrete canopy hood"
+      },
+      {
+       "x": 11,
+       "y": 71,
+       "label": "Wrought-iron gate"
+      }
+     ]
+    },
+    {
+     "file": "building-8194g-detail-arch.jpg",
+     "caption": "Detail: the pointed brick arch of the porch.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
+     "pins": []
+    },
+    {
+     "file": "building-8194g-detail-number.jpg",
+     "caption": "Detail: the house number, 82.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
+     "pins": []
+    },
+    {
+     "file": "charlois-dorpsweg-postcard.jpg",
+     "caption": "Postcard 'Rotterdam-Zuid - R.K. Kerk Dorpsweg'. The church is on the left. The friary with the porch is on the right.",
+     "credit": "Postcard, maker unknown, via Reliwiki (uploaded by Rijk0399), non-commercial use with credit",
+     "source": "https://reliwiki.nl/index.php/Bestand:CharloisMichenClemRK1.jpg",
+     "pins": [
+      {
+       "x": 79,
+       "y": 74,
+       "label": "Pointed porch"
+      }
+     ]
+    },
+    {
+     "file": "charlois-dorpsweg-porch.jpg",
+     "caption": "The porch on the postcard, enlarged. Compare the arch, the canopies, the roof edge and the posts.",
+     "credit": "Postcard, maker unknown, via Reliwiki (uploaded by Rijk0399), non-commercial use with credit",
+     "source": "https://reliwiki.nl/index.php/Bestand:CharloisMichenClemRK1.jpg",
+     "pins": [
+      {
+       "x": 39,
+       "y": 66,
+       "label": "Pointed porch"
+      },
+      {
+       "x": 66,
+       "y": 66,
+       "label": "Flat canopy on small blocks"
+      },
+      {
+       "x": 54,
+       "y": 36,
+       "label": "Pale edge of the steep roof"
+      },
+      {
+       "x": 81,
+       "y": 93,
+       "label": "Brick post with a pale cap"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The porch of the former Capuchin friary, Dorpsweg 82, Rotterdam-Charlois",
+     "note": "Next to the church of Saints Michael and Clement."
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The entrance of a friary, built with the church of 1928",
+     "note": "The architect was a friar himself: Brother Felix van Dennenburg."
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "About 1950 (a guess)",
+     "note": ""
+    }
+   },
+   "questions": [
+    {
+     "q": "Which building has this porch?",
+     "options": [
+      {
+       "name": "Friary on the Dorpsweg, Rotterdam",
+       "verdict": "prime",
+       "why": "The same pointed porch, flat canopies on small blocks, steep roof, ivy and posts. A church database gives the address Dorpsweg 82."
+      },
+      {
+       "name": "Other churches at number 82",
+       "verdict": "eliminated",
+       "why": "We went through the 34 results for number 82 in the same database. None of the other pictures shows this porch."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The plate reads 82; there is no other signage.",
+    "A Gothic-arch brick porch with concrete canopy hoods and wrought-iron gates.",
+    "The 'SvW' in the title looks like the contributor's collection code, not a place."
+   ],
+   "steps": [
+    {
+     "title": "Study the image",
+     "text": "Every visible feature was written down before any search."
+    },
+    {
+     "title": "Search by house number",
+     "text": "Reliwiki, a Dutch database of religious buildings, puts the address in every title. We searched for 82 and looked at the pictures one by one."
+    },
+    {
+     "title": "Compare picture to picture",
+     "text": "The postcard of the Dorpsweg shows the porch from the street. The arch, the canopies, the pale roof edge, the ivy and the posts all fit. Recent photos show that the porch is still there."
+    }
+   ],
+   "rejected": [
+    "The other churches and friaries at number 82 in the database: different porches."
+   ],
+   "open": [
+    "A check by someone who knows Charlois or the church.",
+    "The exact year of the photo."
+   ],
+   "hints": [
+    "Do you know the friary on the Dorpsweg? Tell us if the porch had the number 82."
+   ],
+   "evidence": [
+    {
+     "label": "Forum thread",
+     "url": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068"
+    },
+    {
+     "label": "Church of Saints Michael and Clement, Dorpsweg 82, Rotterdam (Reliwiki, in Dutch)",
+     "url": "https://reliwiki.nl/index.php/Rotterdam,_Dorpsweg_82_-_Micha%C3%ABl_en_Clemens"
+    },
+    {
+     "label": "Postcard of the church and friary (Reliwiki)",
+     "url": "https://reliwiki.nl/index.php/Bestand:CharloisMichenClemRK1.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-18",
+     "text": "Case opened and searched; no candidate yet."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Found by searching a church database for house number 82: the former Capuchin friary on the Dorpsweg in Rotterdam-Charlois."
+    }
+   ],
+   "board": {
+    "h": 1330,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "building-8194g.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 28
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "building-8194g-detail-arch.jpg",
+      "title": "The arch",
+      "state": "known",
+      "x": 15,
+      "y": 3,
+      "w": 20
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "building-8194g-detail-number.jpg",
+      "title": "Number 82",
+      "state": "known",
+      "x": 85,
+      "y": 3,
+      "w": 20
+     },
+     {
+      "id": "po",
+      "kind": "photo",
+      "image": "charlois-dorpsweg-porch.jpg",
+      "title": "The porch on the postcard",
+      "state": "known",
+      "x": 28,
+      "y": 31,
+      "w": 26
+     },
+     {
+      "id": "pc",
+      "kind": "photo",
+      "image": "charlois-dorpsweg-postcard.jpg",
+      "title": "Postcard of the Dorpsweg",
+      "state": "known",
+      "x": 72,
+      "y": 31,
+      "w": 30
+     },
+     {
+      "id": "db",
+      "kind": "note",
+      "text": "Reliwiki gives the address of the church as Dorpsweg 82.",
+      "title": "The database",
+      "state": "known",
+      "x": 86,
+      "y": 59,
+      "w": 20
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "The former Capuchin friary in Charlois, built with the church of 1928.",
+      "title": "Dorpsweg 82, Rotterdam",
+      "state": "likely",
+      "x": 50,
+      "y": 61,
+      "w": 23
+     },
+     {
+      "id": "ro",
+      "kind": "ruled",
+      "text": "Other churches at number 82: different porches.",
+      "title": "Ruled out",
+      "state": "missing",
+      "x": 14,
+      "y": 60,
+      "w": 20
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "Someone who knows Charlois still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 34,
+      "y": 81,
+      "w": 22
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "About 1950, a guess from the clothes.",
+      "title": "When?",
+      "state": "missing",
+      "x": 66,
+      "y": 81,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "po",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "pc",
+      "b": "po",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "po",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "pc",
+      "b": "nm",
+      "label": "street name on the card",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "db",
+      "label": "same number",
+      "style": "solid"
+     },
+     {
+      "a": "db",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "ro",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "164394",
    "slug": "164394-crossing-with-half-barriers",
    "title": "The Crossing with Half Barriers",
@@ -6642,261 +6997,6 @@
       "kind": "ruled",
       "title": "Set aside",
       "text": "Less likely: the Janssen mill at 's-Gravenvoeren. Its wheel is metal today.",
-      "state": "missing",
-      "x": 84,
-      "y": 75.0,
-      "w": 21
-     }
-    ],
-    "links": [
-     {
-      "a": "my",
-      "b": "c1",
-      "label": "enlarged",
-      "style": "solid"
-     },
-     {
-      "a": "my",
-      "b": "c2",
-      "label": "enlarged",
-      "style": "solid"
-     },
-     {
-      "a": "c1",
-      "b": "n1",
-      "label": "",
-      "style": "solid"
-     },
-     {
-      "a": "c2",
-      "b": "n2",
-      "label": "",
-      "style": "solid"
-     },
-     {
-      "a": "my",
-      "b": "n3",
-      "label": "",
-      "style": "solid"
-     },
-     {
-      "a": "n1",
-      "b": "lead",
-      "label": "",
-      "style": "dashed"
-     },
-     {
-      "a": "n3",
-      "b": "miss",
-      "label": "",
-      "style": "missing"
-     },
-     {
-      "a": "n2",
-      "b": "out",
-      "label": "",
-      "style": "dashed"
-     }
-    ]
-   }
-  },
-  {
-   "id": "8194g",
-   "slug": "8194g-church-or-school-82",
-   "title": "House Number 82",
-   "place": "Unknown",
-   "status": "open",
-   "status_note": "No candidate yet.",
-   "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
-   "summary": "The forum title says only 'church or school at house number 82'. A Gothic-arched brick porch with concrete hoods, probably photographed around 1950.",
-   "images": [
-    {
-     "file": "building-8194g.jpg",
-     "caption": "A brick porch with a Gothic arch, concrete canopy hoods, wrought-iron gates and a plate reading 82. A family group poses in front; they are not identified.",
-     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
-     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
-     "pins": [
-      {
-       "x": 86,
-       "y": 38,
-       "label": "House number plate: 82"
-      },
-      {
-       "x": 49,
-       "y": 14,
-       "label": "Gothic arch of the porch"
-      },
-      {
-       "x": 12,
-       "y": 28,
-       "label": "Concrete canopy hood"
-      },
-      {
-       "x": 11,
-       "y": 71,
-       "label": "Wrought-iron gate"
-      }
-     ]
-    },
-    {
-     "file": "building-8194g-detail-arch.jpg",
-     "caption": "Detail: the pointed brick arch of the porch.",
-     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
-     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
-     "pins": []
-    },
-    {
-     "file": "building-8194g-detail-number.jpg",
-     "caption": "Detail: the house number, 82.",
-     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
-     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
-     "pins": []
-    }
-   ],
-   "envelope": {
-    "where": {
-     "state": "unknown",
-     "answer": "No place yet",
-     "note": ""
-    },
-    "what": {
-     "state": "likely",
-     "answer": "A church or school building, number 82",
-     "note": "It may be a vicarage or a private house, in which case the case would be dropped."
-    },
-    "when": {
-     "state": "unknown",
-     "answer": "About 1950 (a guess)",
-     "note": ""
-    }
-   },
-   "questions": [],
-   "clues": [
-    "The plate reads 82; there is no other signage.",
-    "A Gothic-arch brick porch with concrete canopy hoods and wrought-iron gates.",
-    "The 'SvW' in the title looks like the contributor's collection code, not a place."
-   ],
-   "steps": [
-    {
-     "title": "Study the image",
-     "text": "Every visible feature was written down before any search."
-    },
-    {
-     "title": "Search with the features",
-     "text": "Heritage registers, mill and church databases and photo archives, a few queries at a time, politely."
-    },
-    {
-     "title": "Compare picture to picture",
-     "text": "Nothing is listed as a candidate until a facade or structure has been compared with the photo."
-    }
-   ],
-   "rejected": [],
-   "open": [
-    "Any church or school in a Dutch, Flemish or German border town with a matching porch and number 82."
-   ],
-   "hints": [
-    "Photos of porches like this on a street with number 82 would be the quickest match."
-   ],
-   "evidence": [
-    {
-     "label": "Forum thread",
-     "url": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068"
-    }
-   ],
-   "log": [
-    {
-     "date": "2026-12-18",
-     "text": "Case opened and searched; no candidate yet."
-    }
-   ],
-   "board": {
-    "h": 920,
-    "nodes": [
-     {
-      "id": "my",
-      "kind": "photo",
-      "image": "building-8194g.jpg",
-      "title": "The mystery photo",
-      "state": "known",
-      "x": 50,
-      "y": 3.3,
-      "w": 26
-     },
-     {
-      "id": "c1",
-      "kind": "photo",
-      "image": "building-8194g-detail-arch.jpg",
-      "title": "The arch",
-      "state": "known",
-      "x": 16,
-      "y": 4.3,
-      "w": 24
-     },
-     {
-      "id": "c2",
-      "kind": "photo",
-      "image": "building-8194g-detail-number.jpg",
-      "title": "Number 82",
-      "state": "known",
-      "x": 84,
-      "y": 4.3,
-      "w": 24
-     },
-     {
-      "id": "n1",
-      "kind": "note",
-      "title": "The porch",
-      "text": "Brick, with flat concrete hoods on both sides and iron gates.",
-      "state": "known",
-      "x": 16,
-      "y": 45.1,
-      "w": 21
-     },
-     {
-      "id": "n2",
-      "kind": "note",
-      "title": "The only text",
-      "text": "There is no name or other sign on the building.",
-      "state": "known",
-      "x": 84,
-      "y": 45.1,
-      "w": 21
-     },
-     {
-      "id": "n3",
-      "kind": "note",
-      "title": "When?",
-      "text": "About 1950, a guess from the clothes.",
-      "state": "likely",
-      "x": 50,
-      "y": 45.1,
-      "w": 21
-     },
-     {
-      "id": "lead",
-      "kind": "note",
-      "title": "Church, school or vicarage?",
-      "text": "The title says church or school. The photo does not settle it.",
-      "state": "likely",
-      "x": 16,
-      "y": 75.0,
-      "w": 21
-     },
-     {
-      "id": "miss",
-      "kind": "missing",
-      "title": "Where is it?",
-      "text": "A street with this porch at number 82.",
-      "state": "missing",
-      "x": 50,
-      "y": 75.0,
-      "w": 22
-     },
-     {
-      "id": "out",
-      "kind": "ruled",
-      "title": "Not a clue",
-      "text": "'SvW' in the title: probably a collection code, not a place.",
       "state": "missing",
       "x": 84,
       "y": 75.0,
