@@ -10,6 +10,7 @@ import html
 import json
 import shutil
 import sys
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -52,6 +53,8 @@ PAGE = """<!doctype html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canon}">
+<meta property="og:image" content="{og}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="{alt_en}">
 <link rel="alternate" hreflang="nl" href="{alt_nl}">
 <link rel="alternate" hreflang="x-default" href="{alt_en}">
@@ -86,7 +89,7 @@ STRING_ATTR = {
 }
 
 
-def page(title, body, data, desc="", path="", jsonld=None):
+def page(title, body, data, desc="", path="", jsonld=None, image="mystery-8474.jpg"):
     ld = ""
     if jsonld:
         ld = '<script type="application/ld+json">' + json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
@@ -95,14 +98,14 @@ def page(title, body, data, desc="", path="", jsonld=None):
     switch = (R + (path or "index.html")) if LANG == "nl" else ("nl/" + (path or "index.html"))
     return PAGE.format(
         title=E(title), desc=E(desc or data["site"]["tagline"]), body=body, root=R, lang=LANG,
-        author=E(data["site"]["author"]), canon=E(base + ("nl/" if LANG == "nl" else "") + path), jsonld=ld,
+        og=E(base + "img/" + image), author=E(data["site"]["author"]), canon=E(base + ("nl/" if LANG == "nl" else "") + path), jsonld=ld,
         alt_en=E(base + path), alt_nl=E(base + "nl/" + path), switch=E(switch), other=other,
         switch_label="English" if LANG == "nl" else "Nederlands",
         t_board=T("The Case Board"), t_help=T("Help wanted"), t_tool=T("Toolkit"), t_how=T("How to play"), t_about=T("About"),
         t_banner=T("Work in progress. Every finding is a hypothesis unless it carries the SOLVED stamp."),
         t_by=T("a project by"), t_updated=T("updated"), t_close=T("Close"),
         t_rights1=T("Images are historical items shown for identification and research. Each one carries its credit and a link to its source. We have not verified the rights to every image individually. If you hold rights and want something removed,"),
-        t_rights2=T("tell us here"), t_rights3=T("and we will take it down. Private names and addresses are never shown."),
+        t_rights2=T("tell us here"), t_rights3=T("and we will take it down. We do not try to identify private people in these images."),
         site_name=E(data["site"]["name"]), updated=E(data["site"]["updated"]),
         feedback=E(data["site"]["feedback_url"]), ver=asset_version(),
     )
@@ -194,17 +197,17 @@ def auto_board(c):
         s = c["envelope"][key]
         if s["state"] in ("known", "likely"):
             known.append({"kind": "note", "title": T(label), "text": s["answer"],
-                          "state": "known" if s["state"] == "known" else "likely", "w": 22})
+                          "state": "known" if s["state"] == "known" else "likely", "w": 18})
     for t in c["clues"][:3]:
-        known.append({"kind": "note", "title": T("Clue"), "text": _short(t, 120), "state": "known", "w": 22})
-    ruled = [{"kind": "ruled", "title": T("Ruled out"), "text": _short(t, 100), "state": "missing", "w": 22} for t in c["rejected"][:3]]
+        known.append({"kind": "note", "title": T("Clue"), "text": _short(t, 120), "state": "known", "w": 18})
+    ruled = [{"kind": "ruled", "title": T("Ruled out"), "text": _short(t, 100), "state": "missing", "w": 18} for t in c["rejected"][:3]]
     missing = []
     for key, label in SLOTS:
         if c["envelope"][key]["state"] == "unknown":
-            missing.append({"kind": "missing", "title": T(label) + "?", "text": c["envelope"][key]["answer"], "state": "missing", "w": 22})
+            missing.append({"kind": "missing", "title": T(label) + "?", "text": c["envelope"][key]["answer"], "state": "missing", "w": 18})
     for t in c["open"][:2]:
-        missing.append({"kind": "missing", "title": T("Still hidden"), "text": _short(t, 110), "state": "missing", "w": 22})
-    rows = [(imgs, 3), (known[:4], 34), (ruled, 56), (missing[:4], 78)]
+        missing.append({"kind": "missing", "title": T("Still hidden"), "text": _short(t, 110), "state": "missing", "w": 18})
+    rows = [(imgs, 3), (known[:4], 41), (ruled, 62), (missing[:4], 81)]
     for items, y in rows:
         if items:
             row(items, y)
@@ -220,7 +223,7 @@ def auto_board(c):
             links.append({"a": first, "b": n["id"], "label": "", "style": "missing"})
         else:
             links.append({"a": first, "b": n["id"], "label": "", "style": "dashed" if n["state"] == "likely" or n["kind"] == "ruled" else "solid"})
-    return {"h": 900, "nodes": nodes, "links": links}
+    return {"h": 1000, "nodes": nodes, "links": links}
 
 
 def board_html(c):
@@ -240,10 +243,9 @@ def board_html(c):
                        f'top:{((a["y"] + z["y"]) / 2) + 14 * 100 / H / 2 + 0.6:.1f}%">{E(lk["label"])}</span>')
     count = {"known": 0, "likely": 0, "missing": 0}
     for n in b["nodes"]:
-        if n["kind"] == "ruled":
-            continue
-        count[n["state"]] += 1
-        tilt = ((hash(n["id"]) % 5) - 2) * 0.9
+        if n["kind"] != "ruled":
+            count[n["state"]] += 1
+        tilt = ((zlib.crc32(n["id"].encode()) % 5) - 2) * 0.9
         style = f'left:{n["x"]}%;top:{n["y"]}%;width:{n.get("w", 15)}%;--tilt:{tilt}deg'
         if n["kind"] == "photo":
             im = by_img[n["image"]]
@@ -254,9 +256,6 @@ def board_html(c):
             word = {"note": "", "missing": T("MISSING"), "ruled": T("RULED OUT")}[n["kind"]]
             cards += f"""<div class="bnode {E(n['kind'])} {E(n['state'])}" style="{style}"><i class="bpin"></i>
 <h4>{E(n.get('title', word))}</h4><p>{E(n['text'])}</p></div>"""
-    for n in b["nodes"]:
-        if n["kind"] == "ruled":
-            count["missing"] += 0
     legend = (f'<div class="blegend"><span><i class="bpin known"></i> {T("known")}</span><span><i class="bpin likely"></i> {T("hypothesis")}</span>'
               f'<span><i class="bpin missing"></i> {T("missing")}</span><span><svg width="38" height="8"><path class="string solid" fill="none" stroke="#c0281f" stroke-width="3" stroke-linecap="round" d="M0,4 L38,4"/></svg> ' + T("supported link") + '</span>'
               '<span><svg width="38" height="8"><path class="string dashed" fill="none" stroke="#c0281f" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 7" d="M0,4 L38,4"/></svg> ' + T("guess") + '</span>'
@@ -306,12 +305,12 @@ def case_page(c, data):
 <h2>{T('Sources')}</h2><ul>{ev}</ul>
 <h2>{T('Case Log')}</h2><ul class="log">{log}</ul>
 """
-    return page(f"{T('Case')} {c['id']}: {c['title']} - {data['site']['name']}", body, data, c["summary"], f"{c['slug']}.html")
+    return page(f"{T('Case')} {c['id']}: {c['title']} - {data['site']['name']}", body, data, c["summary"], f"{c['slug']}.html", image=c["images"][0]["file"])
 
 
 def card(c):
     thumb = c["images"][0]
-    slots = "".join(f"<span class='ms {E(c['envelope'][k]['state'])}' title='{T(lab)}: {E(T(STATE_LABEL[c['envelope'][k]['state']]))}'>{T(lab)[0]}{SLOT_MARK[c['envelope'][k]['state']]}</span>"
+    slots = "".join(f"<span class='ms {E(c['envelope'][k]['state'])}' title='{T(lab)}: {E(T(STATE_LABEL[c['envelope'][k]['state']]))}'>{T(lab).capitalize()} {SLOT_MARK[c['envelope'][k]['state']]}</span>"
                     for k, lab in SLOTS)
     return f"""<a class="folder" href="{E(c['slug'])}.html">
 <div class="tab">{T('CASE')} {E(c['id'])}</div>

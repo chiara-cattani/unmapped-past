@@ -15,9 +15,9 @@
    "title": "The Bridge with Two Arches",
    "place": "Dirksland, Netherlands (the village was already given by the poster)",
    "status": "strong-candidate",
-   "status_note": "We name the street, canal and the bridge's role as our prime suspect. The bridge's name, the mill and the year are still open. No expert has reviewed this yet.",
+   "status_note": "Our prime suspect: Boezemweg, the Boezem canal and probably the Witte brug. This is a hypothesis: the mill and the year are still open, and no expert has reviewed it.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15460",
-   "summary": "A sepia photograph has sat unsolved on a Dutch forum since August 2024. The back of the card says Dirksland, so the village is not our find. Our case: it shows De Boezem, the canal beside Boezemweg, with the camera facing west, and the two-arch bridge that gave access to the village.",
+   "summary": "A sepia photograph has sat unsolved on a Dutch forum since August 2024. The back of the card says Dirksland, so the village is not our find. Our hypothesis: it shows De Boezem, the canal beside Boezemweg, looking west towards the two-arch bridge that gave access to the village.",
    "images": [
     {
      "file": "mystery-8474.jpg",
@@ -105,7 +105,7 @@
     },
     {
      "file": "map-1918-boezem.jpg",
-     "caption": "The Boezem on the 1918 topographic map (our crop, enlarged). A road on the north bank, the canal, a tram line south of it, the stop (Halte), a crossing toward it, and a mill symbol (K.M.) at each end.",
+     "caption": "The Boezem on the 1918 topographic map (our crop, enlarged). The sheet was only partly revised, so it may show features already gone. A road on the north bank, the canal, a tram line south of it, the stop (Halte), a crossing toward it, and a mill symbol (K.M.) at each end.",
      "credit": "Topographisch Bureau, Chromotopographische Kaart 1:25.000 sheet 560 Dirksland (1920); scan from geschiedenisvandirksland.com; crop and labels ours",
      "source": "https://www.geschiedenisvandirksland.com/maps/eeuw20/Dirksland-1918-g.html",
      "pins": [
@@ -138,7 +138,7 @@
     },
     {
      "file": "local-history-31.jpg",
-     "caption": "Local-history photo 31: the road at Boezemweg with Het Fortuin at its end, the canal at lower right and a white railing behind the trees (per the book caption; the bridge's arches are hidden). The people in front are not identified.",
+     "caption": "Local-history photo 31: the road at Boezemweg with Het Fortuin at its end, the canal at lower right and a white railing behind the trees (the bridge's arches are hidden). The book caption names 'the white bridge', since replaced by a dam. The people in front are not identified.",
      "credit": "Dirksland in oude ansichten, deel 1, photo 31 (scan on geschiedenisvandirksland.com), photographer unknown",
      "source": "https://www.geschiedenisvandirksland.com/pics/anzicht1/02-31.html",
      "pins": [
@@ -161,7 +161,7 @@
     },
     {
      "file": "local-history-32.jpg",
-     "caption": "Local-history photo 32: the polder watermill on the Boezem as it looked after 1915, truncated and without sails (per the caption). Before 1915 it was taller and had sails, so it could be a mill in the mystery photo. The people are not identified.",
+     "caption": "Local-history photo 32: the polder watermill on the Boezem before its conversion in 1915, with its cap and four sails. The book calls it a rare photo of the mill that now stands truncated and without sails. It could be a mill in the mystery photo. The people are not identified.",
      "credit": "Dirksland in oude ansichten, deel 1, photo 32 (scan on geschiedenisvandirksland.com), photographer unknown",
      "source": "https://www.geschiedenisvandirksland.com/pics/anzicht1/02-32.html"
     },
@@ -209,8 +209,8 @@
     },
     "what": {
      "state": "likely",
-     "answer": "The Witte brug: a low bridge with two masonry arches near the old tram stop, demolished in 1989",
-     "note": "A 1988 newspaper report quotes a council member praising its 'double passage with the finely bricked arches'; 1966 places it near the former tram station; 1989-90 report its demolition. An archive postcard shows the two arches. Independent human review still needed."
+     "answer": "Probably the Witte brug: a low bridge with two masonry arches near the old tram stop, demolished in 1989",
+     "note": "A 1988 newspaper report quotes a council member praising its 'double passage with the finely laid brick arches'; 1966 places it near the former tram station; 1989-90 report its demolition. An archive postcard shows the two arches. Independent human review still needed."
     },
     "when": {
      "state": "unknown",
@@ -225,17 +225,17 @@
       {
        "name": "De Eendracht (Vroonweg)",
        "verdict": "possible",
-       "why": "A slim whitewashed tower with a gallery (exhibit H), 1846. It lies west of the bridge, which fits a westward view, and the 1918 map has a mill symbol at the canal's west corner. By eye it does not clearly match the dark tapering near mill."
+       "why": "A slim whitewashed tower with a gallery (exhibit I), 1846. It lies west of the bridge, which fits a westward view, and the 1918 map has a mill symbol at the canal's west corner. By eye it does not clearly match the dark tapering near mill."
       },
       {
        "name": "Het Fortuin (Molendijk)",
        "verdict": "unlikely",
-       "why": "It stood at the east end of Boezemweg, so it would be behind a camera facing west. In exhibit F it also looks lower and squatter than the tall mill. We dropped our first guess."
+       "why": "It stood at the east end of Boezemweg, so it would be behind a camera facing west. In exhibit G it also looks lower and squatter than the tall mill. We dropped our first guess."
       },
       {
        "name": "The polder watermill",
        "verdict": "possible",
-       "why": "Built 1731. In 1915 its tower was cut down and its sails removed (exhibit G shows the stump). Before 1915 it was taller, with sails, so it could be the near mill or the hazy one. The crop is too small to decide. A 1998 newspaper report says that in 1915 it got a diesel engine and lost its sails, and its stump was finished with battlements; it was not demolished and is now a home."
+       "why": "Built 1731. Exhibit H shows it complete, with cap and sails. In 1915 a diesel engine took over: cap and sails were removed, the tower was partly taken down and the stump was finished with battlements. So before 1915 it could be the near mill or the hazy one. The crop is too small to decide."
       }
      ]
     },
@@ -245,7 +245,7 @@
       {
        "name": "Witte brug, by the old tram stop",
        "verdict": "prime",
-       "why": "Now named by sources: a 1988 report describes the Witte brug over the Boezem as a 'double passage' with bricked arches, a 1966 report places it near the former tram station, and an archive postcard 'Boezem, Dirksland' shows a two-arch masonry bridge with a white railing. It was replaced by a dam in 1989."
+       "why": "Now named by sources: a 1988 report describes the Witte brug over the Boezem as a 'double passage' with brick arches, a 1966 report places it near the former tram station, and an archive postcard 'Boezem, Dirksland' shows a two-arch masonry bridge with a white railing. It was replaced by a dam in 1989."
       },
       {
        "name": "A crossing at Staakweg",
@@ -263,20 +263,20 @@
    "clues": [
     "Canal on the left, an unpaved double-rut track on the right running along it.",
     "A low masonry bridge with two rounded openings spans the canal straight ahead.",
-    "Tree-lined far bank, open fields, no houses on the right.",
+    "Tree-lined far bank, open fields, and on the right only a house or two among trees.",
     "Two windmills in the distance: a tall tapering one just left of the bridge, a hazy smaller one further left.",
     "The 1927 and 1930 postcards show the same bridge, but with villas along the road: the mystery photo looks like an earlier, emptier view of the same place.",
     "A 1974 book caption of a third view says the bridge in the middle gave access to the village, and that the hospital was later built on the far side.",
-    "The 1988 report is the first readable source that counts the arches: a council member born in the village praised the bridge's 'double passage' with its bricked arches."
+    "The 1988 report is the first readable source that counts the arches: a council member born in the village praised the bridge's 'double passage' with its brick arches."
    ],
    "steps": [
     {
-     "title": "Read the pixels first",
+     "title": "Look closely first",
      "text": "Before searching, we wrote down what is actually visible: bridge shape, canal and road layout, mills. The forum title and any machine-made description were treated as hints, not evidence."
     },
     {
      "title": "Find a labelled look-alike",
-     "text": "Two postcards carry the printed caption Boezemweg Dirksland. Both show the same two-arch flat-deck bridge with the canal on the left and the road on the right. They probably come from one photo series, so they count as one line of evidence."
+     "text": "Two postcards carry the printed caption Boezemweg Dirksland. Both show the same two-arch bridge with a level deck with the canal on the left and the road on the right. They probably come from one photo series, so they count as one line of evidence."
     },
     {
      "title": "Check the mills",
@@ -302,7 +302,7 @@
    "rejected": [
     "Het Fortuin as the visible mill (it would be behind the camera).",
     "The 1918 map as proof of the bridge shape (too coarse).",
-    "Calling the bridge the Witte brug as a fact: possible, unproven.",
+    "Treating the Witte brug identification as proven: the sources describe the bridge, not the mystery photo.",
     "'No tram rails, so before 1909' as a date: the rails are on the south side and absent in later views too.",
     "A search-summary claim of a horse tram through Dirksland in 1878: a mix-up with Rotterdam."
    ],
@@ -314,8 +314,8 @@
    "hints": [
     "If you know Dirksland's history: a dated photo or plan of the bridge by the former tram stop would settle it.",
     "Maps from before 1909 would show the original crossings.",
-    "Names to search in old newspapers: before 1921 the Stationsweg was called Hooge weg, and in 1852 the Boezemweg was called Boomgaardweg.",
-    "The 1966 and 1989 articles about the Witte brug on digibron.nl block automated readers. A person in a normal browser could read them for the arch count and the build year.",
+    "Names to search in old newspapers: before the tram came (1909) the Stationsweg was called Hooge weg, and in 1852 the Boezemweg was called Boomgaardweg.",
+    "A build year or a plan of the Witte brug is still missing: the water board or municipal archives may hold one.",
     "Search archives for the water board 'Gemeene Uitwatering van Dirksland': its records may mention the bridge."
    ],
    "evidence": [
@@ -340,10 +340,6 @@
      "url": "https://nl.wikipedia.org/wiki/Tramlijn_Middelharnis_-_Ouddorp"
     },
     {
-     "label": "Local newspaper 1966 about the Witte brug",
-     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19660805_003_ART_S001_CID001"
-    },
-    {
      "label": "Local-history photo 37: Boezemweg toward the polder (1974 caption)",
      "url": "https://www.geschiedenisvandirksland.com/pics/anzicht1/02-37.html"
     },
@@ -356,11 +352,11 @@
      "url": "https://www.geschiedenisvandirksland.com/geschiedenis/deel3.html"
     },
     {
-     "label": "Dirksland heritage description (RCE/MIP, scanned): polder mill of 1731 west of the village, cut down in 1915; De Eendracht 1846 on Vroonweg; Het Fortuin on Westhavendijk",
+     "label": "Dirksland heritage description (RCE/MIP, scanned): polder mill of 1731 west of the village, cut down in 1915; De Eendracht 1846 on Vroonweg; a corn mill on Westhavendijk",
      "url": "https://020apps.nl/mip/beschrijvingen/Dirksland.pdf"
     },
     {
-     "label": "Eilanden-Nieuws, 1 Mar 1988: council votes to replace the Witte brug over the Boezem; 'double passage with finely bricked arches'",
+     "label": "Eilanden-Nieuws, 1 Mar 1988: council votes to replace the Witte brug over the Boezem; 'double passage with finely laid brick arches'",
      "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19880301_005_ART_S001_CID001"
     },
     {
@@ -407,11 +403,15 @@
     },
     {
      "date": "2026-12-18",
-     "text": "Breakthrough on the bridge (still a hypothesis): read in a normal browser, the island newspaper describes the Witte brug as a 'double passage' with bricked arches (1988), near the former tram station (1966), demolished for a dam in 1989. The regional archive holds a copyright-free postcard of a two-arch masonry bridge on the Boezem with a track on the right and a mill with sails beyond. We checked the 1988 wording and compared the card with the mystery photo ourselves. Status stays PRIME SUSPECT until an independent person reviews it."
+     "text": "Breakthrough on the bridge (still a hypothesis): read in a normal browser, the island newspaper describes the Witte brug as a 'double passage' with brick arches (1988), near the former tram station (1966), demolished for a dam in 1989. The regional archive holds a copyright-free postcard of a two-arch masonry bridge on the Boezem with a track on the right and a mill with sails beyond. We checked the 1988 wording and compared the card with the mystery photo ourselves. Status stays PRIME SUSPECT until an independent person reviews it."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Correction: photo 32 shows the polder mill before 1915, with its sails, not the later stump. Caption, exhibit letters and a street-name date corrected."
     }
    ],
    "board": {
-    "h": 1250,
+    "h": 1420,
     "nodes": [
      {
       "id": "my",
@@ -430,7 +430,7 @@
       "y": 4,
       "w": 17,
       "state": "known",
-      "title": "What the pixels say",
+      "title": "What the photo shows",
       "text": "Canal on the left, track on the right, a low two-arch bridge ahead, mills beyond. Canal on the left means the camera faces west along the north bank."
      },
      {
@@ -467,7 +467,7 @@
       "id": "one",
       "kind": "note",
       "x": 26,
-      "y": 40.5,
+      "y": 39.5,
       "w": 15,
       "state": "likely",
       "title": "One source, not two",
@@ -521,7 +521,7 @@
       "w": 15,
       "state": "likely",
       "image": "local-history-32.jpg",
-      "title": "Polder mill (after 1915)"
+      "title": "Polder mill (before 1915)"
      },
      {
       "id": "p33",
@@ -540,8 +540,8 @@
       "y": 76,
       "w": 18,
       "state": "likely",
-      "title": "THE WITTE BRUG",
-      "text": "1988 report: 'double passage' with bricked arches. Near the old tram stop (1966). Demolished 1989. Build year still unknown."
+      "title": "THE WITTE BRUG?",
+      "text": "1988 report: 'double passage' with brick arches. Near the old tram stop (1966). Demolished 1989. Build year still unknown."
      },
      {
       "id": "mmill",
@@ -567,7 +567,7 @@
       "id": "rev",
       "kind": "missing",
       "x": 50,
-      "y": 92,
+      "y": 89,
       "w": 24,
       "state": "missing",
       "title": "INDEPENDENT REVIEW",
@@ -720,7 +720,7 @@
    "title": "The Chapel Marked No. 26",
    "place": "Unknown",
    "status": "open",
-   "status_note": "Cold case, open since 2012. Two look-alikes tested and rejected. No candidate.",
+   "status_note": "Cold case, open since 2012. Several look-alikes rejected. No confirmed candidate.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=6918",
    "summary": "The forum title says Evangelisatie-Kapel, but the sign on the building really reads EVANGELISCHE-KAPEL. A small correction that changes what you search for.",
    "images": [
@@ -833,14 +833,15 @@
      "text": "The public Delpher search found no hits for the phrase with no. 26 or straat 26, and 166 hits for the plain phrase, mostly foreign."
     },
     {
-     "title": "Test two look-alikes",
-     "text": "An Evangelische Kapel in Heiligerlee (Graaf Adolf kapel) has a stucco facade with a tower and round windows: rejected. The Bethel chapel in Brussels has a gable and Lombard arcades: rejected. Untested: a former Reformed evangelisation chapel at Beerta."
+     "title": "Test more look-alikes",
+     "text": "An Evangelische Kapel in Heiligerlee (Graaf Adolf kapel) has a stucco facade with a tower and round windows: rejected. The Bethel chapel in Brussels has a gable and Lombard arcades: rejected."
     }
    ],
    "rejected": [
     "Ghent's Evangelische Kapel (the architecture does not match).",
     "Heiligerlee, Graaf Adolf kapel (stucco, tower, round windows).",
-    "Brussels Bethel chapel, Haachtsesteenweg 403 (gable, Lombard arcades)."
+    "Brussels Bethel chapel, Haachtsesteenweg 403 (gable, Lombard arcades).",
+    "Hoorn (Eikstraat), Epe, Ter Apel, Antwerp (Bexstraat) and Beerta: see The Suspects."
    ],
    "open": [
     "Which town? Which street?"
@@ -875,7 +876,7 @@
     },
     {
      "date": "2026-12-18",
-     "text": "Third pass: the public newspaper search interface can be queried by script. Four places use the exact words 'Evangelische Kapel' (Hoorn, Epe, Westerlee, Groningen). Hoorn's Eikstraat is the strongest, though weakly. Next: find a photo of each and check for number 26, three pointed bays and a cross."
+     "text": "Third pass: the newspaper search was queried by script; since then we use it only in a normal browser, as its rules ask. Four places use the exact words 'Evangelische Kapel' (Hoorn, Epe, Westerlee, Groningen). Hoorn's Eikstraat is the strongest, though weakly. Next: find a photo of each and check for number 26, three pointed bays and a cross."
     },
     {
      "date": "2026-12-18",
@@ -948,7 +949,7 @@
     },
     {
      "title": "Check the look-alikes",
-     "text": "A fishing-harbour photo in the Zuiderzeemuseum collection has a small lift bridge, which does not match. Harbour cards from Gorinchem, Rotterdam and Katwijk that turned up were not a match on bridge type."
+     "text": "A fishing-harbour photo in the Zuiderzeemuseum collection has a small lift bridge, which does not match. Harbour postcards from Gorinchem, Rotterdam and Katwijk that turned up were not a match on bridge type."
     },
     {
      "title": "Next",
@@ -957,7 +958,7 @@
    ],
    "rejected": [
     "A Zuiderzeemuseum fishing-harbour view (a small lift bridge, not an arch).",
-    "Harbour cards from Gorinchem, Rotterdam and Katwijk (bridge types do not match, as described).",
+    "Harbour postcards from Gorinchem, Rotterdam and Katwijk (bridge types do not match, as described).",
     "Guessing a place from the boats.",
     "Harlingen Oosterbrug: an iron lift bridge.",
     "Gorinchem Lingehaven and Bussum harbour: town buildings stand behind, unlike the card.",
@@ -984,7 +985,7 @@
     },
     {
      "date": "2026-12-18",
-     "text": "Agent pass: pixels re-read, bridge-type searches negative, look-alikes rejected. Still no candidate."
+     "text": "Agent pass: image studied again, bridge-type searches negative, look-alikes rejected. Still no candidate."
     },
     {
      "date": "2026-12-18",
@@ -1004,7 +1005,7 @@
    "status": "open",
    "status_note": "Cold case. A regional hint only.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15292",
-   "summary": "A flat low bridge on stone piers, with a railing of many thin light uprights, crosses a river or broad canal. Villa-style brick houses stand behind, a tall poplar in front, and an old-looking van on the left.",
+   "summary": "A flat low bridge on stone piers, with a railing of many thin light uprights, crosses a river or broad canal. Villa-style brick houses stand behind, a tall tree in front, and an old-looking van on the left.",
    "images": [
     {
      "file": "lowbridge-8381g.jpg",
@@ -1056,9 +1057,9 @@
    ],
    "clues": [
     "A low timber-looking deck on at least two dark masonry piers (three spans), with a top rail and many thin light uprights, about one per metre.",
-    "No lifting mechanism is visible, so it is not a lift or bascule bridge.",
+    "No lifting mechanism is visible, so it is probably not a movable bridge.",
     "Two big brick villa-type houses behind, with steep hipped or mansard roofs and several chimneys.",
-    "A tall columnar poplar in the right foreground; calm water at right; bare trodden sand where the camera stands.",
+    "A tall forked tree, perhaps a poplar, in the right foreground; calm water at right; bare trodden sand where the camera stands.",
     "A boxy van or lorry on the left, in a style of roughly the late 1920s to 1930s (a guess from the vehicle and the print)."
    ],
    "steps": [
@@ -1072,7 +1073,7 @@
     },
     {
      "title": "Rule out the famous bridges",
-     "text": "Lift bridges such as the Weesp Vecht bridge (1932-33) and the Magere Brug were dropped, because this deck is flat on piers. A wooden bridge at Dalfsen was dropped as the wrong region with no visual match."
+     "text": "Movable bridges such as the Weesp Vecht bridge (1932-33) and the Magere Brug were dropped, because this deck is flat on piers. A wooden bridge at Dalfsen was dropped as the wrong region with no visual match."
     },
     {
      "title": "Hit a wall",
@@ -1080,7 +1081,7 @@
     }
    ],
    "rejected": [
-    "Lift or bascule bridges (Weesp Vecht 1932-33, Magere Brug): the deck here is flat on piers.",
+    "Movable bridges (Weesp Vecht 1932-33, Magere Brug): the deck here is flat on piers.",
     "A wooden Vecht bridge at Dalfsen: wrong region, no visual match.",
     "Applying the sibling photo's Duivendrecht answer to this photo: different scene.",
     "Hasselt: wrong era.",
@@ -1108,7 +1109,7 @@
     },
     {
      "date": "2026-12-18",
-     "text": "Agent pass: pixels re-read, famous lift bridges rejected, archive search blocked for scripts. Still no candidate."
+     "text": "Agent pass: image studied again, famous lift bridges rejected, archive search blocked for scripts. Still no candidate."
     },
     {
      "date": "2026-12-18",
@@ -1128,7 +1129,7 @@
    "status": "open",
    "status_note": "Cold case since 2016. No candidate.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=11003",
-   "summary": "A photo postcard stamped Rotterdam in December 1940 shows the corner of a Gothic church with a low pointed doorway, tall pointed windows and a strikingly pruned tree beside the wall.",
+   "summary": "A photo postcard stamped Rotterdam in December 1940 shows the corner of a Gothic church with a low doorway under a flattened arch, tall pointed windows and a strikingly pruned tree beside the wall.",
    "images": [
     {
      "file": "church-4839g.jpg",
@@ -1139,7 +1140,7 @@
       {
        "x": 32,
        "y": 51,
-       "label": "Low pointed doorway"
+       "label": "Low doorway, flattened arch"
       },
       {
        "x": 81,
@@ -1155,7 +1156,7 @@
     },
     {
      "file": "church-4839g-back.jpg",
-     "caption": "The back of the card, as posted on the forum. Postmark Rotterdam, 30 December 1940, a charity-stamp slogan, \"Drukwerk\" (printed matter, so cheap postage), the number 145 at top left, an addressee in Rotterdam and, bottom left, a sender address in Schiedam. So the card travelled between two cities; the church itself need not be near either.",
+     "caption": "The back of the card, as posted on the forum. Postmark Rotterdam, 30 December 1940, a slogan cancel promoting the child welfare stamps, \"Drukwerk\" (printed matter, so cheap postage), the number 145 at top left, an addressee in Rotterdam and, bottom left, a sender address in Schiedam. So the card travelled between two cities; the church itself need not be near either.",
      "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
      "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=11003",
      "pins": [
@@ -1217,12 +1218,12 @@
     }
    ],
    "clues": [
-    "A low, wide pointed doorway with a moulded surround, directly beneath a tall pointed window set in a brick relieving arch.",
+    "A low, wide doorway with a flattened arch and a moulded surround, directly beneath a tall pointed window set in a brick relieving arch.",
     "A stepped brick buttress at the left edge and another between the two windows; a second pointed window, partly hidden by the tree.",
     "A pruned, pollarded tree with upright, candelabra-like branches right beside the wall, and low fences that look wooden.",
     "Bare branches and low sun: winter or early spring light.",
     "Postmark Rotterdam, 30 December 1940. That is only about the card, not the place.",
-    "Re-reading the front: the roof edge slopes down to the left, so this may be a plain gable end with a central buttress and a tall window on each side, not the corner of a polygonal choir. This is our reading, not a measurement."
+    "We cannot tell from this crop whether this is a gable end or the facets of a polygonal choir."
    ],
    "steps": [
     {
@@ -1269,7 +1270,7 @@
     },
     {
      "date": "2026-12-18",
-     "text": "Card-back angle: the handwriting gives a sender in Schiedam and an addressee in Rotterdam. The addressee's double surname is too common to single out, and no public index lists church membership, so the card back cannot by itself locate the church. Nothing says the card belongs to a congregation mailing or a numbered church series."
+     "text": "Card-back angle: the handwriting gives a sender in Schiedam and an addressee in Rotterdam. The back alone cannot locate the church. Nothing says the card belongs to a congregation mailing or a numbered church series."
     }
    ]
   },
@@ -1326,7 +1327,7 @@
     "where": {
      "state": "likely",
      "answer": "Kerkenveld (formerly Kerkenbovenveen), De Wolden, Drenthe",
-     "note": "The forum poster reads 'Kerken Bovenveen' on the card back. Wikipedia and the Drenthe heritage register say Kerkenveld was first called Kerkenbovenveen."
+     "note": "The forum poster reads 'Kerken Bovenveen' on the card back. Wikipedia and the Drenthe@ErfgoedCMS heritage site say Kerkenveld was first called Kerkenbovenveen."
     },
     "what": {
      "state": "likely",
@@ -1335,7 +1336,7 @@
     },
     "when": {
      "state": "unknown",
-     "answer": "Between 1900 and 1912 (a reading, not a source)",
+     "answer": "Between 1900 and 1912 (our interpretation, not a source)",
      "note": "Follows from the gable difference; nothing dated on the card itself."
     }
    },
@@ -1368,14 +1369,14 @@
    ],
    "clues": [
     "Everything starts from the card back, as read by the forum poster: 'Kerken Bovenveen'. We have not seen that back ourselves: the thread shows only the front.",
-    "The door carries a Bible line: 'Bewaar uwen voet als gij ten huize Gods ingaat' (Ecclesiastes 4:17, old Dutch Bible). It names no place, but it tells you this is a church of the Reformed tradition.",
+    "The door carries a Bible line: 'Bewaar uwen voet als gij ten huize Gods ingaat' (Ecclesiastes 4:17, old Dutch Bible). It names no place, but it tells you this is a church of the Calvinist tradition.",
     "Turret and cock: a steep square turret with an open belfry sits on the ridge at the front of the roof. The 1930s comparison photo shows the same turret.",
     "The dwelling beside the chapel (gabled dormer, two chimneys, shutters) matches a house next to the chapel in the 1930s photo: a lay preacher lived beside such chapels.",
     "The front gable is the difference. The card has a round window and an arched panel; the 1930s photo has rectangular windows and the word BETHEL. The local-history caption says the chapel was enlarged in 1912, so the card may show it before."
    ],
    "steps": [
     {
-     "title": "Read the pixels",
+     "title": "Study the image",
      "text": "Brick chapel, round gable window, arched panel over a plank door, belfry turret with a cock, a dwelling beside it, flat treeless land."
     },
     {
@@ -1384,7 +1385,7 @@
     },
     {
      "title": "Find the old name",
-     "text": "Wikipedia and the Drenthe heritage register give Kerkenveld's first name as Kerkenbovenveen. That explains 'Kerken Bovenveen'."
+     "text": "Wikipedia and the Drenthe@ErfgoedCMS heritage site give Kerkenveld's first name as Kerkenbovenveen. That explains 'Kerken Bovenveen'."
     },
     {
      "title": "Compare with a local-history photo",
@@ -1417,11 +1418,11 @@
      "url": "https://nl.wikipedia.org/wiki/Kerkenveld"
     },
     {
-     "label": "Reliwiki: Kerkenveld, Jan Haarstraat 36 (rebuilt 1912)",
+     "label": "Reliwiki: Kerkenveld, Jan Haarstraat 36 (altered 1912)",
      "url": "https://reliwiki.nl/index.php?title=Kerkenveld,_Jan_Haarstraat_36_-_Bethel"
     },
     {
-     "label": "Drenthe heritage register: Kerkenveld",
+     "label": "Drenthe@ErfgoedCMS: Kerkenveld",
      "url": "https://drenthe.erfgoedcms.nl/lemma/kerkenveld"
     },
     {
@@ -1430,7 +1431,7 @@
     },
     {
      "label": "Village website Alteveer-Kerkenveld (old name, 1900 founding, 1912 enlargement; probably the same source as the book caption, so not independent)",
-     "url": "https://alteveerkerkenveld.nl"
+     "url": "https://alteveerkerkenveld.nl/wat-is-geweest/nederlandse-hervormde-kerk-van-kerkenveld/"
     },
     {
      "label": "Drents Archief beeldbank: Kerkenveld (BETHEL front, same turret; 1945 onward)",
@@ -1486,7 +1487,7 @@
       "w": 18,
       "state": "known",
       "title": "The old name",
-      "text": "Wikipedia and the Drenthe heritage register: Kerkenveld was first called Kerkenbovenveen."
+      "text": "Wikipedia and the Drenthe@ErfgoedCMS heritage site: Kerkenveld was first called Kerkenbovenveen."
      },
      {
       "id": "chap",
@@ -1637,14 +1638,14 @@
    "images": [
     {
      "file": "church-8429g.jpg",
-     "caption": "A small Romanesque-looking church with a slim saddle-gabled spire, behind a garden with a rustic pavilion and workmen.",
+     "caption": "A small Romanesque-looking church with a slim pointed spire, behind a garden with a rustic pavilion and workmen.",
      "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
      "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15355",
      "pins": [
       {
        "x": 40,
        "y": 11,
-       "label": "Slender tower with a tall saddle-gabled spire"
+       "label": "Slender tower with a tall pointed spire"
       },
       {
        "x": 47,
@@ -1668,11 +1669,11 @@
     "where": {
      "state": "unknown",
      "answer": "No place yet",
-     "note": "The first guess of northern France or Belgium has no basis in the picture."
+     "note": "Nothing in the picture points to a particular country."
     },
     "what": {
      "state": "known",
-     "answer": "A small Romanesque-style church with a ridge-roof spire",
+     "answer": "A small Romanesque-style church with a pointed spire",
      "note": ""
     },
     "when": {
@@ -1690,7 +1691,7 @@
    ],
    "steps": [
     {
-     "title": "Read the pixels",
+     "title": "Study the image",
      "text": "Every visible feature was written down before any search."
     },
     {
@@ -1739,7 +1740,7 @@
    "status": "open",
    "status_note": "No candidate yet.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=14459",
-   "summary": "A large brick church with fresh roof tiles and unglazed openings, wrapped in scaffolding. A card used around 1956 by a religious brother.",
+   "summary": "A large brick church with fresh roof tiles and unglazed openings, wrapped in scaffolding. A card sent around 1956 by someone signing as 'Br. Alexius', possibly a religious brother.",
    "images": [
     {
      "file": "church-7998.jpg",
@@ -1802,7 +1803,7 @@
    ],
    "steps": [
     {
-     "title": "Read the pixels",
+     "title": "Study the image",
      "text": "Every visible feature was written down before any search."
     },
     {
@@ -1908,7 +1909,7 @@
    ],
    "steps": [
     {
-     "title": "Read the pixels",
+     "title": "Study the image",
      "text": "Every visible feature was written down before any search."
     },
     {
@@ -1955,11 +1956,11 @@
    "status": "open",
    "status_note": "No candidate yet.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
-   "summary": "The forum title says only 'church or school at house number 82'. A Gothic-arched brick porch with concrete hoods, taken around 1950.",
+   "summary": "The forum title says only 'church or school at house number 82'. A Gothic-arched brick porch with concrete hoods, probably photographed around 1950.",
    "images": [
     {
      "file": "building-8194g.jpg",
-     "caption": "A brick porch with a Gothic arch, concrete canopy hoods, wrought-iron gates and a plate reading 82.",
+     "caption": "A brick porch with a Gothic arch, concrete canopy hoods, wrought-iron gates and a plate reading 82. A family group poses in front; they are not identified.",
      "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
      "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
      "pins": [
@@ -2011,7 +2012,7 @@
    ],
    "steps": [
     {
-     "title": "Read the pixels",
+     "title": "Study the image",
      "text": "Every visible feature was written down before any search."
     },
     {
@@ -2060,7 +2061,7 @@
    "Free sources only, used within their rules."
   ],
   "recipe": [
-   "Read the pixels before the title. Write down every visible feature: water on which side, bridge shape, roof forms, signs, numbers.",
+   "Study the image before the title. Write down every visible feature: water on which side, bridge shape, roof forms, signs, numbers.",
    "Read the card back: printed captions, postmarks, publisher codes, handwritten places. Postmarks give a latest date, not a place.",
    "Turn features into searchable words: 'evangelische kapel', 'brug met twee bogen', 'watermolen houten rad'.",
    "Search old newspapers and heritage registers with those words, then look at pictures of every candidate.",
@@ -2089,9 +2090,9 @@
    },
    {
     "group": "Maps",
-    "name": "Kadaster / Watwaswaar",
-    "url": "https://www.watwaswaar.nl",
-    "what": "Historical maps and cadastral plans by place."
+    "name": "HisGIS",
+    "url": "https://hisgis.nl",
+    "what": "Historical cadastral maps (1832) for parts of the Netherlands."
    },
    {
     "group": "Buildings and structures",
