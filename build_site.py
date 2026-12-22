@@ -352,7 +352,7 @@ def person(data):
     return {"@type": "Person", "name": site["author"], "url": site["base_url"] + "about.html",
             "jobTitle": "Statistical programmer and independent researcher of Dutch history",
             "knowsAbout": ["Dutch history", "Nederlandse geschiedenis", "historical photographs", "historische foto's"],
-            "sameAs": [site["author_url"]]}
+            "sameAs": [site["author_url"], "https://chiara-cattani.github.io/"]}
 
 
 ABOUT = [
@@ -371,7 +371,7 @@ def about_page(data):
 <p class="lead">{T('Statistical programmer and independent researcher of Dutch history')} &middot; Nederlandse geschiedenis &middot; storia olandese</p>
 {secs}
 <h2>Contact</h2>
-<p>{T('Tips, sources and corrections:')} <a href="{E(site['feedback_url'])}" rel="noopener">{T('the public issue tracker')}</a>. {T('Code and data:')} <a href="{E(site['author_url'])}" rel="noopener">github.com/chiara-cattani</a>.</p>
+<p>{T('Tips, sources and corrections:')} <a href="{E(site['feedback_url'])}" rel="noopener">{T('the public issue tracker')}</a>. {T('Homepage:')} <a href="https://chiara-cattani.github.io/">chiara-cattani.github.io</a>. {T('Code and data:')} <a href="{E(site['author_url'])}" rel="noopener">github.com/chiara-cattani</a>.</p>
 """
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": person(data)}
     return page(f"{a}: {T('researcher of Dutch history and historical photographs')} - {site['name']}", body, data,
