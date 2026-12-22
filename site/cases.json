@@ -1071,6 +1071,310 @@
    }
   },
   {
+   "id": "5436",
+   "slug": "5436-church-between-two-trees",
+   "title": "The Church between Two Trees",
+   "place": "Oldenzaal, Overijssel",
+   "status": "strong-candidate",
+   "status_note": "The church matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Zonder_titel_PK-F-MM.5436.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A white church with a small dome stands between two big trees. A few people pose on the cobbles in front. The library that keeps the photo gives no place. Someone on Wikimedia Commons had already written 'perhaps Oldenzaal'.",
+   "images": [
+    {
+     "file": "mystery-5436-church.jpg",
+     "caption": "The mystery photo. The online copy is small, so we enlarged it. The people are not identified.",
+     "credit": "Brainich & Leusink, undated, Leiden University Libraries no. PK-F-MM.5436, CC BY 4.0, enlarged",
+     "source": "https://commons.wikimedia.org/wiki/File:Zonder_titel_PK-F-MM.5436.jpg",
+     "pins": [
+      {
+       "x": 53,
+       "y": 23,
+       "label": "Small dome on open columns"
+      },
+      {
+       "x": 52.5,
+       "y": 37,
+       "label": "Round clock in the gable"
+      },
+      {
+       "x": 52,
+       "y": 49,
+       "label": "Two round windows side by side"
+      },
+      {
+       "x": 52,
+       "y": 58,
+       "label": "Double door with steps"
+      },
+      {
+       "x": 18,
+       "y": 38,
+       "label": "Tall tree on each side"
+      }
+     ]
+    },
+    {
+     "file": "oldenzaal-church-1930.jpg",
+     "caption": "The Protestant church of Oldenzaal in September 1930. The year MDCCCIX (1809) stands above the windows.",
+     "credit": "Photographer unknown, 1930, Rijksdienst voor het Cultureel Erfgoed no. 20172784, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Oldenzaal_-_20172784_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 49,
+       "y": 26.5,
+       "label": "Small dome on open columns"
+      },
+      {
+       "x": 49,
+       "y": 42,
+       "label": "Round clock in the gable"
+      },
+      {
+       "x": 49,
+       "y": 55.5,
+       "label": "Two round windows side by side"
+      },
+      {
+       "x": 49,
+       "y": 66,
+       "label": "Double door with steps"
+      },
+      {
+       "x": 17,
+       "y": 38,
+       "label": "Tall tree on each side"
+      }
+     ]
+    },
+    {
+     "file": "oldenzaal-church-compare.jpg",
+     "caption": "The front of the church. Left: the mystery photo. Right: Oldenzaal in 1930.",
+     "credit": "Brainich & Leusink, Leiden University Libraries, CC BY 4.0 (left) and photographer unknown, 1930, Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0 (right), our comparison, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Oldenzaal_-_20172784_-_RCE.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The old Protestant church of Oldenzaal",
+     "note": "This church is gone. A new one was built in 1934."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A church with a small dome",
+     "note": ""
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Before 1930",
+     "note": "The trees are smaller than in the photo of 1930."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which church is it?",
+     "options": [
+      {
+       "name": "Oldenzaal, the church of 1809",
+       "verdict": "prime",
+       "why": "The same dome, clock, windows, door and even the same two trees."
+      },
+      {
+       "name": "Hengelo and Velp",
+       "verdict": "unlikely",
+       "why": "Their old churches look alike, but the fronts are different."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The small dome stands on open columns, so you can see the sky through it.",
+    "Above the door there are two narrow windows with round tops.",
+    "In 1930 a brick gate and an iron fence stand where the old wall was."
+   ],
+   "steps": [
+    {
+     "title": "Follow the hint",
+     "text": "Wikimedia Commons said 'perhaps Oldenzaal'. The church there today looks nothing like this one, so we looked for an older photo."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "A photo of 1930 shows the old church, four years before the new one was built. Everything on the front is the same."
+    }
+   ],
+   "rejected": [
+    "Less likely: the old churches of Hengelo and Velp. We compared photos and the fronts are different."
+   ],
+   "open": [
+    "A check by the library in Leiden or someone who knows Oldenzaal.",
+    "In which year was the photo taken?"
+   ],
+   "hints": [
+    "Do you know old Oldenzaal? Tell us when the wall in front of the church was replaced by a fence. That would help to date the photo."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Zonder_titel_PK-F-MM.5436.jpg"
+    },
+    {
+     "label": "Photo of 1930, the church in Oldenzaal",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Oldenzaal_-_20172784_-_RCE.jpg"
+    },
+    {
+     "label": "Record at Leiden University Libraries",
+     "url": "http://hdl.handle.net/1887.1/item:2004769"
+    },
+    {
+     "label": "History of the church (Archimon)",
+     "url": "https://archimon.nl/overijssel/oldenzaalhofkerk.html"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found on Wikimedia Commons with the note 'perhaps Oldenzaal'. A photo of 1930 shows the same church."
+    }
+   ],
+   "board": {
+    "h": 1100,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-5436-church.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 18
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "No place. A note says 'perhaps Oldenzaal'.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "oldenzaal-church-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 82,
+      "y": 3,
+      "w": 22
+     },
+     {
+      "id": "r30",
+      "kind": "photo",
+      "image": "oldenzaal-church-1930.jpg",
+      "title": "Oldenzaal, 1930",
+      "state": "known",
+      "x": 82,
+      "y": 40,
+      "w": 17
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same dome, clock, windows, door and trees.",
+      "title": "The old Protestant church of Oldenzaal",
+      "state": "likely",
+      "x": 50,
+      "y": 48,
+      "w": 24
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "text": "Less likely: Hengelo and Velp.",
+      "title": "Set aside",
+      "state": "missing",
+      "x": 15,
+      "y": 46,
+      "w": 21
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "Before the wall made way for a fence.",
+      "title": "Which year?",
+      "state": "missing",
+      "x": 22,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The library or someone from Oldenzaal still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 56,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r30",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r30",
+      "b": "nm",
+      "label": "name in the title",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "rec",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "20520649",
    "slug": "20520649-gate-of-1650",
    "title": "The Gate of 1650",
