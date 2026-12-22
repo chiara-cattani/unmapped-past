@@ -10,12 +10,325 @@
  },
  "cases": [
   {
+   "id": "20501271",
+   "slug": "20501271-gable-of-1715",
+   "title": "The Gable of 1715",
+   "place": "Marktstraat 6, Bolsward, Friesland",
+   "status": "strong-candidate",
+   "status_note": "The whole front matches detail by detail. We consider this one found, and wait for an independent check.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Woning_met_ornamenten,_bekroning_1715_-_Unknown_-_20501271_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A richly decorated house, half hidden behind leaves, photographed in 1942. The record says only 'Friesland, city unknown'. The house still stands, on the Marktstraat in Bolsward.",
+   "images": [
+    {
+     "file": "mystery-20501271-gable.jpg",
+     "caption": "The mystery photo of 1942. The scan is small and the top of the gable falls outside the picture.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20501271, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Woning_met_ornamenten,_bekroning_1715_-_Unknown_-_20501271_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 62,
+       "y": 8,
+       "label": "Oval window in the gable top"
+      },
+      {
+       "x": 62,
+       "y": 31,
+       "label": "Carved garlands under the windows"
+      },
+      {
+       "x": 80,
+       "y": 66,
+       "label": "White door surround on the right"
+      },
+      {
+       "x": 22,
+       "y": 65,
+       "label": "Shop window next door"
+      },
+      {
+       "x": 45,
+       "y": 87,
+       "label": "Quay and canal wall"
+      }
+     ]
+    },
+    {
+     "file": "bolsward-marktstraat6-1922.jpg",
+     "caption": "The same front in April 1922, with its place name: Bolsward. Window, garlands, door, shop and quay are all in the same position.",
+     "credit": "Photographer unknown, 1922, Rijksdienst voor het Cultureel Erfgoed no. 20037954, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bolsward_-_20037954_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 44,
+       "y": 17,
+       "label": "Oval window in the gable top"
+      },
+      {
+       "x": 44,
+       "y": 36,
+       "label": "Carved garlands under the windows"
+      },
+      {
+       "x": 57,
+       "y": 62,
+       "label": "White door surround on the right"
+      },
+      {
+       "x": 13,
+       "y": 58,
+       "label": "Shop window next door"
+      },
+      {
+       "x": 49,
+       "y": 87,
+       "label": "Quay and canal wall"
+      }
+     ]
+    },
+    {
+     "file": "bolsward-marktstraat6-2011.jpg",
+     "caption": "Marktstraat 6 in 2011. The panels above the ground floor read 'ANNO 1715'.",
+     "credit": "Pa3ems, 2011, via Wikimedia Commons, CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Bolsward_-_Marktstraat_6_-_anno_1715_-_rm_9854.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Marktstraat 6, Bolsward",
+     "note": "National monument no. 9854."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A town house with a gable of 1715",
+     "note": ""
+    },
+    "when": {
+     "state": "known",
+     "answer": "1942, according to the archive",
+     "note": "The record gives 1 July 1942."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which Frisian town has this gable?",
+     "options": [
+      {
+       "name": "Bolsward, Marktstraat 6",
+       "verdict": "prime",
+       "why": "The only front that matches the date, the oval window, the garlands and the neighbours."
+      },
+      {
+       "name": "Harlingen, Noorderhaven",
+       "verdict": "eliminated",
+       "why": "The closest front there has two window bays and no oval window."
+      },
+      {
+       "name": "Leeuwarden, Weerd 11",
+       "verdict": "eliminated",
+       "why": "Also dated 1715, but a different type of gable."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The photo's own title gives a year: 1715. That is the year on the building, not of the photo.",
+    "High in the gable is a small oval window in a carved frame.",
+    "Carved garlands hang under every row of windows. That is rare.",
+    "A rail and a wall run along the bottom: the house stands on a canal."
+   ],
+   "steps": [
+    {
+     "title": "Search for the year",
+     "text": "Several Frisian houses carry the date 1715. We compared the ones in Harlingen and Leeuwarden first. They did not fit."
+    },
+    {
+     "title": "Read the old inventory",
+     "text": "A national inventory of 1930 describes Marktstraat 6 in Bolsward: a curved gable of 1715, an oval window framed by festoons, garlands under the windows. That is our photo in words."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Dated photos of 1922, 1962, 1964 and 2011 show the same front, the same door and the same neighbours. We found nothing that contradicts it."
+    }
+   ],
+   "rejected": [
+    "Harlingen, Noorderhaven: different width, no oval window.",
+    "Leeuwarden, Weerd 11: right year, wrong gable."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or someone who knows Bolsward.",
+    "The top of the gable cannot be compared: it is outside the 1942 picture."
+   ],
+   "hints": [
+    "Do you know Bolsward? Compare the front of Marktstraat 6 with the photo and tell us if you see a difference."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Woning_met_ornamenten,_bekroning_1715_-_Unknown_-_20501271_-_RCE.jpg"
+    },
+    {
+     "label": "Provisional list of Dutch monuments, Friesland (1930): Bolsward, Marktstraat 6",
+     "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php"
+    },
+    {
+     "label": "List of national monuments in Bolsward (no. 9854)",
+     "url": "https://nl.wikipedia.org/wiki/Lijst_van_rijksmonumenten_in_Bolsward"
+    },
+    {
+     "label": "Heritage photo of 1922, Bolsward",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bolsward_-_20037954_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1962, Bolsward",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bolsward_-_20037956_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1964, Bolsward",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevels_-_Bolsward_-_20037953_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among the unidentified locations in Friesland on Wikimedia Commons. Matched through the 1930 inventory and four dated photos."
+    }
+   ],
+   "board": {
+    "h": 820,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20501271-gable.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3,
+      "w": 22
+     },
+     {
+      "id": "re",
+      "kind": "note",
+      "title": "The record",
+      "text": "'Friesland, city unknown.' Decorated house, 1715.",
+      "state": "known",
+      "x": 14,
+      "y": 7,
+      "w": 18
+     },
+     {
+      "id": "in",
+      "kind": "note",
+      "title": "The 1930 inventory",
+      "text": "Bolsward, Marktstraat 6: curved gable, 1715, oval window, garlands.",
+      "state": "known",
+      "x": 86,
+      "y": 7,
+      "w": 19
+     },
+     {
+      "id": "a",
+      "kind": "photo",
+      "image": "bolsward-marktstraat6-1922.jpg",
+      "title": "Bolsward, 1922",
+      "state": "known",
+      "x": 16,
+      "y": 38,
+      "w": 19
+     },
+     {
+      "id": "b",
+      "kind": "photo",
+      "image": "bolsward-marktstraat6-2011.jpg",
+      "title": "Bolsward, 2011",
+      "state": "known",
+      "x": 84,
+      "y": 38,
+      "w": 18
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "title": "Marktstraat 6",
+      "text": "Same window, garlands, door and neighbours.",
+      "state": "likely",
+      "x": 50,
+      "y": 55,
+      "w": 20
+     },
+     {
+      "id": "rv",
+      "kind": "missing",
+      "title": "Independent check",
+      "text": "Someone who knows Bolsward still has to agree.",
+      "state": "missing",
+      "x": 50,
+      "y": 80,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "re",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "in",
+      "label": "same words",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "a",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "in",
+      "b": "b",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "a",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "b",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "rv",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "160496",
    "slug": "160496-mill-and-electric-train",
    "title": "The Mill and the Electric Train",
    "place": "Schiedam (then Kethel): the Nieuwlandse molen on the Poldervaart",
    "status": "strong-candidate",
-   "status_note": "Our strongest case. Map, mill and train all point to one spot. Only the check by the archive or a local expert is still missing.",
+   "status_note": "One of our strongest cases. Map, mill and train all point to one spot. Only the check by the archive or a local expert is still missing.",
    "forum": "https://commons.wikimedia.org/wiki/File:HUA-160496-Afbeelding_van_twee_gekoppelde_treinstellen_mat._1935_(%22Hoek_van_Hollanders%22)_van_de_N.S._ter_hoogte_van_een_molen,_vermoedelijk_langs_de_spoorlijn_tussen_Schiedam_en_Hoek_van_Holland.jpg",
    "source_label": "Original archive record (Wikimedia Commons)",
    "summary": "A streamlined train passes a windmill by the water. The Utrecht Archives only says 'presumably' between Schiedam and Hoek van Holland, and names no mill. We think it is the Nieuwlandse molen, which was destroyed in October 1944.",
