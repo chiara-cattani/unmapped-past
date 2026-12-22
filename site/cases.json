@@ -3456,6 +3456,20 @@
        "label": "Cross"
       }
      ]
+    },
+    {
+     "file": "chapel-2793g-detail-sign.jpg",
+     "caption": "Detail: the sign reads EVANGELISCHE-KAPEL.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=6918",
+     "pins": []
+    },
+    {
+     "file": "chapel-2793g-detail-arches.jpg",
+     "caption": "Detail: a wide door between two tall blank bays.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=6918",
+     "pins": []
     }
    ],
    "envelope": {
@@ -3592,7 +3606,152 @@
      "date": "2026-12-18",
      "text": "Fourth pass: Hoorn, Epe and Ter Apel compared and rejected; newspaper searches combining the chapel name with number 26 found nothing. New weak lead: a chapel newly built in Menen (Belgium) in 1924."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "chapel-2793g.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 21.3
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "chapel-2793g-detail-sign.jpg",
+      "title": "The sign",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "chapel-2793g-detail-arches.jpg",
+      "title": "Three pointed bays",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "The language",
+      "text": "Dutch words on the front: the Netherlands or Flanders.",
+      "state": "known",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "The shape",
+      "text": "Brick, flat top, a cross above and number 26 beside the door.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "When?",
+      "text": "Perhaps 1925-35, judging by the clothes. Only an estimate.",
+      "state": "likely",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "Menen, Belgium",
+      "text": "A newspaper of 1924 reports a new Evangelische Kapel there. No photo found yet.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "A street with an evangelical chapel at number 26.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Ghent, Brussels, Antwerp, Hoorn, Epe and Ter Apel: other buildings.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n1",
+      "b": "lead",
+      "label": "same words",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "shape does not fit",
+      "style": "dashed"
+     }
+    ]
+   }
   },
   {
    "id": "8456",
@@ -3985,6 +4144,20 @@
        "label": "Parked vehicles"
       }
      ]
+    },
+    {
+     "file": "lowbridge-8381g-detail-houses.jpg",
+     "caption": "Detail: large brick houses with steep roofs behind the trees.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15292",
+     "pins": []
+    },
+    {
+     "file": "lowbridge-8381g-detail-bridge.jpg",
+     "caption": "Detail: a flat deck, dark piers and a railing of thin uprights.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15292",
+     "pins": []
     }
    ],
    "envelope": {
@@ -4080,7 +4253,152 @@
      "date": "2026-12-18",
      "text": "Fourth pass: more towns compared picture to picture and rejected (see Ruled Out). Still no candidate."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "lowbridge-8381g.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 26
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "lowbridge-8381g-detail-houses.jpg",
+      "title": "The houses",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "lowbridge-8381g-detail-bridge.jpg",
+      "title": "The bridge",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "A villa district?",
+      "text": "The houses look like villas, so perhaps the edge of a town.",
+      "state": "likely",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "A fixed bridge",
+      "text": "No lifting parts can be seen.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "The poster's hint",
+      "text": "Related photos come from around Amsterdam. That proves nothing about this one.",
+      "state": "known",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "Around Amsterdam?",
+      "text": "Still to compare: Maarssen, Nigtevecht and Ouderkerk.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "The river or canal, and the name of the bridge.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Weesp and the Magere Brug: those bridges open.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n3",
+      "b": "lead",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
   },
   {
    "id": "4839g",
@@ -4142,6 +4460,13 @@
        "label": "Sender address, in Schiedam"
       }
      ]
+    },
+    {
+     "file": "church-4839g-detail-door.jpg",
+     "caption": "Detail: a low, wide doorway with a flattened arch.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=11003",
+     "pins": []
     }
    ],
    "envelope": {
@@ -4233,7 +4558,152 @@
      "date": "2026-12-18",
      "text": "Card-back angle: the handwriting gives a sender in Schiedam and an addressee in Rotterdam. The back alone cannot locate the church. Nothing says the card belongs to a congregation mailing or a numbered church series."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "church-4839g.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 19.8
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "church-4839g-back.jpg",
+      "title": "The back of the card",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "church-4839g-detail-door.jpg",
+      "title": "The doorway",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 17.4
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "The post",
+      "text": "Posted in Rotterdam on 30 December 1940 by someone in Schiedam.",
+      "state": "known",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "An unusual corner",
+      "text": "The doorway sits right under a tall pointed window.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "The tree",
+      "text": "Pruned like a candelabra and bare: winter or early spring.",
+      "state": "known",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "Near Rotterdam?",
+      "text": "The card may show a church there, or anywhere else.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "A church with this doorway under this window.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "The Grote Kerk in Schiedam: six photos compared, no match.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "other side",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n1",
+      "b": "lead",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
   },
   {
    "id": "8435g",
@@ -4633,6 +5103,20 @@
        "label": "Garden gate piers (the poster's 'stone portal')"
       }
      ]
+    },
+    {
+     "file": "church-8429g-detail-pavilion.jpg",
+     "caption": "Detail: a small pavilion built of birch poles.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15355",
+     "pins": []
+    },
+    {
+     "file": "church-8429g-detail-tower.jpg",
+     "caption": "Detail: the slender spire and the round-arched windows.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15355",
+     "pins": []
     }
    ],
    "envelope": {
@@ -4707,7 +5191,152 @@
      "date": "2026-12-22",
      "text": "New lead: possibly German soldiers gardening behind the front. No matching church found yet."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "church-8429g.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 26
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "church-8429g-detail-pavilion.jpg",
+      "title": "The pavilion",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "church-8429g-detail-tower.jpg",
+      "title": "The church",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "Soldiers at work?",
+      "text": "German soldiers made gardens like this behind the front. No badge can be read.",
+      "state": "likely",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "The building",
+      "text": "Stone and brick, with one window bricked up.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "The garden",
+      "text": "Plots and paths in front of the church: perhaps a vegetable garden.",
+      "state": "likely",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "Behind the front, 1914-18?",
+      "text": "Northern France or Belgium. A lead, not proof.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "Even the country is unknown.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Lemiers in Limburg and West Byfleet in England: other towers and walls.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n1",
+      "b": "lead",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
   },
   {
    "id": "7998",
@@ -4751,6 +5380,20 @@
        "label": "Wheel and part of a cart"
       }
      ]
+    },
+    {
+     "file": "church-7998-detail-turret.jpg",
+     "caption": "Detail: an open timber turret with a slim spire.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=14459",
+     "pins": []
+    },
+    {
+     "file": "church-7998-detail-gable.jpg",
+     "caption": "Detail: bricks laid in a zigzag along the edge of the roof.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=14459",
+     "pins": []
     }
    ],
    "envelope": {
@@ -4819,7 +5462,152 @@
      "date": "2026-12-18",
      "text": "Case opened and searched; no candidate yet."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "church-7998.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 18.2
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "church-7998-detail-turret.jpg",
+      "title": "The bell turret",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "church-7998-detail-gable.jpg",
+      "title": "The gable",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 17.5
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "Still being built",
+      "text": "New roof tiles, no glass in the windows yet.",
+      "state": "known",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "The style",
+      "text": "Plain brick with small round arches: about 1920 to 1956.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "The sender",
+      "text": "Signed 'Br. Alexius', around 1956. Perhaps a religious brother.",
+      "state": "known",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "A monastery chapel?",
+      "text": "If the sender was a brother, it may be the chapel of his house.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "A brick church with this turret and this gable.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Ruled out",
+      "text": "Gothic revival churches of the Cuypers school: no buttresses here.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n3",
+      "b": "lead",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
   },
   {
    "id": "7472",
@@ -4858,6 +5646,20 @@
        "label": "Man in a cassock (not identified)"
       }
      ]
+    },
+    {
+     "file": "watermill-7472-detail-wall.jpg",
+     "caption": "Detail: small bricks on top of dressed natural stone.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=13803",
+     "pins": []
+    },
+    {
+     "file": "watermill-7472-detail-wheel.jpg",
+     "caption": "Detail: the timber wheel, half hidden in the shadow.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=13803",
+     "pins": []
     }
    ],
    "envelope": {
@@ -4923,7 +5725,152 @@
      "date": "2026-12-18",
      "text": "Case opened and searched; no candidate yet."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "watermill-7472.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 21.7
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "watermill-7472-detail-wall.jpg",
+      "title": "The wall",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "watermill-7472-detail-wheel.jpg",
+      "title": "The wheel",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 20.8
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "Brick on stone",
+      "text": "The mix of materials can point to a region, but not to a village.",
+      "state": "known",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "A wooden wheel",
+      "text": "Squared arms and board buckets, on a fast stream.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "When?",
+      "text": "Maybe 1905-1925, judging by the clothes. A guess.",
+      "state": "likely",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "Which region?",
+      "text": "South Limburg, Voeren or the Eifel. Only a guess so far.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "A mill with the same wheel, wall and long log.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Set aside",
+      "text": "Less likely: the Janssen mill at 's-Gravenvoeren. Its wheel is metal today.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n1",
+      "b": "lead",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
   },
   {
    "id": "8194g",
@@ -4962,6 +5909,20 @@
        "label": "Wrought-iron gate"
       }
      ]
+    },
+    {
+     "file": "building-8194g-detail-arch.jpg",
+     "caption": "Detail: the pointed brick arch of the porch.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
+     "pins": []
+    },
+    {
+     "file": "building-8194g-detail-number.jpg",
+     "caption": "Detail: the house number, 82.",
+     "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
+     "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15068",
+     "pins": []
     }
    ],
    "envelope": {
@@ -5019,7 +5980,152 @@
      "date": "2026-12-18",
      "text": "Case opened and searched; no candidate yet."
     }
-   ]
+   ],
+   "board": {
+    "h": 920,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "building-8194g.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 3.3,
+      "w": 26
+     },
+     {
+      "id": "c1",
+      "kind": "photo",
+      "image": "building-8194g-detail-arch.jpg",
+      "title": "The arch",
+      "state": "known",
+      "x": 16,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "c2",
+      "kind": "photo",
+      "image": "building-8194g-detail-number.jpg",
+      "title": "Number 82",
+      "state": "known",
+      "x": 84,
+      "y": 4.3,
+      "w": 24
+     },
+     {
+      "id": "n1",
+      "kind": "note",
+      "title": "The porch",
+      "text": "Brick, with flat concrete hoods on both sides and iron gates.",
+      "state": "known",
+      "x": 16,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n2",
+      "kind": "note",
+      "title": "The only text",
+      "text": "There is no name or other sign on the building.",
+      "state": "known",
+      "x": 84,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "n3",
+      "kind": "note",
+      "title": "When?",
+      "text": "About 1950, a guess from the clothes.",
+      "state": "likely",
+      "x": 50,
+      "y": 45.1,
+      "w": 21
+     },
+     {
+      "id": "lead",
+      "kind": "note",
+      "title": "Church, school or vicarage?",
+      "text": "The title says church or school. The photo does not settle it.",
+      "state": "likely",
+      "x": 16,
+      "y": 75.0,
+      "w": 21
+     },
+     {
+      "id": "miss",
+      "kind": "missing",
+      "title": "Where is it?",
+      "text": "A street with this porch at number 82.",
+      "state": "missing",
+      "x": 50,
+      "y": 75.0,
+      "w": 22
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "title": "Not a clue",
+      "text": "'SvW' in the title: probably a collection code, not a place.",
+      "state": "missing",
+      "x": 84,
+      "y": 75.0,
+      "w": 21
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "c1",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "c2",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "c1",
+      "b": "n1",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c2",
+      "b": "n2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "n3",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "n1",
+      "b": "lead",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "n3",
+      "b": "miss",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "n2",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
   }
  ],
  "method": {
