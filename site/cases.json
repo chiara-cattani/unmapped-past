@@ -1627,7 +1627,7 @@
     },
     {
      "title": "Check the map",
-     "text": "The map shows the mill just north of the railway in open meadows, with no house beside it. That is the scene in the photo."
+     "text": "The map shows the mill just north of the railway, in open meadows. The front of the train is the part nearest to us, so the photographer stood to the west of it and looked north-east. The nearest house on the map lies across the road, to the north-west, and falls outside such a view."
     }
    ],
    "rejected": [
@@ -1655,6 +1655,10 @@
     {
      "label": "History of the Hilmahuister mill, with the storm of 1972 and the restoration (IVN, PDF)",
      "url": "https://ivn.nl/app/uploads/sites/124/2024/07/Poldermolen-de-Hilmahuister.pdf"
+    },
+    {
+     "label": "Interview with the miller: the mill is easy to see from the train and still has self-closing shutters (PDF, Dutch)",
+     "url": "https://groningermolens.nl/fileadmin/Molenfotos/user_upload/Interview_met_Marjan_Meijer.pdf"
     },
     {
      "label": "The mill in 2010",
