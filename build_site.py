@@ -16,25 +16,30 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 SITE = ROOT / "site"
 E = html.escape
-LANG = "en"   # set by build(); "nl" builds the Dutch pages under nl/
+LANG = "en"   # set by build(); every other language is built in its own folder
+LANGS = {"en": "English", "nl": "Nederlands", "it": "Italiano"}
 R = ""        # path prefix from a page to the site root ("" or "../")
-UI_NL = json.loads((SITE / "nl_ui.json").read_text(encoding="utf-8"))
-CONTENT_NL = json.loads((SITE / "nl.json").read_text(encoding="utf-8"))
+UI = {l: json.loads((SITE / f"{l}_ui.json").read_text(encoding="utf-8")) for l in LANGS if l != "en"}
+CONTENT = {l: json.loads((SITE / f"{l}.json").read_text(encoding="utf-8")) for l in LANGS if l != "en"}
 MISSING = set()
+
+
+def sub(lang):
+    return "" if lang == "en" else lang + "/"
 
 
 def T(s):
     """Interface text in the current language."""
     if LANG == "en":
         return s
-    if s not in UI_NL:
-        MISSING.add(s)
+    if s not in UI[LANG]:
+        MISSING.add((LANG, s))
         return s
-    return UI_NL[s]
+    return UI[LANG][s]
 
 STATUS_LABEL = {"confirmed": "Solved", "strong-candidate": "Prime suspect", "open": "Cold case", "rejected": "Closed"}
 STAMP = {"confirmed": "SOLVED", "strong-candidate": "PRIME SUSPECT", "open": "COLD CASE", "rejected": "CLOSED"}
-PLURAL = {"strong-candidate": "prime suspects", "open": "cold cases"}
+PLURAL = {"confirmed": "solved", "rejected": "closed", "strong-candidate": "prime suspects", "open": "cold cases"}
 STATUS_ORDER = ["confirmed", "strong-candidate", "open", "rejected"]
 VERDICT_LABEL = {"prime": "Prime suspect", "possible": "Possible", "unlikely": "Unlikely",
                  "eliminated": "Eliminated", "herring": "Red herring"}
@@ -56,14 +61,12 @@ PAGE = """<!doctype html>
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" hreflang="en" href="{alt_en}">
-<link rel="alternate" hreflang="nl" href="{alt_nl}">
-<link rel="alternate" hreflang="x-default" href="{alt_en}">
+{alternates}<link rel="alternate" hreflang="x-default" href="{alt_en}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233b2415'/%3E%3Cpath d='M16 5l10 11-10 11L6 16z' fill='%23e0a52b'/%3E%3C/svg%3E">
 {jsonld}<link rel="stylesheet" href="{root}style.css?v={ver}">
 </head><body>
 <header><a class="brand" href="index.html"><span class="mono">&#9670;</span> {site_name}</a>
-<nav><a href="index.html">{t_board}</a><a href="help.html">{t_help}</a><a href="toolkit.html">{t_tool}</a><a href="method.html">{t_how}</a><a href="about.html">{t_about}</a><a class="lang" href="{switch}" hreflang="{other}" lang="{other}">{switch_label}</a></nav></header>
+<nav><a href="index.html">{t_board}</a><a href="help.html">{t_help}</a><a href="toolkit.html">{t_tool}</a><a href="method.html">{t_how}</a><a href="about.html">{t_about}</a>{switches}</nav></header>
 <div class="banner">{t_banner}</div>
 <main>{body}</main>
 <footer>
@@ -96,13 +99,12 @@ def page(title, body, data, desc="", path="", jsonld=None, image="mystery-8474.j
     if jsonld:
         ld = '<script type="application/ld+json">' + json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     base = data["site"]["base_url"]
-    other = "en" if LANG == "nl" else "nl"
-    switch = (R + (path or "index.html")) if LANG == "nl" else ("nl/" + (path or "index.html"))
+    switches = "".join(f'<a class="lang" href="{E(R + sub(l) + (path or "index.html"))}" hreflang="{l}" lang="{l}">{n}</a>' for l, n in LANGS.items() if l != LANG)
+    alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{E(base + sub(l) + path)}">\n' for l in LANGS)
     return PAGE.format(
         title=E(title), desc=E(desc or data["site"]["tagline"]), body=body, root=R, lang=LANG,
-        og=E(base + "img/" + image), author=E(data["site"]["author"]), canon=E(base + ("nl/" if LANG == "nl" else "") + path), jsonld=ld,
-        alt_en=E(base + path), alt_nl=E(base + "nl/" + path), switch=E(switch), other=other,
-        switch_label="English" if LANG == "nl" else "Nederlands",
+        og=E(base + "img/" + image), author=E(data["site"]["author"]), canon=E(base + sub(LANG) + path), jsonld=ld,
+        alt_en=E(base + path), alternates=alternates, switches=switches,
         t_board=T("The Case Board"), t_help=T("Help wanted"), t_tool=T("Toolkit"), t_how=T("How to play"), t_about=T("About"),
         t_banner=T("Work in progress. Every finding is a hypothesis unless it carries the SOLVED stamp."),
         t_by=T("a project by"), t_updated=T("updated"), t_close=T("Close"), t_enlarge=T("Enlarge"),
@@ -115,6 +117,13 @@ def page(title, body, data, desc="", path="", jsonld=None, image="mystery-8474.j
 
 def stamp(status):
     return f'<span class="stamp {E(status)}">{E(T(STAMP[status]))}</span>'
+
+
+def review_html(c):
+    """Shown while a finding is with an archive or a local expert."""
+    if not c.get("review"):
+        return ""
+    return f"<aside class='review'><b>{T('Waiting for confirmation')}</b><p>{E(c['review']['text'])}</p></aside>"
 
 
 def ul(items):
@@ -289,6 +298,7 @@ def case_page(c, data):
 <div class="dos-head"><div><p class="caseno">{T('CASE FILE No.')} {E(c['id'])}</p><h1>{E(c['title'])}</h1>
 <p class="place">{E(c['place'])}</p></div>{stamp(c['status'])}</div>
 <p class="statusnote">{E(c['status_note'])}</p>
+{review_html(c)}
 <p class="summary">{E(c['summary'])}</p>
 <p><a href="{E(c['forum'])}" rel="noopener">{E(c.get('source_label') or T('Original forum thread'))}</a></p>
 </section>
@@ -314,23 +324,27 @@ def card(c):
     thumb = c["images"][0]
     slots = "".join(f"<span class='ms {E(c['envelope'][k]['state'])}' title='{T(lab)}: {E(T(STATE_LABEL[c['envelope'][k]['state']]))}'>{T(lab).capitalize()} {SLOT_MARK[c['envelope'][k]['state']]}</span>"
                     for k, lab in SLOTS)
+    waiting = f"<div class='waiting'>{T('Waiting for confirmation')}</div>" if c.get("review") else ""
     return f"""<a class="folder" href="{E(c['slug'])}.html">
 <div class="tab">{T('CASE')} {E(c['id'])}</div>
 <div class="thumb"><img src="{R}img/{E(thumb['file'])}" alt="" loading="lazy">{stamp(c['status'])}</div>
 <h3>{E(c['title'])}</h3><p>{E(_short(c['summary'], 150))}</p>
-<div class="minislots">{slots}</div></a>"""
+<div class="minislots">{slots}</div>{waiting}</a>"""
 
 
 def index_page(data):
     cases = sorted(data["cases"], key=lambda c: STATUS_ORDER.index(c["status"]))
     counts = {s: sum(1 for c in cases if c["status"] == s) for s in STATUS_ORDER}
     stats = "".join(f"<div class='stat'><b>{counts[s]}</b><span>{(T(PLURAL[s]) if counts[s] != 1 and s in PLURAL else T(STATUS_LABEL[s]).lower())}</span></div>" for s in STATUS_ORDER)
+    n = sum(1 for c in cases if c.get("review"))
+    with_expert = f"<p class='hintline'>{T('{n} findings are now with an archive or a local expert to be checked.').format(n=n)}</p>" if n > 1 else ""
     body = f"""
 <section class="hero">
 <p class="eyebrow">{T('A game of historical detection')}</p>
 <h1>{E(data['site']['name'])}</h1>
 <p class="lead">{E(data['site']['tagline'])}</p>
 <div class="stats">{stats}</div>
+{with_expert}
 </section>
 <h2>{T('The Case Board')}</h2>
 <p class="hintline">{T('Every folder is pinned to the board. Open one to see its own evidence wall with the red thread.')}</p>
@@ -371,8 +385,8 @@ def about_page(data):
 <h1>{E(a)}</h1>
 <p class="lead">{T('Statistical programmer and independent researcher of Dutch history')}</p>
 {secs}
-<h2>Contact</h2>
-<p>{T('Tips, sources and corrections:')} <a href="{E(site['feedback_url'])}" rel="noopener">{T('the public issue tracker')}</a>. {T('Homepage:')} <a href="https://chiara-cattani.github.io/">chiara-cattani.github.io</a>. {T('Code and data:')} <a href="{E(site['author_url'])}" rel="noopener">github.com/chiara-cattani</a>.</p>
+<h2>{T('Contact')}</h2>
+<p>{T('Tips, sources and corrections:')} <a href="{E(site['feedback_url'])}" rel="noopener">{T('the public issue tracker')}</a>. {T('Homepage:')} <a href="https://chiara-cattani.github.io/{sub(LANG)}">chiara-cattani.github.io</a>. {T('Code and data:')} <a href="{E(site['author_url'])}" rel="noopener">github.com/chiara-cattani</a>.</p>
 """
     ld = {"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": person(data)}
     return page(f"{a}: {T('researcher of Dutch history and historical photographs')} - {site['name']}", body, data,
@@ -442,13 +456,13 @@ def toolkit_page(data):
 
 
 KEEP = {"url", "source", "file", "image", "slug", "id", "status", "style", "kind", "state", "verdict", "date",
-        "a", "b", "author", "author_url", "base_url", "feedback_url", "forum", "updated"}
+        "a", "b", "author", "asked", "author_url", "base_url", "feedback_url", "forum", "updated"}
 
 
 def translate(o):
-    """A copy of the case data with every text found in nl.json in Dutch."""
+    """A copy of the case data with every text found translated to the current language."""
     if isinstance(o, str):
-        return CONTENT_NL.get(o, o)
+        return CONTENT[LANG].get(o, o)
     if isinstance(o, list):
         return [translate(v) for v in o]
     if isinstance(o, dict):
@@ -482,9 +496,10 @@ def build(out_dir=None):
         shutil.copy(SITE / "img" / name, out / "img" / name)
     LANG, R = "en", ""
     write_pages(out, data)
-    LANG, R = "nl", "../"
     try:
-        write_pages(out / "nl", translate(data))
+        for lang in CONTENT:
+            LANG, R = lang, "../"
+            write_pages(out / lang, translate(data))
     finally:
         LANG, R = "en", ""
     import csv
@@ -501,11 +516,10 @@ def build(out_dir=None):
     pages = ["", "about.html", "method.html", "help.html", "toolkit.html"] + [f"{c['slug']}.html" for c in data["cases"]]
     base = data["site"]["base_url"]
     urls = ""
-    for pre in ("", "nl/"):
+    for pre in map(sub, LANGS):
         for pg in pages:
             urls += (f"<url><loc>{E(base + pre + pg)}</loc><lastmod>{E(data['site']['updated'])}</lastmod>"
-                     f'<xhtml:link rel="alternate" hreflang="en" href="{E(base + pg)}"/>'
-                     f'<xhtml:link rel="alternate" hreflang="nl" href="{E(base + "nl/" + pg)}"/></url>')
+                     + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{E(base + sub(l) + pg)}"/>' for l in LANGS) + "</url>")
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                                      'xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + "</urlset>\n", encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")

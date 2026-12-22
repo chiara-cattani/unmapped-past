@@ -15,8 +15,8 @@ Everything the site needs lives in this repo:
 - `site/cases.json`: all case files (exhibits, evidence board, envelope, suspects, trail, sources, log)
 - `site/style.css`, `site/game.js`: the look and the lightbox/notebook
 - `site/img/`: web-sized images (each credited in `cases.json`)
-- `site/nl.json`, `site/nl_ui.json`: the Dutch translation of the case texts and of the interface (a test fails if a text has no translation)
-- `build_site.py`: turns the data into the static site, English at the root and Dutch under `nl/`, plus `sitemap.xml` (no dependencies)
+- `site/nl.json`, `site/nl_ui.json`, `site/it.json`, `site/it_ui.json`: the Dutch and Italian translations of the case texts and of the interface (a test fails if a text has no translation)
+- `build_site.py`: turns the data into the static site, English at the root, Dutch under `nl/` and Italian under `it/`, plus `sitemap.xml` (no dependencies)
 - `test_site.py`: checks the data and the built pages
 
 On every push to `main`, GitHub Actions runs the tests, builds the site and publishes it to GitHub Pages. To preview locally: `python build_site.py` then open `site/dist/index.html` through a local web server, and run `python -m unittest -v`.

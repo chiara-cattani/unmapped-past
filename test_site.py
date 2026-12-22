@@ -17,14 +17,13 @@ IMAGES_PRESENT = all((SITE / "img" / im["file"]).exists() for c in DATA["cases"]
 
 
 class DataTests(unittest.TestCase):
-    def test_every_text_has_a_dutch_translation(self):
+    def test_every_text_is_translated(self):
         missing = []
 
         def walk(o, key=None):
             if isinstance(o, str):
-                if o and not o.startswith("http") and key not in build_site.KEEP and o != DATA["site"]["name"] \
-                        and o not in build_site.CONTENT_NL:
-                    missing.append(o)
+                if o and not o.startswith("http") and key not in build_site.KEEP and o != DATA["site"]["name"]:
+                    missing.extend((l, o) for l, texts in build_site.CONTENT.items() if not texts.get(o))
             elif isinstance(o, dict):
                 for k, v in o.items():
                     if k not in build_site.KEEP:
@@ -33,7 +32,7 @@ class DataTests(unittest.TestCase):
                 for v in o:
                     walk(v, key)
         walk(DATA)
-        self.assertEqual(missing, [], "add these to site/nl.json")
+        self.assertEqual(missing, [], "add these to site/nl.json or site/it.json")
 
     def test_case_fields_and_unique_ids(self):
         ids = [c["id"] for c in DATA["cases"]]
@@ -152,20 +151,30 @@ class BuildTests(unittest.TestCase):
         html_text = build_site.case_page(data["cases"][0], data)
         self.assertNotIn("<script>alert(1)</script>", html_text)
 
-    def test_dutch_pages_and_language_links(self):
+    def test_translated_pages_and_language_links(self):
         for p in self.out.glob("*.html"):
-            nl = self.out / "nl" / p.name
-            self.assertTrue(nl.exists(), nl)
-            en_text, nl_text = p.read_text(encoding="utf-8"), nl.read_text(encoding="utf-8")
-            self.assertIn('<html lang="en">', en_text)
-            self.assertIn('<html lang="nl">', nl_text)
-            for t in (en_text, nl_text):
-                self.assertIn('hreflang="nl"', t)
-                self.assertIn('hreflang="en"', t)
-            self.assertIn("Werk in uitvoering", nl_text, nl.name)
-            self.assertIn("halen we het weg", nl_text, nl.name)
-            self.assertIn('href="../style.css', nl_text)
-        self.assertEqual(build_site.MISSING, set(), "interface text without Dutch translation")
+            for lang, banner, removal in (("en", "Work in progress", "take it down"), ("nl", "Werk in uitvoering", "halen we het weg"),
+                                          ("it", "Lavori in corso", "la toglieremo")):
+                f = self.out / build_site.sub(lang) / p.name
+                self.assertTrue(f.exists(), f)
+                text = f.read_text(encoding="utf-8")
+                self.assertIn(f'<html lang="{lang}">', text)
+                for other in build_site.LANGS:
+                    self.assertIn(f'rel="alternate" hreflang="{other}"', text)
+                    if other != lang:
+                        href = re.search(f'<a class="lang" href="([^"]+)" hreflang="{other}"', text).group(1)
+                        self.assertTrue((f.parent / href).exists(), f"{f}: {href}")
+                self.assertIn(banner, text, f)
+                self.assertIn(removal, text, f)
+                self.assertIn('style.css' if lang == "en" else 'href="../style.css', text)
+        self.assertEqual(build_site.MISSING, set(), "interface text without translation")
+
+    def test_review_requests_are_visible_and_not_called_solved(self):
+        for c in DATA["cases"]:
+            if c.get("review"):
+                self.assertNotEqual(c["status"], "confirmed", c["id"])
+                self.assertIn("Waiting for confirmation", (self.out / f"{c['slug']}.html").read_text(encoding="utf-8"))
+                self.assertIn("In attesa di conferma", (self.out / "it" / f"{c['slug']}.html").read_text(encoding="utf-8"))
 
     def test_author_about_page_and_sitemap(self):
         about = (self.out / "about.html").read_text(encoding="utf-8")
@@ -177,7 +186,8 @@ class BuildTests(unittest.TestCase):
         for p in self.out.glob("*.html"):
             name = "" if p.name == "index.html" else p.name
             self.assertIn(f"<loc>{DATA['site']['base_url']}{name}</loc>", sitemap)
-            self.assertIn(f"<loc>{DATA['site']['base_url']}nl/{name}</loc>", sitemap)
+            for lang in ("nl/", "it/"):
+                self.assertIn(f"<loc>{DATA['site']['base_url']}{lang}{name}</loc>", sitemap)
 
     def test_index_counts_honest(self):
         text = (self.out / "index.html").read_text(encoding="utf-8")

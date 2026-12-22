@@ -116,5 +116,10 @@
  "Marked": "Gemarkeerd",
  "maybe": "misschien",
  "no": "nee",
- "yes": "ja"
+ "yes": "ja",
+ "Contact": "Contact",
+ "Waiting for confirmation": "Wacht op bevestiging",
+ "{n} findings are now with an archive or a local expert to be checked.": "{n} bevindingen liggen nu bij een archief of een kenner ter plaatse om te worden gecontroleerd.",
+ "solved": "opgelost",
+ "closed": "gesloten"
 }
