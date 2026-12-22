@@ -1071,6 +1071,727 @@
    }
   },
   {
+   "id": "20511247",
+   "slug": "20511247-pump-of-1799",
+   "title": "The Pump of 1799",
+   "place": "Town pump, Rijssen, Overijssel",
+   "status": "strong-candidate",
+   "status_note": "The pump matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:PBK;_stadspomp_anno_1799_-_Unknown_-_20511247_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A picture postcard of a stone town pump, dated 1938. The record gives the province, Overijssel, and the year on the pump, 1799, but no town. The arms on the pump give the town away: Rijssen.",
+   "images": [
+    {
+     "file": "mystery-20511247-pump-1799.jpg",
+     "caption": "The mystery postcard. Behind the pump is a building with a garage sign.",
+     "credit": "G.H. Hartgerink, 1938, Rijksdienst voor het Cultureel Erfgoed no. 20511247, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:PBK;_stadspomp_anno_1799_-_Unknown_-_20511247_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 45,
+       "y": 40,
+       "label": "Coat of arms with a branch"
+      },
+      {
+       "x": 45,
+       "y": 49,
+       "label": "The year 1799"
+      },
+      {
+       "x": 45,
+       "y": 11,
+       "label": "Stone ball on top"
+      },
+      {
+       "x": 26,
+       "y": 54,
+       "label": "Iron band"
+      },
+      {
+       "x": 47,
+       "y": 62,
+       "label": "Two spouts"
+      }
+     ]
+    },
+    {
+     "file": "rijssen-pump-1967.jpg",
+     "caption": "The pump in Rijssen in March 1967, north of the old church.",
+     "credit": "A.J. van der Wal, 1967, Rijksdienst voor het Cultureel Erfgoed no. 20187591, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Dorpspomp,_ten_noorden_van_Nederlands_Hervormde_Kerk_-_Rijssen_-_20187591_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 42,
+       "y": 39,
+       "label": "Coat of arms with a branch"
+      },
+      {
+       "x": 42,
+       "y": 48,
+       "label": "The year 1799"
+      },
+      {
+       "x": 50,
+       "y": 12,
+       "label": "Stone ball on top"
+      },
+      {
+       "x": 64,
+       "y": 53,
+       "label": "Iron band"
+      },
+      {
+       "x": 41,
+       "y": 59,
+       "label": "Two spouts"
+      }
+     ]
+    },
+    {
+     "file": "rijssen-pump-arms-1986.jpg",
+     "caption": "The arms and the year up close, in 1986.",
+     "credit": "A.J. van der Wal, 1986, Rijksdienst voor het Cultureel Erfgoed no. 20293888, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterieur_DETAIL_VAN_HET_WAPEN_MET_JAARTAL_-_Rijssen_-_20293888_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 50,
+       "y": 38,
+       "label": "Coat of arms with a branch"
+      },
+      {
+       "x": 48,
+       "y": 78,
+       "label": "The year 1799"
+      }
+     ]
+    },
+    {
+     "file": "rijssen-pump-2013.jpg",
+     "caption": "The pump in 2013, on the corner of the Haarstraat and the Huttenwal. The arms are painted now.",
+     "credit": "Gdroosink, 2013, via Wikimedia Commons, CC BY-SA 3.0 NL",
+     "source": "https://commons.wikimedia.org/wiki/File:Zandstenen_stadspomp_Rijssen.jpg",
+     "pins": [
+      {
+       "x": 45,
+       "y": 35,
+       "label": "Coat of arms with a branch"
+      },
+      {
+       "x": 47,
+       "y": 11,
+       "label": "Stone ball on top"
+      },
+      {
+       "x": 45,
+       "y": 50,
+       "label": "Two spouts"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Rijssen, Overijssel",
+     "note": "The pump was moved later. Where it stood in 1938 is still open."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A stone town pump of 1799"
+    },
+    "when": {
+     "state": "known",
+     "answer": "1938, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Which town pump is it?",
+     "options": [
+      {
+       "name": "The town pump of Rijssen",
+       "verdict": "prime",
+       "why": "The same arms, wreath, year, stone ball, iron band and double spout."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The year 1799 is on the pump, and in the record.",
+    "Above it are arms with one upright branch, between two crossed sprays.",
+    "The record gives the province: Overijssel."
+   ],
+   "steps": [
+    {
+     "title": "Search for the year",
+     "text": "A pump of 1799 with arms in Overijssel leads to Rijssen."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Photos of 1967, 1986 and 2013 show the same arms, the same crossed sprays and the same figures."
+    },
+    {
+     "title": "Look at the background",
+     "text": "The background is different in 1938, 1967 and 2013. A pump can be moved, so we do not use the background as proof."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "Where in Rijssen did the pump stand in 1938, in front of a garage?",
+    "The online copy is small and coarse, so fine carving cannot be compared."
+   ],
+   "hints": [
+    "Do you know old Rijssen? Look for the garage behind the pump."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:PBK;_stadspomp_anno_1799_-_Unknown_-_20511247_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1967, Rijssen",
+     "url": "https://commons.wikimedia.org/wiki/File:Dorpspomp,_ten_noorden_van_Nederlands_Hervormde_Kerk_-_Rijssen_-_20187591_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1986, the arms and the year",
+     "url": "https://commons.wikimedia.org/wiki/File:Exterieur_DETAIL_VAN_HET_WAPEN_MET_JAARTAL_-_Rijssen_-_20293888_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 2013, Rijssen",
+     "url": "https://commons.wikimedia.org/wiki/File:Zandstenen_stadspomp_Rijssen.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among pumps without a place on Wikimedia Commons. Matched with photos of the town pump of Rijssen."
+    }
+   ],
+   "board": {
+    "h": 1300,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20511247-pump-1799.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 19
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Town pump, 1799. Overijssel, city unknown.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "arm",
+      "kind": "note",
+      "text": "One upright branch between two crossed sprays.",
+      "title": "The arms",
+      "state": "known",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "p67",
+      "kind": "photo",
+      "image": "rijssen-pump-1967.jpg",
+      "title": "Rijssen, 1967",
+      "state": "known",
+      "x": 16,
+      "y": 31,
+      "w": 18
+     },
+     {
+      "id": "p86",
+      "kind": "photo",
+      "image": "rijssen-pump-arms-1986.jpg",
+      "title": "Rijssen, 1986",
+      "state": "known",
+      "x": 50,
+      "y": 34,
+      "w": 20
+     },
+     {
+      "id": "p13",
+      "kind": "photo",
+      "image": "rijssen-pump-2013.jpg",
+      "title": "Rijssen, 2013",
+      "state": "known",
+      "x": 84,
+      "y": 34,
+      "w": 24
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same arms, year, stone ball and iron band.",
+      "title": "The town pump of Rijssen",
+      "state": "likely",
+      "x": 50,
+      "y": 64,
+      "w": 22
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "Where in Rijssen was this building in 1938?",
+      "title": "The garage",
+      "state": "missing",
+      "x": 84,
+      "y": 66,
+      "w": 21
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The heritage agency or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 83,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "arm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "arm",
+      "b": "p86",
+      "label": "same arms",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p67",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p86",
+      "label": "same year on the stone",
+      "style": "solid"
+     },
+     {
+      "a": "p67",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "p86",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "p13",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "20511795",
+   "slug": "20511795-pump-with-the-lion",
+   "title": "The Pump with the Lion",
+   "place": "Town pump, Hattem, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "The pump matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Waterpomp,_nalatenschap_Hoeffer_-_Unknown_-_20511795_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A stone pump with a lion on top, against a brick wall. The record has no date and no town, only the province, Gelderland. A photo of 1907 shows the same pump, the same wooden post and the same wall in Hattem.",
+   "images": [
+    {
+     "file": "mystery-20511795-pump-lion.jpg",
+     "caption": "The mystery photo. The head of the lion is cut off.",
+     "credit": "Photographer unknown, undated, Rijksdienst voor het Cultureel Erfgoed no. 20511795, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Waterpomp,_nalatenschap_Hoeffer_-_Unknown_-_20511795_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 51,
+       "y": 6,
+       "label": "Lion with a shield"
+      },
+      {
+       "x": 48,
+       "y": 17,
+       "label": "Ribbed stone cap"
+      },
+      {
+       "x": 38,
+       "y": 26,
+       "label": "Half circle in the panel"
+      },
+      {
+       "x": 81,
+       "y": 65,
+       "label": "Wooden post"
+      },
+      {
+       "x": 76,
+       "y": 9,
+       "label": "Brick arch behind the pump"
+      }
+     ]
+    },
+    {
+     "file": "hattem-pump-1907.jpg",
+     "caption": "The pump in Hattem in 1907. Even the wooden post and the brick arch are the same.",
+     "credit": "Bickhoff, 1907, Rijksdienst voor het Cultureel Erfgoed no. 20103111, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Pomp,_met_bovenop_een_schildhoudend_leeuwtje_-_Hattem_-_20103111_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 50,
+       "y": 14,
+       "label": "Lion with a shield"
+      },
+      {
+       "x": 47,
+       "y": 26,
+       "label": "Ribbed stone cap"
+      },
+      {
+       "x": 37,
+       "y": 33,
+       "label": "Half circle in the panel"
+      },
+      {
+       "x": 73,
+       "y": 70,
+       "label": "Wooden post"
+      },
+      {
+       "x": 66,
+       "y": 20,
+       "label": "Brick arch behind the pump"
+      }
+     ]
+    },
+    {
+     "file": "hattem-pump-1953.jpg",
+     "caption": "The pump in Hattem in 1953, on the corner of the Kerkstraat, in front of a plastered wall.",
+     "credit": "G.Th. Delemarre, 1953, Rijksdienst voor het Cultureel Erfgoed no. 20103220, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:En_Hoek_Kerkstraat_-_Hattem_-_20103220_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 68,
+       "y": 62,
+       "label": "Lion with a shield"
+      }
+     ]
+    },
+    {
+     "file": "hattem-pump-2010.jpg",
+     "caption": "The pump in a photo put online in 2010. The lion now sits on an extra block of stone.",
+     "credit": "Parsifal2000, via Wikimedia Commons, CC BY-SA 3.0 NL",
+     "source": "https://commons.wikimedia.org/wiki/File:Hattem_Stadspomp.JPG",
+     "pins": [
+      {
+       "x": 56,
+       "y": 40,
+       "label": "Lion with a shield"
+      },
+      {
+       "x": 55,
+       "y": 53,
+       "label": "Ribbed stone cap"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Hattem, Gelderland",
+     "note": "The wall behind the pump is different in 1953. The exact earlier spot is still open."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A stone town pump with a lion"
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Unknown, probably not far from 1907",
+     "note": "The post and the wall are as in 1907, but the drain cover is different."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which town pump is it?",
+     "options": [
+      {
+       "name": "The town pump of Hattem",
+       "verdict": "prime",
+       "why": "The same lion, ribbed cap, panel, spouts, wooden post and brick arch as in 1907."
+      },
+      {
+       "name": "A pump in Zwolle or Ootmarsum",
+       "verdict": "eliminated",
+       "why": "These pumps have another shape and another top."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A lion holding a shield sits on a ribbed stone cap.",
+    "The front panel has a half circle at the top and one at the bottom.",
+    "The record gives the province: Gelderland."
+   ],
+   "steps": [
+    {
+     "title": "Search for the lion",
+     "text": "An archive photo of 1907 is titled 'pump with a small lion holding a shield', in Hattem."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "The pump is the same. So are things that do not belong to it: the wooden post, the brick arch and the edge of the wall."
+    },
+    {
+     "title": "Look for differences",
+     "text": "The drain cover is not the same. So the two photos were taken at different times."
+    }
+   ],
+   "rejected": [
+    "Town pumps in Zwolle and Ootmarsum: another shape and another top."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "When was the photo taken, and by whom?",
+    "Was the pump moved between 1907 and 1953, or was the wall behind it changed?",
+    "The online copy is small and coarse, so fine carving cannot be compared."
+   ],
+   "hints": [
+    "Do you have an old postcard of Hattem with this pump? It could show where it stood."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Waterpomp,_nalatenschap_Hoeffer_-_Unknown_-_20511795_-_RCE.jpg"
+    },
+    {
+     "label": "Archive photo of 1907, Hattem",
+     "url": "https://commons.wikimedia.org/wiki/File:Pomp,_met_bovenop_een_schildhoudend_leeuwtje_-_Hattem_-_20103111_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of 1953, Hattem",
+     "url": "https://commons.wikimedia.org/wiki/File:En_Hoek_Kerkstraat_-_Hattem_-_20103220_-_RCE.jpg"
+    },
+    {
+     "label": "Photo put online in 2010, Hattem",
+     "url": "https://commons.wikimedia.org/wiki/File:Hattem_Stadspomp.JPG"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among pumps without a place on Wikimedia Commons. Matched with a photo of Hattem from 1907."
+    }
+   ],
+   "board": {
+    "h": 1300,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20511795-pump-lion.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 19
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Water pump, Gelderland. No town, no date.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "bg",
+      "kind": "note",
+      "text": "A wooden post and a brick arch, just as in 1907.",
+      "title": "The background",
+      "state": "known",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "p07",
+      "kind": "photo",
+      "image": "hattem-pump-1907.jpg",
+      "title": "Hattem, 1907",
+      "state": "known",
+      "x": 50,
+      "y": 33,
+      "w": 18
+     },
+     {
+      "id": "p53",
+      "kind": "photo",
+      "image": "hattem-pump-1953.jpg",
+      "title": "Hattem, 1953",
+      "state": "known",
+      "x": 16,
+      "y": 35,
+      "w": 23
+     },
+     {
+      "id": "p10",
+      "kind": "photo",
+      "image": "hattem-pump-2010.jpg",
+      "title": "Hattem, 2010",
+      "state": "known",
+      "x": 84,
+      "y": 33,
+      "w": 18
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same lion, cap, panel, post and arch.",
+      "title": "The town pump of Hattem",
+      "state": "likely",
+      "x": 50,
+      "y": 64,
+      "w": 22
+     },
+     {
+      "id": "ro",
+      "kind": "ruled",
+      "text": "Zwolle and Ootmarsum: other shapes.",
+      "title": "Ruled out",
+      "state": "missing",
+      "x": 16,
+      "y": 65,
+      "w": 20
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "When was it taken, and where did the pump stand then?",
+      "title": "The date and the spot",
+      "state": "missing",
+      "x": 84,
+      "y": 66,
+      "w": 21
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The heritage agency or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 83,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "bg",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "bg",
+      "b": "p07",
+      "label": "same place",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p07",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "p07",
+      "b": "nm",
+      "label": "town in the title",
+      "style": "solid"
+     },
+     {
+      "a": "p53",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "p10",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "ro",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "8194g",
    "slug": "8194g-church-or-school-82",
    "title": "House Number 82",
