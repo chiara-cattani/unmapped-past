@@ -7136,6 +7136,24 @@
      "credit": "Forum Zoekplaatjes (Arnold Tak), photographer unknown",
      "source": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=11003",
      "pins": []
+    },
+    {
+     "file": "church-4839g-doorn-compare.jpg",
+     "caption": "The church in Doorn, for comparison. It is the closest look-alike so far, but its buttress goes straight up. Ours steps back halfway.",
+     "credit": "Rijksdienst voor het Cultureel Erfgoed no. 20059540, undated, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:De_kerk_en_omgeving_vanuit_het_oosten_gezien_-_Doorn_-_20059540_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 32,
+       "y": 88,
+       "label": "Door under the window, as on our card"
+      },
+      {
+       "x": 54,
+       "y": 45,
+       "label": "Buttress without a step"
+      }
+     ]
     }
    ],
    "envelope": {
@@ -7159,6 +7177,11 @@
     {
      "q": "Which church is it?",
      "options": [
+      {
+       "name": "Maartenskerk, Doorn",
+       "verdict": "unlikely",
+       "why": "A door sits right under a choir window here too. But the buttress has another shape in every photo we saw, old and new."
+      },
       {
        "name": "Hervormde kerk, Poortugaal",
        "verdict": "unlikely",
@@ -7191,7 +7214,7 @@
     },
     {
      "title": "Search by description",
-     "text": "Descriptive searches in Dutch and English (Gothic side door, pruned plane trees) returned only unrelated churches. No church has been compared and rejected yet."
+     "text": "Searches in Dutch and English (Gothic side door, pruned plane trees) gave only unrelated churches. So we started comparing photos, church by church."
     },
     {
      "title": "Next",
@@ -7202,10 +7225,12 @@
     "Schiedam Grote Kerk: six photos compared, no match.",
     "Pelgrimvaderskerk, Delfshaven: an 18th-century front, not Gothic.",
     "Strijen, Sint-Lambertuskerk: the closest look-alike. But a photo of 1930 shows no door under the choir windows, and the later door is much smaller than ours.",
-    "Barendrecht: large windows with four lights, and the door is on another side."
+    "Barendrecht: large windows with four lights, and the door is on another side.",
+    "Poortugaal and Spijkenisse: no door under a choir window in the photos we found."
    ],
    "open": [
-    "Old brick churches not checked yet: Delft, IJsselmonde, Ridderkerk, Maassluis, Spijkenisse, Poortugaal and the province of Utrecht."
+    "Old brick churches not checked well yet: Delft, IJsselmonde, Ridderkerk, Maassluis and most of the province of Utrecht.",
+    "Was the outside of the church in Doorn ever rebuilt? An old photo with a stepped buttress would change our mind."
    ],
    "hints": [
     "A pruned, candelabra-shaped tree beside a side door is memorable: local-history groups may recognise it."
@@ -7214,6 +7239,10 @@
     {
      "label": "Forum thread 4839g",
      "url": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=11003"
+    },
+    {
+     "label": "Heritage photo of the church in Doorn",
+     "url": "https://commons.wikimedia.org/wiki/File:De_kerk_en_omgeving_vanuit_het_oosten_gezien_-_Doorn_-_20059540_-_RCE.jpg"
     }
    ],
    "log": [
@@ -7232,10 +7261,14 @@
     {
      "date": "2026-12-22",
      "text": "About fifty old churches in Zuid-Holland and Zeeland compared by photo. No match. A door hidden from the camera could have been missed."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Doorn is the closest look-alike so far, with a door under a choir window. The buttress is different, so we do not count it as a match."
     }
    ],
    "board": {
-    "h": 920,
+    "h": 1240,
     "nodes": [
      {
       "id": "my",
@@ -7244,7 +7277,7 @@
       "title": "The mystery photo",
       "state": "known",
       "x": 50,
-      "y": 3.3,
+      "y": 2.4,
       "w": 19.8
      },
      {
@@ -7254,7 +7287,7 @@
       "title": "The back of the card",
       "state": "known",
       "x": 16,
-      "y": 4.3,
+      "y": 3.2,
       "w": 24
      },
      {
@@ -7264,7 +7297,7 @@
       "title": "The doorway",
       "state": "known",
       "x": 84,
-      "y": 4.3,
+      "y": 3.2,
       "w": 17.4
      },
      {
@@ -7274,7 +7307,7 @@
       "text": "Posted in Rotterdam on 30 December 1940 by someone in Schiedam.",
       "state": "known",
       "x": 16,
-      "y": 45.1,
+      "y": 33.5,
       "w": 21
      },
      {
@@ -7284,7 +7317,7 @@
       "text": "The doorway sits right under a tall pointed window.",
       "state": "known",
       "x": 84,
-      "y": 45.1,
+      "y": 33.5,
       "w": 21
      },
      {
@@ -7294,7 +7327,7 @@
       "text": "Pruned like a candelabra and bare: winter or early spring.",
       "state": "known",
       "x": 50,
-      "y": 45.1,
+      "y": 33.5,
       "w": 21
      },
      {
@@ -7304,7 +7337,7 @@
       "text": "The card may show a church there, or anywhere else.",
       "state": "likely",
       "x": 16,
-      "y": 75.0,
+      "y": 55.6,
       "w": 21
      },
      {
@@ -7314,7 +7347,7 @@
       "text": "A church with this doorway under this window.",
       "state": "missing",
       "x": 50,
-      "y": 75.0,
+      "y": 55.6,
       "w": 22
      },
      {
@@ -7324,8 +7357,18 @@
       "text": "The Grote Kerk in Schiedam: six photos compared, no match.",
       "state": "missing",
       "x": 84,
-      "y": 75.0,
+      "y": 55.6,
       "w": 21
+     },
+     {
+      "id": "dp",
+      "kind": "photo",
+      "image": "church-4839g-doorn-compare.jpg",
+      "title": "Doorn: close, but no match",
+      "state": "likely",
+      "x": 84,
+      "y": 74,
+      "w": 22
      }
     ],
     "links": [
@@ -7374,6 +7417,18 @@
      {
       "a": "n2",
       "b": "out",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "out",
+      "b": "dp",
+      "label": "buttress differs",
+      "style": "dashed"
+     },
+     {
+      "a": "miss",
+      "b": "dp",
       "label": "",
       "style": "dashed"
      }
