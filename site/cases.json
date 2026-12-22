@@ -8833,12 +8833,14 @@
     "Sliedrecht and Giessendam churches of 1955-56: unverified summaries only, no photo checked.",
     "Werkendam Maranathakerk: wrong province.",
     "Langeweg, the Capuchin church of 1951: an eight-sided slate turret and large arched windows.",
-    "Friary churches and chapels in Velp, Biezenmortel, Babberich, Drachten, Roermond and Oostrum: other towers or gables."
+    "Friary churches and chapels in Velp, Biezenmortel, Babberich, Drachten, Roermond and Oostrum: other towers or gables.",
+    "Sambeek, Sint Jan de Doper (1953): also small round windows high in the wall, but they stand in pairs and there is no open turret.",
+    "Less likely: the friaries and convents of Megen, Zenderen and the Holy Ghost fathers in Weert. Their turrets have another shape."
    ],
    "open": [
     "Delpher newspaper reports of church openings 1955-57.",
     "A list of brothers' houses with chapels, compared by facade.",
-    "Friaries not checked yet: Venray (rebuilt after 1948), Huissen, Megen, Weert, Zenderen and Boxmeer."
+    "Religious houses not checked well yet: Venray (rebuilt after 1948), Boxmeer, Huissen and two convents in Weert."
    ],
    "hints": [
     "If you know churches with a four-post bell turret built in the 1930s-50s, tell us."
@@ -8861,6 +8863,10 @@
     {
      "date": "2026-12-22",
      "text": "About a dozen friary churches compared by photo, no match. 'Alexius' was a common name for religious brothers, so it does not point to one house."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "We looked at pictures of 219 Catholic churches and chapels from 1946-1960 in three provinces. No match. Some pictures only showed the inside, so those churches are not ruled out."
     }
    ],
    "board": {
