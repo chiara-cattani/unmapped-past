@@ -3763,7 +3763,7 @@
    "title": "The Shallow Arch over the Harbour",
    "place": "Possibly Oosterhout, Noord-Brabant (strong lead, not proven)",
    "status": "open",
-   "status_note": "Cold case with a strong lead: the bridge matches the concrete arch at Oosterhout, and the other harbours on the canal fit less well. A photo that shows harbour and bridge together is still missing.",
+   "status_note": "Cold case with a strong lead: the bridge matches the concrete arch at Oosterhout, the canal bends the same way, and the other harbours we checked are ruled out. A photo that shows harbour and bridge together is still missing.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15437",
    "summary": "Moored sailing cargo vessels fill a narrow harbour, and a shallow arch carries a near-horizontal railing across the water in the distance. There is no place name anywhere.",
    "images": [
@@ -3809,6 +3809,29 @@
        "label": "Loading place"
       }
      ]
+    },
+    {
+     "file": "map-1935-oosterhout-north.jpg",
+     "caption": "The same canal further north, on the 1935 map view. It runs straight for about 2 kilometres beyond the bridge and then turns left, as the water does in the photo.",
+     "credit": "Kadaster, via Topotijdreis",
+     "source": "https://www.topotijdreis.nl",
+     "pins": [
+      {
+       "x": 41,
+       "y": 76,
+       "label": "Bridge"
+      },
+      {
+       "x": 56,
+       "y": 10,
+       "label": "The canal turns left"
+      },
+      {
+       "x": 40,
+       "y": 87,
+       "label": "Loading place"
+      }
+     ]
     }
    ],
    "envelope": {
@@ -3834,13 +3857,13 @@
      "options": [
       {
        "name": "Goorstraat, Oosterhout (Wilhelminakanaal)",
-       "verdict": "possible",
+       "verdict": "prime",
        "why": "Same shallow arch, thin columns, flat deck and bare grass dykes. The town had a harbour basin with sailing barges a few hundred metres away, in line with the bridge."
       },
       {
        "name": "Eindhovensedijk, Oirschot (Wilhelminakanaal)",
-       "verdict": "possible",
-       "why": "Also an arch bridge, about 300 metres from a quay. But that quay opened only in 1923, was 100 metres long and lay on the village side, where houses should be visible. We have not yet seen a photo of this bridge."
+       "verdict": "eliminated",
+       "why": "Also an arch bridge near a quay, but postcards show thick wall-like supports joined by small arches. The bridge on our photo has thin posts with open gaps."
       }
      ]
     }
@@ -3884,6 +3907,14 @@
     {
      "title": "A second picture of the Oosterhout arch",
      "text": "A postcard in the Brabant-Collectie shows the arch at Oosterhout from close by. It has the same thin columns and railing. Through the arch you see a long, bare, flat-topped dyke and a wooden quay in the distance. We link to it because its rights are not stated."
+    },
+    {
+     "title": "Rule out Oirschot",
+     "text": "The local history society of Oirschot has postcards of its arch from about 1925. The supports are as thick as walls and small arches join them. On the mystery photo the arch is slim and you can look between the thin posts. It is another design."
+    },
+    {
+     "title": "Follow the water under the bridge",
+     "text": "In the close-up the water beyond the bridge does not run to a point. The right bank swings across the view, so the canal turns left in the distance. On the 1935 map the canal at Oosterhout does the same, about 2 kilometres north of the bridge."
     }
    ],
    "rejected": [
@@ -3895,11 +3926,12 @@
     "Zoutkamp, Elburg, Middelharnis, Zierikzee: Commons views show bascule bridges, modern scenes or no bridge in frame.",
     "Harlingen, Stationsbrug: a postcard of about 1910 shows a flat bridge with the town right behind it.",
     "Dongen, Tilburg and Son: the 1935 maps show only movable bridges near their harbours.",
-    "Lieshout: its arch had small arches between bow and deck, not thin columns."
+    "Lieshout: its arch had small arches between bow and deck, not thin columns.",
+    "Oirschot: its arch had thick supports joined by small arches."
    ],
    "open": [
     "We need a photo of the Oosterhout harbour basin that looks towards the bridge.",
-    "What did the arch on the Eindhovensedijk in Oirschot look like? A photo could rule it out."
+    "The photo shows a working quay on the left. The 1935 map marks the loading place on the right. Was there an earlier quay on the west side?"
    ],
    "hints": [
     "Bridge historians: an early slender concrete or steel arch with ramps over a harbour channel, c. 1905-1925. Does this ring a bell?",
@@ -3937,6 +3969,10 @@
     {
      "label": "How the canal came to Oirschot (Oirschots Heem, PDF)",
      "url": "https://www.oirschotsheem.nl/pages/Wilhelminakanaal.pdf"
+    },
+    {
+     "label": "Postcard of the Oirschot arch, about 1925 (Heemkundekring De Heerlijkheid Oirschot)",
+     "url": "https://n2t.net/ark:86192/c47bb55a-8232-11e5-a0ac-733afd8e5c91"
     }
    ],
    "log": [
@@ -3963,10 +3999,14 @@
     {
      "date": "2026-12-22",
      "text": "The lead is stronger: only eight concrete bridges to check, three harbours ruled out, and a second picture of the Oosterhout arch. Oirschot remains as a weaker rival."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Oirschot ruled out by postcards of its bridge. The left turn of the canal beyond the bridge fits Oosterhout. One point does not fit yet: the quay on the left."
     }
    ],
    "board": {
-    "h": 1240,
+    "h": 1560,
     "nodes": [
      {
       "id": "my",
@@ -3975,7 +4015,7 @@
       "title": "The mystery photo",
       "state": "known",
       "x": 50,
-      "y": 1.7,
+      "y": 1.4,
       "w": 30
      },
      {
@@ -3985,7 +4025,7 @@
       "text": "Sailing barges were everywhere. They do not point to a place.",
       "state": "known",
       "x": 13,
-      "y": 4.3,
+      "y": 3.4,
       "w": 18
      },
      {
@@ -3995,7 +4035,7 @@
       "text": "Loading place at Oosterhout, in use from 1912: a barge and a bare dyke, but no bridge.",
       "state": "known",
       "x": 87,
-      "y": 4.3,
+      "y": 3.4,
       "w": 19
      },
      {
@@ -4005,7 +4045,7 @@
       "title": "The bridge, enlarged",
       "state": "known",
       "x": 50,
-      "y": 25.6,
+      "y": 20.3,
       "w": 20
      },
      {
@@ -4015,7 +4055,7 @@
       "title": "Bridge at Oosterhout, 1911",
       "state": "known",
       "x": 16,
-      "y": 25.6,
+      "y": 20.3,
       "w": 24
      },
      {
@@ -4025,7 +4065,7 @@
       "title": "The canal at Oosterhout, map view of 1935",
       "state": "known",
       "x": 84,
-      "y": 24.8,
+      "y": 19.7,
       "w": 22
      },
      {
@@ -4035,7 +4075,7 @@
       "text": "The same design of bridge, and a harbour basin in line with it. The spot is not proven.",
       "state": "likely",
       "x": 50,
-      "y": 47.0,
+      "y": 37.4,
       "w": 22
      },
      {
@@ -4045,7 +4085,7 @@
       "text": "Harlingen Oosterbrug: an iron lift bridge.",
       "state": "missing",
       "x": 16,
-      "y": 53.9,
+      "y": 42.8,
       "w": 19
      },
      {
@@ -4055,7 +4095,7 @@
       "text": "Gorinchem Lingehaven and Bussum harbour: town buildings stand behind, unlike the card.",
       "state": "missing",
       "x": 84,
-      "y": 54.7,
+      "y": 43.5,
       "w": 19
      },
      {
@@ -4064,19 +4104,19 @@
       "title": "The view north",
       "text": "A photo of the Oosterhout loading place that shows the bridge.",
       "state": "missing",
-      "x": 37,
-      "y": 82,
-      "w": 20
+      "x": 26,
+      "y": 84,
+      "w": 23
      },
      {
       "id": "m2",
       "kind": "missing",
-      "title": "The arch at Oirschot",
-      "text": "A weaker rival. A photo of this bridge could rule it out.",
+      "title": "The quay on the left",
+      "text": "The photo has a quay on the left. The 1935 map puts the loading place on the right.",
       "state": "missing",
-      "x": 62,
-      "y": 82,
-      "w": 20
+      "x": 74,
+      "y": 84,
+      "w": 23
      },
      {
       "id": "p2",
@@ -4085,18 +4125,28 @@
       "text": "The Oosterhout arch from close by: the same columns, a bare dyke and a wooden quay beyond.",
       "state": "known",
       "x": 16,
-      "y": 80,
+      "y": 56,
       "w": 20
      },
      {
       "id": "r3",
       "kind": "ruled",
       "title": "Ruled out",
-      "text": "Dongen, Tilburg and Son: only movable bridges near the harbour.",
+      "text": "Dongen, Tilburg and Son have only movable bridges near the harbour. The arch at Oirschot has thick supports.",
       "state": "missing",
       "x": 84,
-      "y": 80,
+      "y": 56,
       "w": 19
+     },
+     {
+      "id": "mn",
+      "kind": "photo",
+      "image": "map-1935-oosterhout-north.jpg",
+      "title": "The canal turns left",
+      "state": "known",
+      "x": 50,
+      "y": 54,
+      "w": 20
      }
     ],
     "links": [
@@ -4161,18 +4211,6 @@
       "style": "dashed"
      },
      {
-      "a": "nm",
-      "b": "m1",
-      "label": "",
-      "style": "missing"
-     },
-     {
-      "a": "nm",
-      "b": "m2",
-      "label": "",
-      "style": "missing"
-     },
-     {
       "a": "p2",
       "b": "nm",
       "label": "dyke and quay",
@@ -4183,6 +4221,24 @@
       "b": "r3",
       "label": "",
       "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "mn",
+      "label": "same bend",
+      "style": "dashed"
+     },
+     {
+      "a": "mn",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "mn",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
      }
     ]
    }
