@@ -7550,10 +7550,12 @@
     "Pelgrimvaderskerk, Delfshaven: an 18th-century front, not Gothic.",
     "Strijen, Sint-Lambertuskerk: the closest look-alike. But a photo of 1930 shows no door under the choir windows, and the later door is much smaller than ours.",
     "Barendrecht: large windows with four lights, and the door is on another side.",
-    "Poortugaal and Spijkenisse: no door under a choir window in the photos we found."
+    "Poortugaal and Spijkenisse: no door under a choir window in the photos we found.",
+    "Linschoten, Sint Janskerk: there is an arch under a choir window, but it is bricked up. The windows have round tops and there is no stone door frame.",
+    "Less likely: the Janskerk in Utrecht and the churches of Ridderkerk, Westbroek and IJsselstein. We saw no matching door in the photos we found."
    ],
    "open": [
-    "Old brick churches not checked well yet: Delft, IJsselmonde, Ridderkerk, Maassluis and most of the province of Utrecht.",
+    "Old brick churches not checked well yet: Delft, IJsselmonde, Maassluis, Montfoort, Amersfoort, Rhenen and many villages in the province of Utrecht.",
     "Was the outside of the church in Doorn ever rebuilt? An old photo with a stepped buttress would change our mind."
    ],
    "hints": [
@@ -7589,6 +7591,10 @@
     {
      "date": "2026-12-22",
      "text": "Doorn is the closest look-alike so far, with a door under a choir window. The buttress is different, so we do not count it as a match."
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Another round, mostly in the province of Utrecht. Five more churches compared, no match. For many others we found no photo of the right side."
     }
    ],
    "board": {
