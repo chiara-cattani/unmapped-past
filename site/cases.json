@@ -1278,6 +1278,206 @@
    }
   },
   {
+   "id": "155580",
+   "slug": "155580-mill-behind-the-new-train",
+   "title": "The Mill behind the New Train",
+   "place": "Hilmahuister mill, Visvliet, Groningen",
+   "status": "strong-candidate",
+   "status_note": "Train, line, mill type and map all fit one place. We have no photo of this mill from the 1980s yet, so it stays a hypothesis.",
+   "forum": "https://commons.wikimedia.org/wiki/File:HUA-155580-Afbeelding_van_het_diesel-hydraulische_treinstel_nr._3212_(DH_2,_serie_3200)_van_de_N.S.jpg",
+   "source_label": "Original archive record (Wikimedia Commons)",
+   "summary": "The railways photographed their new diesel train in 1982 or 1983, with a mill beside the track. The record gives the number of the train, but not the place. The line it ran on leads to a mill on the border of Groningen and Friesland.",
+   "images": [
+    {
+     "file": "mystery-155580-train-mill.jpg",
+     "caption": "The mystery photo: trainset 3212 on a single track, with a thatched mill in the meadow behind it.",
+     "credit": "Nederlandse Spoorwegen, 1982-1983, Het Utrechts Archief no. 155580, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-155580-Afbeelding_van_het_diesel-hydraulische_treinstel_nr._3212_(DH_2,_serie_3200)_van_de_N.S.jpg",
+     "pins": []
+    },
+    {
+     "file": "mystery-155580-detail.jpg",
+     "caption": "The mill from the mystery photo, enlarged.",
+     "credit": "Nederlandse Spoorwegen, 1982-1983, Het Utrechts Archief no. 155580, CC0, our crop",
+     "source": "https://commons.wikimedia.org/wiki/File:HUA-155580-Afbeelding_van_het_diesel-hydraulische_treinstel_nr._3212_(DH_2,_serie_3200)_van_de_N.S.jpg",
+     "pins": [
+      {
+       "x": 6,
+       "y": 43,
+       "label": "Striped rod behind the cap"
+      },
+      {
+       "x": 74,
+       "y": 47,
+       "label": "Openings near the tip of the sail"
+      },
+      {
+       "x": 31,
+       "y": 52,
+       "label": "White band under the cap"
+      },
+      {
+       "x": 28,
+       "y": 79,
+       "label": "Door with white posts, cut into the thatch"
+      }
+     ]
+    },
+    {
+     "file": "visvliet-hilmahuister-2010.jpg",
+     "caption": "The Hilmahuister mill at Visvliet in January 2010. The cap is turned the other way, but the same details return.",
+     "credit": "Brimz, 2010, via Wikimedia Commons, CC BY-SA 3.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Hilmahuistermolen_1.jpg",
+     "pins": [
+      {
+       "x": 74,
+       "y": 39,
+       "label": "Striped rod behind the cap"
+      },
+      {
+       "x": 38,
+       "y": 6,
+       "label": "Openings near the tip of the sail"
+      },
+      {
+       "x": 39,
+       "y": 49,
+       "label": "White band under the cap"
+      },
+      {
+       "x": 44,
+       "y": 80,
+       "label": "Door with white posts, cut into the thatch"
+      }
+     ]
+    },
+    {
+     "file": "visvliet-hilmahuister-2014.jpg",
+     "caption": "The same mill in 2014. The small window beside the door cannot be made out in the mystery photo.",
+     "credit": "Uberprutser, 2014, via Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Hilmahuistermolen,_Visvliet_5.jpg",
+     "pins": []
+    },
+    {
+     "file": "visvliet-map-1980.jpg",
+     "caption": "Visvliet on the topographic map shown for 1980. The mill symbol stands just north of the railway. A photographer south of the track has the train in front and the mill behind it. The red circle marks the published position of the mill.",
+     "credit": "Kadaster, via Topotijdreis; our crop and circle",
+     "source": "https://www.topotijdreis.nl/",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Beside the Groningen - Leeuwarden railway, south of Visvliet"
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The Hilmahuister mill, built in 1868",
+     "note": "The train is trainset 3212, according to the archive."
+    },
+    "when": {
+     "state": "known",
+     "answer": "1982 or 1983, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Which mill stands behind the train?",
+     "options": [
+      {
+       "name": "Hilmahuister mill, Visvliet, Groningen",
+       "verdict": "prime",
+       "why": "It stands about 80 metres north of a line where these trains ran from March 1982, and its details fit."
+      },
+      {
+       "name": "Koningslaagte, Zuidwolde (Groningen)",
+       "verdict": "unlikely",
+       "why": "The same kind of mill, but almost 300 metres from the track, with sheds, a house and trees around it."
+      },
+      {
+       "name": "De Zwakkenburger, Niezijl",
+       "verdict": "eliminated",
+       "why": "Close to the same railway, but clad in boards instead of thatch."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The train is brand new. This series was built in 1981 and 1982 for the quiet lines in the north.",
+    "The mill is an eight-sided polder mill in thatch, standing on the ground, without a stage.",
+    "The sails have shutters instead of cloth. The striped rod at the back works those shutters.",
+    "Behind the mill there is only open land, with a thin row of trees in the mist."
+   ],
+   "steps": [
+    {
+     "title": "Ask where the train ran",
+     "text": "The first of these trains ran between Groningen and Delfzijl in November 1981. The line to Leeuwarden followed in March 1982, and the one to Nieuweschans in May."
+    },
+    {
+     "title": "Look for mills beside those lines",
+     "text": "We compared mills within 900 metres of the northern railways. Most have another base, other cladding or buildings around them."
+    },
+    {
+     "title": "Solve the problem of the sails",
+     "text": "A photo of 1969 shows this mill without shutters on its sails, and that seemed to rule it out. But a storm damaged the mill in 1972, and in the restoration that began in 1975 it got new sails with shutters."
+    },
+    {
+     "title": "Check the map",
+     "text": "The map shows the mill just north of the railway in open meadows, with no house beside it. That is the scene in the photo."
+    }
+   ],
+   "rejected": [
+    "Koningslaagte at Zuidwolde: too far from the track and not in open land.",
+    "De Zwakkenburger at Niezijl: boards, not thatch.",
+    "The Westerhorner mill: raised ground with buildings and a sluice."
+   ],
+   "open": [
+    "The row of trees in the background has not been matched yet.",
+    "A photo of this mill from about 1978 to 1990 would settle it.",
+    "A check by the archive or someone who knows Visvliet."
+   ],
+   "hints": [
+    "Did you live near Visvliet around 1982, or take the train to Leeuwarden? Look at the trees behind the mill and tell us if you recognise them."
+   ],
+   "evidence": [
+    {
+     "label": "Original archive record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:HUA-155580-Afbeelding_van_het_diesel-hydraulische_treinstel_nr._3212_(DH_2,_serie_3200)_van_de_N.S.jpg"
+    },
+    {
+     "label": "Where the Wadloper trains ran from 1981 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/D%C3%BCwag_Wadloper"
+    },
+    {
+     "label": "History of the Hilmahuister mill, with the storm of 1972 and the restoration (IVN, PDF)",
+     "url": "https://ivn.nl/app/uploads/sites/124/2024/07/Poldermolen-de-Hilmahuister.pdf"
+    },
+    {
+     "label": "The mill in 2010",
+     "url": "https://commons.wikimedia.org/wiki/File:Hilmahuistermolen_1.jpg"
+    },
+    {
+     "label": "The mill in 2014",
+     "url": "https://commons.wikimedia.org/wiki/File:Hilmahuistermolen,_Visvliet_5.jpg"
+    },
+    {
+     "label": "The mill in 1969, without shutters",
+     "url": "https://commons.wikimedia.org/wiki/File:Watermolen_Hilmahuistermolenpolder_-_Visvliet_-_20242619_-_RCE.jpg"
+    },
+    {
+     "label": "Topotijdreis (Kadaster): choose 1980 and Visvliet",
+     "url": "https://www.topotijdreis.nl/"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among photos of mills without a place on Wikimedia Commons. Train line, restoration and map point to the Hilmahuister mill at Visvliet."
+    }
+   ]
+  },
+  {
    "id": "8474",
    "slug": "8474-dirksland-boezem",
    "title": "The Bridge with Two Arches",
