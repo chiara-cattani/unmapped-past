@@ -10768,6 +10768,10 @@
     {
      "title": "Look from above",
      "text": "We could not pick out the well on the current aerial photo. Trees may hide it, or it may be gone."
+    },
+    {
+     "title": "Find the well in another photo",
+     "text": "A photo on Pinterest with the title 'Waterput in Bronkhorst' shows the same well: the same roller, chain, posts and bench. It supports the village, but it does not name the terrace."
     }
    ],
    "rejected": [],
@@ -10782,12 +10786,20 @@
     {
      "label": "Original photo record (heritage agency image bank)",
      "url": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/c3a40a98-96a4-1e91-0e96-c0cd8f34b25a"
+    },
+    {
+     "label": "Another photo of the same well (Pinterest)",
+     "url": "https://www.pinterest.com/pin/443323157046914438/"
     }
    ],
    "log": [
     {
      "date": "2026-12-23",
      "text": "Case opened from the agency's own list of search pictures."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Added the full-size photo and a new finding."
     }
    ],
    "map": {
@@ -10809,7 +10821,7 @@
    "images": [
     {
      "file": "mystery-jmel0421-iron-pump.jpg",
-     "caption": "The mystery photo, 7 March 2020.",
+     "caption": "The mystery photo, 7 March 2020. We blurred the number plate of the car.",
      "credit": "Jur Mellema, 7 March 2020, Rijksdienst voor het Cultureel Erfgoed no. JMel-0421, CC BY-SA 4.0",
      "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/9600c134-7eb7-a1a3-be8c-e5519da281a3",
      "pins": [
@@ -10821,7 +10833,7 @@
       {
        "x": 88.5,
        "y": 31.5,
-       "label": "Sign on two posts, not readable"
+       "label": "Sign: boules court 'Elting-Hof'"
       },
       {
        "x": 82,
@@ -10839,6 +10851,12 @@
        "label": "Small wooden bridge over a ditch"
       }
      ]
+    },
+    {
+     "file": "mystery-jmel0421-sign.jpg",
+     "caption": "The sign beside the field, enlarged: 'Jeu de boules baan, Elting-Hof'.",
+     "credit": "Jur Mellema, 7 March 2020, Rijksdienst voor het Cultureel Erfgoed no. JMel-0421, CC BY-SA 4.0",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/9600c134-7eb7-a1a3-be8c-e5519da281a3"
     },
     {
      "file": "wittelte-brinkje-aerial.jpg",
@@ -10881,6 +10899,10 @@
     {
      "title": "Check the village green",
      "text": "A local history site mentions big boulders on the village green. The surroundings on the aerial photo do not seem to fit."
+    },
+    {
+     "title": "Read the sign",
+     "text": "In the full-size photo the sign can be read: 'Jeu de boules baan, Elting-Hof'. So the name in the record is right, and the court lies beside this field."
     }
    ],
    "rejected": [],
@@ -10904,6 +10926,10 @@
     {
      "date": "2026-12-23",
      "text": "Case opened from the agency's own list of search pictures."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Added the full-size photo and a new finding."
     }
    ],
    "map": {
