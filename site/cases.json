@@ -5118,6 +5118,357 @@
    }
   },
   {
+   "id": "1572-11-038",
+   "slug": "1572-11-038-church-with-the-striped-tower",
+   "title": "The Church with the Striped Tower",
+   "place": "St. Lambertus church, Rosmalen, Noord-Brabant",
+   "status": "strong-candidate",
+   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://www.bhic.nl/memorix/images/search/?q=1572-11-038",
+   "source_label": "Original photo record (BHIC archive)",
+   "summary": "A brick church with light and dark bands stands next to a house. The archive in Den Bosch has the photo without a place, and asks: does anyone know where this is?",
+   "images": [
+    {
+     "file": "mystery-1572-11-038-church.jpg",
+     "caption": "The mystery photo. The record gives a question mark as the place.",
+     "credit": "Photo C.J.A. van Helvoort, collection BHIC no. 1572-11-038",
+     "source": "https://www.bhic.nl/memorix/images/search/?q=1572-11-038",
+     "pins": [
+      {
+       "x": 40.6,
+       "y": 19.5,
+       "label": "Clock at the foot of the spire"
+      },
+      {
+       "x": 5.2,
+       "y": 36.5,
+       "label": "Small open bell turret"
+      },
+      {
+       "x": 37.2,
+       "y": 32.5,
+       "label": "Two pointed bell openings"
+      },
+      {
+       "x": 40.0,
+       "y": 70.0,
+       "label": "Light and dark bands in the brick"
+      },
+      {
+       "x": 5.7,
+       "y": 82.0,
+       "label": "Shed with a barred window"
+      }
+     ]
+    },
+    {
+     "file": "rosmalen-lambertus-near.jpg",
+     "caption": "The church of St. Lambertus in Rosmalen, from nearly the same spot.",
+     "credit": "Photographer not named, undated, collection BHIC no. 1938-392-00019",
+     "source": "https://www.bhic.nl/memorix/images/search/?q=1938-392-00019",
+     "pins": [
+      {
+       "x": 68.4,
+       "y": 23.2,
+       "label": "Clock at the foot of the spire"
+      },
+      {
+       "x": 13.5,
+       "y": 42.5,
+       "label": "Small open bell turret"
+      },
+      {
+       "x": 63.0,
+       "y": 37.0,
+       "label": "Two pointed bell openings"
+      },
+      {
+       "x": 67.7,
+       "y": 72.0,
+       "label": "Light and dark bands in the brick"
+      },
+      {
+       "x": 11.3,
+       "y": 86.0,
+       "label": "Shed with a barred window"
+      }
+     ]
+    },
+    {
+     "file": "rosmalen-lambertus-compare.jpg",
+     "caption": "Left: the mystery photo. Right: the labelled photo of Rosmalen.",
+     "credit": "Details of BHIC nos. 1572-11-038 (C.J.A. van Helvoort) and 1938-392-00019",
+     "source": "https://www.bhic.nl/memorix/images/search/?q=1938-392-00019",
+     "pins": []
+    },
+    {
+     "file": "rosmalen-lambertus-street.jpg",
+     "caption": "The same church in Rosmalen, seen from further away.",
+     "credit": "Photographer not named, undated, collection BHIC no. 1938-392-00017",
+     "source": "https://www.bhic.nl/memorix/images/search/?q=1938-392-00017",
+     "pins": [
+      {
+       "x": 71.5,
+       "y": 19.4,
+       "label": "Clock at the foot of the spire"
+      },
+      {
+       "x": 41.6,
+       "y": 35.0,
+       "label": "Small open bell turret"
+      },
+      {
+       "x": 69.0,
+       "y": 29.4,
+       "label": "Two pointed bell openings"
+      },
+      {
+       "x": 71.5,
+       "y": 53.8,
+       "label": "Light and dark bands in the brick"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The church of St. Lambertus in Rosmalen",
+     "note": "Rosmalen lies next to Den Bosch."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A church and part of a house",
+     "note": ""
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Before 1968",
+     "note": "The photographer died in 1967. Nothing in the record is more exact."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which church is it?",
+     "options": [
+      {
+       "name": "The church of St. Lambertus in Rosmalen",
+       "verdict": "prime",
+       "why": "The same tower, clock, bell turret, brick bands and shed, from almost the same spot."
+      },
+      {
+       "name": "The old church of Duizel",
+       "verdict": "unlikely",
+       "why": "A reader of the archive's site wondered about its demolished tower. We found no reason to link it to this photo."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The lower part of the tower has light and dark bands, the upper part does not.",
+    "The clock sits on the spire itself, not on the tower wall.",
+    "A small shed with a barred window stands in front of the church."
+   ],
+   "steps": [
+    {
+     "title": "Go through the churches of Brabant",
+     "text": "The photographer worked in Noord-Brabant. So we looked at labelled photos of about 40 churches there, in the same archive."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Only Rosmalen had this tower. One photo was taken from almost the same spot: even the shed with the barred window is there. An old postcard with the words R.K. Kerk te Rosmalen shows the same building from the other side."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "When was the photo taken?",
+    "What was the house on the right?"
+   ],
+   "hints": [
+    "Do you know Rosmalen? The house on the right has letters on the wall that begin with S."
+   ],
+   "evidence": [
+    {
+     "label": "The photo at the archive BHIC",
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1572-11-038"
+    },
+    {
+     "label": "Labelled photo of the Rosmalen church, seen from nearly the same spot",
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1938-392-00019"
+    },
+    {
+     "label": "Another labelled photo of the church",
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1938-392-00017"
+    },
+    {
+     "label": "Old postcard: R.K. Kerk te Rosmalen, about 1919",
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1920-004701"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found in the collection of the BHIC with a question mark as the place. A labelled photo from almost the same spot gives Rosmalen."
+    }
+   ],
+   "board": {
+    "h": 1300,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-1572-11-038-church.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "A church next to a house. Does anyone know where this is?",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "rosmalen-lambertus-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 83,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r1",
+      "kind": "photo",
+      "image": "rosmalen-lambertus-near.jpg",
+      "title": "Rosmalen, with a name",
+      "state": "known",
+      "x": 83,
+      "y": 33,
+      "w": 25
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same tower, clock, turret, brick bands and shed.",
+      "title": "The church of St. Lambertus in Rosmalen",
+      "state": "likely",
+      "x": 50,
+      "y": 45,
+      "w": 24
+     },
+     {
+      "id": "r2",
+      "kind": "photo",
+      "image": "rosmalen-lambertus-street.jpg",
+      "title": "The same church from the street",
+      "state": "known",
+      "x": 83,
+      "y": 67,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer lived from 1883 to 1967. The record gives no date for the photo.",
+      "title": "When was the photo taken?",
+      "state": "missing",
+      "x": 17,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The archive or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     },
+     {
+      "id": "ho",
+      "kind": "missing",
+      "text": "Letters on the wall begin with S. The rest is behind the leaves.",
+      "title": "The house on the right",
+      "state": "missing",
+      "x": 17,
+      "y": 33,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r1",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "nm",
+      "label": "name on the record",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "r2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "my",
+      "b": "ho",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   },
+   "map": {
+    "lat": 51.7165,
+    "lon": 5.3655
+   }
+  },
+  {
    "id": "20511247",
    "slug": "20511247-pump-of-1799",
    "title": "The Pump of 1799",
