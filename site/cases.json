@@ -8860,12 +8860,12 @@
    "id": "20467213",
    "slug": "20467213-church-on-the-mound",
    "title": "The Church on the Mound",
-   "place": "Possibly Friens, Friesland (not proven)",
-   "status": "open",
-   "status_note": "One possible answer: Friens in Friesland. The church is almost a silhouette, so we cannot be sure.",
+   "place": "Friens, Friesland",
+   "status": "strong-candidate",
+   "status_note": "A photo from the same field shows the same outline. We think this one is found, but nobody independent has checked it yet.",
    "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "A small church hides behind trees on a mound in the fields. The archive calls it 'View of the terp' and gives no place. Only the spire and the roof stand out against the sky.",
+   "summary": "A small church hides behind trees on a mound in the fields. The record calls it 'View of the terp' and gives no place. A photo of 2023, taken from the same side, shows the same church and the same barn: this is Friens.",
    "images": [
     {
      "file": "mystery-20467213-terp.jpg",
@@ -8875,20 +8875,70 @@
      "pins": [
       {
        "x": 46.5,
-       "y": 30,
+       "y": 32.2,
        "label": "Thin spire"
       },
       {
-       "x": 43.5,
-       "y": 48,
+       "x": 46.8,
+       "y": 38.6,
+       "label": "White ledge under the spire"
+      },
+      {
+       "x": 44.2,
+       "y": 48.9,
        "label": "White edge that ends in a knob"
       },
       {
-       "x": 75,
-       "y": 62,
-       "label": "A terp, a mound made by people"
+       "x": 33.5,
+       "y": 51.1,
+       "label": "End of the church roof"
+      },
+      {
+       "x": 10.8,
+       "y": 56.9,
+       "label": "Roof of a large barn"
       }
      ]
+    },
+    {
+     "file": "friens-view-2023.jpg",
+     "caption": "Friens in 2023, seen from the same side.",
+     "credit": "RomkeHoekstra, 2023, via Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:2023_Sicht_op_Friens.jpg",
+     "pins": [
+      {
+       "x": 46.6,
+       "y": 30.0,
+       "label": "Thin spire"
+      },
+      {
+       "x": 46.7,
+       "y": 40.1,
+       "label": "White ledge under the spire"
+      },
+      {
+       "x": 43.9,
+       "y": 57.6,
+       "label": "White edge that ends in a knob"
+      },
+      {
+       "x": 33.9,
+       "y": 56.5,
+       "label": "End of the church roof"
+      },
+      {
+       "x": 11.2,
+       "y": 69.1,
+       "label": "Roof of a large barn"
+      }
+     ]
+    },
+    {
+     "file": "friens-compare-2023.jpg",
+     "caption": "Above: the mystery photo. Below: 2023, at the same scale. Spire, church roof and barn stand in the same places.",
+     "credit": "Klaas Uilkema (above), Rijksdienst voor het Cultureel Erfgoed no. 20467213, and RomkeHoekstra, 2023 (below), CC BY-SA 4.0, our comparison",
+     "source": "https://commons.wikimedia.org/wiki/File:2023_Sicht_op_Friens.jpg",
+     "pins": []
     },
     {
      "file": "friens-compare-20467213.jpg",
@@ -8929,7 +8979,7 @@
     },
     {
      "file": "friens-terp-2026.jpg",
-     "caption": "The mound of Friens in 2026, seen from another side. The church looks longer here.",
+     "caption": "The mound of Friens in 2026, seen from another side. From here the church looks longer.",
      "credit": "Agnes Monkelbaan, 2026, via Wikimedia Commons, CC BY-SA 4.0",
      "source": "https://commons.wikimedia.org/wiki/File:Friens,_terpdorp_in_de_gemeente_Leeuwarden._23-03-2026._(actm.)_14.jpg",
      "pins": []
@@ -8938,8 +8988,8 @@
    "envelope": {
     "where": {
      "state": "likely",
-     "answer": "Perhaps Friens",
-     "note": "Not proven yet."
+     "answer": "The church of Friens",
+     "note": "Seen from the fields on the north-west side."
     },
     "what": {
      "state": "known",
@@ -8958,8 +9008,8 @@
      "options": [
       {
        "name": "Friens, Friesland",
-       "verdict": "possible",
-       "why": "The spire, the ledge under it and the white edge look the same. The church seems too short, though."
+       "verdict": "prime",
+       "why": "From the same field, the spire, the ledge, the white edge, the church roof and the barn all line up."
       },
       {
        "name": "Idaard, Friesland",
@@ -8990,23 +9040,32 @@
     },
     {
      "title": "Look for what does not fit",
-     "text": "The church looks shorter than Friens does from the side. The angle and the trees may explain that, but we have not tested it."
+     "text": "The church first looked too short. That was because we compared it with a photo from another side."
+    },
+    {
+     "title": "Stand in the same field",
+     "text": "A photo of 2023 was taken from almost the same spot. At the same scale, the barn, the end of the church roof and the spire fall in the same places. The trees are different, and one more barn on the right is not visible in the old photo."
     }
    ],
    "rejected": [
     "Less likely: Idaard and Roordahuizum, two churches nearby. Their towers have another shape."
    ],
    "open": [
-    "An old photo of Friens from the fields to the north-west.",
-    "Other Frisian churches with a thin spire. We have compared only a few."
+    "A check by someone from Friens or a local history group.",
+    "When was the photo taken?",
+    "The photo is not in the public image bank of the Heritage Agency, so we could only read the copy of the record on Wikimedia Commons."
    ],
    "hints": [
-    "Do you live near Friens? A photo from the fields to the north-west would help a lot."
+    "Do you live near Friens? Tell us if we are right, and if you know when these trees stood there."
    ],
    "evidence": [
     {
      "label": "Original photo record (Wikimedia Commons)",
      "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 2023, view of Friens",
+     "url": "https://commons.wikimedia.org/wiki/File:2023_Sicht_op_Friens.jpg"
     },
     {
      "label": "Photo of 1989, church of Friens",
@@ -9025,10 +9084,14 @@
     {
      "date": "2026-12-22",
      "text": "Case opened. Friens is a possible answer, but the photo shows too little to be sure."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "A photo of 2023 from the same field shows the same outline. Friens goes from possible to prime suspect."
     }
    ],
    "board": {
-    "h": 1240,
+    "h": 1500,
     "nodes": [
      {
       "id": "my",
@@ -9056,9 +9119,9 @@
       "image": "friens-compare-20467213.jpg",
       "title": "Side by side",
       "state": "known",
-      "x": 76,
-      "y": 2,
-      "w": 24
+      "x": 83,
+      "y": 48,
+      "w": 22
      },
      {
       "id": "u",
@@ -9067,7 +9130,7 @@
       "title": "Same collection: Friens",
       "state": "known",
       "x": 14,
-      "y": 31,
+      "y": 26,
       "w": 17
      },
      {
@@ -9076,18 +9139,18 @@
       "image": "friens-church-1989.jpg",
       "title": "Friens, 1989",
       "state": "known",
-      "x": 80,
-      "y": 40,
-      "w": 18
+      "x": 83,
+      "y": 62,
+      "w": 17
      },
      {
       "id": "fr",
       "kind": "note",
-      "text": "Same outline, but the church seems too short.",
+      "text": "Same outline from the same field, barn included.",
       "title": "Friens, Friesland",
       "state": "likely",
       "x": 46,
-      "y": 40,
+      "y": 46,
       "w": 22
      },
      {
@@ -9097,7 +9160,7 @@
       "title": "The mound of Friens, 2026",
       "state": "known",
       "x": 46,
-      "y": 58,
+      "y": 61,
       "w": 26
      },
      {
@@ -9107,18 +9170,38 @@
       "title": "Set aside",
       "state": "missing",
       "x": 14,
-      "y": 66,
+      "y": 70,
       "w": 21
      },
      {
       "id": "miss",
       "kind": "missing",
-      "text": "The same side, from the fields, would decide it.",
-      "title": "A view from the north-west",
+      "text": "Someone from Friens still has to agree.",
+      "title": "Independent check",
       "state": "missing",
       "x": 46,
-      "y": 83,
+      "y": 85,
       "w": 25
+     },
+     {
+      "id": "v23",
+      "kind": "photo",
+      "image": "friens-view-2023.jpg",
+      "title": "The same field, 2023",
+      "state": "known",
+      "x": 78,
+      "y": 2,
+      "w": 28
+     },
+     {
+      "id": "c23",
+      "kind": "photo",
+      "image": "friens-compare-2023.jpg",
+      "title": "Above and below, same scale",
+      "state": "known",
+      "x": 80,
+      "y": 19,
+      "w": 24
      }
     ],
     "links": [
@@ -9130,15 +9213,39 @@
      },
      {
       "a": "my",
+      "b": "v23",
+      "label": "same place to stand",
+      "style": "solid"
+     },
+     {
+      "a": "v23",
+      "b": "c23",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "c23",
+      "b": "fr",
+      "label": "everything lines up",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "fr",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "fr",
       "b": "cmp",
-      "label": "enlarged",
+      "label": "same outline",
       "style": "solid"
      },
      {
       "a": "cmp",
       "b": "r89",
-      "label": "same outline",
-      "style": "dashed"
+      "label": "",
+      "style": "solid"
      },
      {
       "a": "rec",
@@ -9148,18 +9255,6 @@
      },
      {
       "a": "u",
-      "b": "fr",
-      "label": "",
-      "style": "dashed"
-     },
-     {
-      "a": "r89",
-      "b": "fr",
-      "label": "",
-      "style": "dashed"
-     },
-     {
-      "a": "my",
       "b": "fr",
       "label": "",
       "style": "dashed"
