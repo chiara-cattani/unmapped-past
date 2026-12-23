@@ -10668,10 +10668,10 @@
    "title": "The Church on the Mound",
    "place": "Friens, Friesland",
    "status": "strong-candidate",
-   "status_note": "A photo from the same field shows the same outline. We think this one is found, but nobody independent has checked it yet.",
+   "status_note": "This was already known. A book of 1991 prints the same photo with the name Friens. We found the place another way and saw this later.",
    "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "A small church hides behind trees on a mound in the fields. The record calls it 'View of the terp' and gives no place. A photo of 2023, taken from the same side, shows the same church and the same barn: this is Friens.",
+   "summary": "A small church hides behind trees on a mound in the fields. The record calls it 'View of the terp' and gives no place. The answer was already in a book of 1991: this is Friens.",
    "images": [
     {
      "file": "mystery-20467213-terp.jpg",
@@ -10851,15 +10851,19 @@
     {
      "title": "Stand in the same field",
      "text": "A photo of 2023 was taken from almost the same spot. At the same scale, the barn, the end of the church roof and the spire fall in the same places. The trees are different, and one more barn on the right is not visible in the old photo."
+    },
+    {
+     "title": "Look for the same photo elsewhere",
+     "text": "An image search led to a book about Klaas Uilkema, who studied old farmhouses. It prints this photo with the caption \"View of the terp village Friens\". It also says that he was buried in the churchyard there."
     }
    ],
    "rejected": [
     "Less likely: Idaard and Roordahuizum, two churches nearby. Their towers have another shape."
    ],
    "open": [
-    "The same photo is printed in a book of 1991 about the farm researcher Klaas Uilkema. We have not read its caption yet, so the place may have been named before.",
     "A check by someone from Friens or a local history group.",
-    "When was the photo taken?"
+    "When was the photo taken?",
+    "Who took the photo? The record names Klaas Uilkema, the book only names the foundation SHBO."
    ],
    "hints": [
     "Do you live near Friens? Tell us if we are right, and if you know when these trees stood there."
@@ -10884,6 +10888,10 @@
     {
      "label": "Photo of 2026, the mound of Friens",
      "url": "https://commons.wikimedia.org/wiki/File:Friens,_terpdorp_in_de_gemeente_Leeuwarden._23-03-2026._(actm.)_14.jpg"
+    },
+    {
+     "label": "The same photo in a book by E.L. van Olst, 1991, at the end of chapter 1 (DBNL)",
+     "url": "https://www.dbnl.org/tekst/olst003uilk02_01/olst003uilk02_01_0003.php"
     }
    ],
    "log": [
@@ -10894,6 +10902,10 @@
     {
      "date": "2026-12-23",
      "text": "A photo of 2023 from the same field shows the same outline. Friens goes from possible to prime suspect."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Correction: a book of 1991 already named the place."
     }
    ],
    "board": {
