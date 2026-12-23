@@ -54,6 +54,7 @@ class DataTests(unittest.TestCase):
         for c in DATA["cases"]:
             if c["status"] == "confirmed":
                 self.assertTrue(c.get("reviewed_by"), f"{c['id']} confirmed without reviewed_by")
+                self.assertTrue(c["reviewed_by"]["date"] and c["reviewed_by"]["text"], c["id"])
 
     def test_every_image_has_credit_source_and_safe_name(self):
         for c in DATA["cases"]:
@@ -176,6 +177,8 @@ class BuildTests(unittest.TestCase):
 
     def test_review_requests_are_visible_and_not_called_solved(self):
         for c in DATA["cases"]:
+            if c["status"] == "confirmed":
+                self.assertIn("review done", (self.out / f"{c['slug']}.html").read_text(encoding="utf-8"), c["id"])
             if c.get("review"):
                 self.assertNotEqual(c["status"], "confirmed", c["id"])
                 self.assertIn("Waiting for confirmation", (self.out / f"{c['slug']}.html").read_text(encoding="utf-8"))

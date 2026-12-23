@@ -253,3 +253,4 @@ repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#000
 @media(max-width:760px){.mapboard{aspect-ratio:auto;border-width:5px;padding:8px 8px 18px}.nlmap{position:relative;left:0!important;top:0!important;width:100%!important}
 .mapboard .strings,.mcard{display:none!important}
 .colds{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 14px;padding-top:26px}.cold{position:relative;left:0!important;top:0!important;width:44%;transform:rotate(var(--tilt))}.cold:hover,.cold:focus{transform:none}}
+.review.done{background:#eaf3e6;border:2px solid var(--green)}.review.done b{color:var(--green)}

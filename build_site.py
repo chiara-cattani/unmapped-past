@@ -121,6 +121,8 @@ def stamp(status):
 
 def review_html(c):
     """Shown while a finding is with an archive or a local expert."""
+    if c["status"] == "confirmed":
+        return f"<aside class='review done'><b>{T('Confirmed')}</b><p>{E(c['reviewed_by']['text'])}</p></aside>"
     if not c.get("review"):
         return ""
     return f"<aside class='review'><b>{T('Waiting for confirmation')}</b><p>{E(c['review']['text'])}</p></aside>"

@@ -14,8 +14,8 @@
    "slug": "20501271-gable-of-1715",
    "title": "The Gable of 1715",
    "place": "Marktstraat 6, Bolsward, Friesland",
-   "status": "strong-candidate",
-   "status_note": "The whole front matches detail by detail. We consider this one found, and wait for an independent check.",
+   "status": "confirmed",
+   "status_note": "Solved. The match was checked by people who had nothing to do with our search.",
    "forum": "https://commons.wikimedia.org/wiki/File:Woning_met_ornamenten,_bekroning_1715_-_Unknown_-_20501271_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A richly decorated house, half hidden behind leaves, photographed in 1942. The record says only 'Friesland, city unknown'. The house still stands, on the Marktstraat in Bolsward.",
@@ -96,7 +96,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Marktstraat 6, Bolsward",
      "note": "National monument no. 9854."
     },
@@ -158,7 +158,6 @@
     "Leeuwarden, Weerd 11: right year, wrong gable."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or someone who knows Bolsward.",
     "The top of the gable cannot be compared: it is outside the 1942 picture."
    ],
    "hints": [
@@ -194,6 +193,10 @@
     {
      "date": "2026-12-22",
      "text": "Found among the unidentified locations in Friesland on Wikimedia Commons. Matched through the 1930 inventory and four dated photos."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The heritage agency and the municipal archive of Súdwest-Fryslân confirm the address. Case solved."
     }
    ],
    "board": {
@@ -254,17 +257,17 @@
       "kind": "note",
       "title": "Marktstraat 6",
       "text": "Same window, garlands, door and neighbours.",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 55,
       "w": 20
      },
      {
       "id": "rv",
-      "kind": "missing",
-      "title": "Independent check",
-      "text": "Someone who knows Bolsward still has to agree.",
-      "state": "missing",
+      "kind": "note",
+      "title": "Independent check: yes",
+      "text": "The heritage agency and the municipal archive both agree.",
+      "state": "known",
       "x": 50,
       "y": 80,
       "w": 24
@@ -317,17 +320,17 @@
       "a": "nm",
       "b": "rv",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
-   },
-   "review": {
-    "asked": "2026-12-22",
-    "text": "On 22 December 2026 we sent our finding to the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, and to De Tiid, the museum and archive of Bolsward. No answer yet. The answer will appear here, also if it proves us wrong."
    },
    "map": {
     "lat": 53.0652,
     "lon": 5.53
+   },
+   "reviewed_by": {
+    "date": "2026-12-23",
+    "text": "Two independent checks on 23 December 2026: the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, and the municipal archive of Súdwest-Fryslân both confirm that this is Marktstraat 6 in Bolsward."
    }
   },
   {
@@ -335,8 +338,8 @@
    "slug": "20501275-year-above-the-window",
    "title": "The Year above the Window",
    "place": "Jongemastraat 9, Bolsward, Friesland",
-   "status": "strong-candidate",
-   "status_note": "Old and recent photos show the same house, down to the carving. The heritage agency has not confirmed it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The match was checked by people who had nothing to do with our search.",
    "forum": "https://commons.wikimedia.org/wiki/File:Bewerkte_gevel,_1740_-_Unknown_-_20501275_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A small house with rich carving, photographed in 1942. The record gives the year on the gable, 1740, but no town. The house still stands in Bolsward.",
@@ -435,7 +438,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Jongemastraat 9, Bolsward",
      "note": "National monument no. 9834. Until 1950 the street was called Polstraat, and this was number 10."
     },
@@ -494,7 +497,7 @@
     "The year 1750: there is a small X above the L."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or someone who knows Bolsward."
+    "Did the house number change in 1950 too, together with the street name? The archive thinks so, but is not certain."
    ],
    "hints": [
     "A small card hangs beside the door in 1942, and not in the other photos. Do you know who lived or worked here during the war?"
@@ -537,6 +540,10 @@
     {
      "date": "2026-12-22",
      "text": "The change of address is explained: the street was renamed in 1950."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The municipal archive of Súdwest-Fryslân confirms the house and its old address. Case solved."
     }
    ],
    "board": {
@@ -617,7 +624,7 @@
       "kind": "note",
       "title": "Jongemastraat 9",
       "text": "Same carving, dormer, star and neighbours.",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 63,
       "w": 21
@@ -634,10 +641,10 @@
      },
      {
       "id": "rv",
-      "kind": "missing",
-      "title": "Independent check",
-      "text": "Someone who knows Bolsward still has to agree.",
-      "state": "missing",
+      "kind": "note",
+      "title": "Independent check: yes",
+      "text": "The municipal archive agrees, also about the old address.",
+      "state": "known",
       "x": 50,
       "y": 83,
       "w": 24
@@ -708,17 +715,17 @@
       "a": "nm",
       "b": "rv",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
-   },
-   "review": {
-    "asked": "2026-12-22",
-    "text": "On 22 December 2026 we sent our finding to De Tiid, the museum, archive and library of Bolsward, and asked for a check. No answer yet. The answer will appear here, also if it proves us wrong."
    },
    "map": {
     "lat": 53.064,
     "lon": 5.527
+   },
+   "reviewed_by": {
+    "date": "2026-12-23",
+    "text": "On 23 December 2026 the municipal archive of Súdwest-Fryslân confirmed that this is Jongemastraat 9 in Bolsward, and that the address was Polstraat 10 between 1921 and 1950."
    }
   },
   {
@@ -7251,8 +7258,8 @@
    "slug": "20522381-street-with-the-slender-spire",
    "title": "The Street with the Slender Spire",
    "place": "Gasthuisstraat, Doesburg, Gelderland",
-   "status": "strong-candidate",
-   "status_note": "The tower and a whole row of houses match. We consider this one found, and wait for an independent check.",
+   "status": "confirmed",
+   "status_note": "Solved. The match was checked by people who had nothing to do with our search.",
    "forum": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_-_Unknown_-_20522381_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "Parked cars, a man in the road and a brick tower with a slender spire. The record gives the year 1966 and the IJssel region, but no town. The neighbour in the archive box gave the town away: Doesburg.",
@@ -7396,12 +7403,12 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Gasthuisstraat, Doesburg",
      "note": "Looking towards the Gasthuiskerk."
     },
     "what": {
-     "state": "likely",
+     "state": "known",
      "answer": "The tower of the Gasthuiskerk",
      "note": ""
     },
@@ -7445,19 +7452,22 @@
     },
     {
      "title": "Compare the towers",
-     "text": "Doesburg has a tower with exactly these features: the Gasthuiskerk. A heritage photo of 1993 shows it from the same street. The dark brick house on the right in 1966 is not matched yet."
+     "text": "Doesburg has a tower with exactly these features: the Gasthuiskerk. A heritage photo of 1993 shows it from the same street. The dark brick house on the right in 1966 we could not match."
     },
     {
      "title": "Find the street four years earlier",
      "text": "A heritage photo of 1962 was taken a little further back in the same street. House after house matches, and so do the signboard, the round road sign and the white letters on the road."
+    },
+    {
+     "title": "The last house",
+     "text": "The heritage agency solved what we could not: the brick house on the right should be the one on the corner with the Kerkstraat. Today there is a shop in it."
     }
    ],
    "rejected": [
     "Kampen, Buitenkerk: broader tower, shorter spire."
    ],
    "open": [
-    "From which house number was the photo taken?",
-    "A check by the Cultural Heritage Agency or someone who knows Doesburg."
+    "From which house number was the photo taken?"
    ],
    "hints": [
     "Do you know Doesburg? Look for the dark brick house with the tall shop window on the right."
@@ -7496,6 +7506,10 @@
     {
      "date": "2026-12-22",
      "text": "Photo of 1962 found with the same row of houses. This is the strongest evidence so far."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The heritage agency confirms the street and points out the brick house on the corner with the Kerkstraat. Case solved."
     }
    ],
    "board": {
@@ -7566,17 +7580,17 @@
       "kind": "note",
       "title": "Gasthuiskerk",
       "text": "Same spire, openings, slits and gable.",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 47,
       "w": 20
      },
      {
       "id": "rv",
-      "kind": "missing",
-      "title": "Independent check",
-      "text": "Someone who knows Doesburg still has to agree.",
-      "state": "missing",
+      "kind": "note",
+      "title": "Independent check: yes",
+      "text": "The heritage agency agrees, and also places the brick house: the corner with the Kerkstraat.",
+      "state": "known",
       "x": 50,
       "y": 74,
       "w": 24
@@ -7629,7 +7643,7 @@
       "a": "nm",
       "b": "rv",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      },
      {
       "a": "c",
@@ -7639,13 +7653,13 @@
      }
     ]
    },
-   "review": {
-    "asked": "2026-12-22",
-    "text": "On 22 December 2026 we sent our finding to the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, and asked for a check. No answer yet. The answer will appear here, also if it proves us wrong."
-   },
    "map": {
     "lat": 52.013,
     "lon": 6.139
+   },
+   "reviewed_by": {
+    "date": "2026-12-23",
+    "text": "On 23 December 2026 the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, confirmed that this is the Gasthuisstraat in Doesburg."
    }
   },
   {
@@ -7654,7 +7668,7 @@
    "title": "The Mill and the Electric Train",
    "place": "Schiedam (then Kethel): the Nieuwlandse molen on the Poldervaart",
    "status": "strong-candidate",
-   "status_note": "The archive's record now names the same mill. We do not know since when. We wrote to the archive on 22 December and wait for the answer.",
+   "status_note": "The archive had already placed this photo at the same mill. We found it separately, from an old copy of the record.",
    "forum": "https://commons.wikimedia.org/wiki/File:HUA-160496-Afbeelding_van_twee_gekoppelde_treinstellen_mat._1935_(%22Hoek_van_Hollanders%22)_van_de_N.S._ter_hoogte_van_een_molen,_vermoedelijk_langs_de_spoorlijn_tussen_Schiedam_en_Hoek_van_Holland.jpg",
    "source_label": "Original archive record (Wikimedia Commons)",
    "summary": "A streamlined train passes a windmill by the water. The copy of the record on Wikimedia Commons only says 'presumably' between Schiedam and Hoek van Holland, and names no mill. We found the Nieuwlandse molen, which was destroyed in October 1944. The archive's own record now says the same.",
@@ -7813,7 +7827,7 @@
     "Other mills beside electric railways, for example at Leiden and Amsterdam - Haarlem: this train type was bought for the Hoek van Holland line."
    ],
    "open": [
-    "Since when does the archive's record name this mill? We asked for a check and wait for the answer.",
+    "Is the mill in the archive's record indeed the Nieuwlandse molen on the Poldervaart?",
     "The exact year between 1936 and 1940, and the photographer."
    ],
    "hints": [
@@ -7861,6 +7875,10 @@
     {
      "date": "2026-12-23",
      "text": "The archive's own record now names the mill in the Nieuwlandsche Polder near Schiedam. We first read it on this day, so we do not know if it is older than our message."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The archive answered: its own record was corrected some time ago, before our message."
     }
    ],
    "board": {
@@ -8006,7 +8024,7 @@
    },
    "review": {
     "asked": "2026-12-22",
-    "text": "On 22 December 2026 we sent our finding to Het Utrechts Archief, which keeps this photo, and asked for a check. The archive has received it and hopes to answer within ten working days. The answer will appear here, also if it proves us wrong."
+    "text": "Het Utrechts Archief answered on 23 December 2026: the word 'presumably' was removed from its own record some time ago. The version on Wikimedia Commons is an old copy. So the archive knew the place before we did. We still want to ask if its mill is indeed the Nieuwlandse molen."
    },
    "map": {
     "lat": 51.93,
@@ -12731,7 +12749,7 @@
  ],
  "method": {
   "statuses": {
-   "confirmed": "Solved: independent human review agrees. None yet.",
+   "confirmed": "Solved: independent human review agrees.",
    "strong-candidate": "Prime suspect: several independent clues agree, but key details are still open.",
    "open": "Cold case: no strong candidate yet.",
    "rejected": "Closed: disproved."
