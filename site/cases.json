@@ -1071,6 +1071,956 @@
    }
   },
   {
+   "id": "RP-F-00-6577",
+   "slug": "rp-f-00-6577-tea-garden-by-the-pond",
+   "title": "The Tea Garden by the Pond",
+   "place": "Prinsentuin, Leeuwarden, Friesland",
+   "status": "strong-candidate",
+   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_park_met_vijver,_vermoedelijk_te_Leeuwarden,_RP-F-00-6577.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "People sit at small tables under the trees, beside a pond. The museum wrote: a park, probably in Leeuwarden. It does not say which park.",
+   "images": [
+    {
+     "file": "mystery-rp-f-00-6577-park.jpg",
+     "caption": "The mystery photo, dated between 1890 and 1910.",
+     "credit": "Photographer unknown, 1890-1910, Rijksmuseum no. RP-F-00-6577, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_park_met_vijver,_vermoedelijk_te_Leeuwarden,_RP-F-00-6577.jpg",
+     "pins": [
+      {
+       "x": 67.9,
+       "y": 46.5,
+       "label": "Veranda with arches"
+      },
+      {
+       "x": 65.8,
+       "y": 68.6,
+       "label": "Rock island in the pond"
+      },
+      {
+       "x": 48.0,
+       "y": 55.1,
+       "label": "Lamps with white globes"
+      },
+      {
+       "x": 22.7,
+       "y": 52.5,
+       "label": "Raised terrace with tables"
+      }
+     ]
+    },
+    {
+     "file": "leeuwarden-prinsentuin-1902.jpg",
+     "caption": "A postcard of the Prinsentuin in Leeuwarden, 1902.",
+     "credit": "Published by N.J. Boon, 1902, via Tresoar and Wikimedia Commons, public domain, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Prinsentuin_in_Leeuwarden_Natuur_en_Recreatie,_05-01-1902,_archiefnr_2086.jpg",
+     "pins": [
+      {
+       "x": 57.9,
+       "y": 46.4,
+       "label": "Veranda with arches"
+      },
+      {
+       "x": 42.4,
+       "y": 75.4,
+       "label": "Rock island in the pond"
+      },
+      {
+       "x": 33.3,
+       "y": 55.7,
+       "label": "Lamps with white globes"
+      },
+      {
+       "x": 9.8,
+       "y": 55.1,
+       "label": "Raised terrace with tables"
+      }
+     ]
+    },
+    {
+     "file": "leeuwarden-prinsentuin-compare.jpg",
+     "caption": "Left: the mystery photo. Right: the postcard of 1902.",
+     "credit": "Details of Rijksmuseum no. RP-F-00-6577 (CC0) and a postcard from Tresoar (public domain)",
+     "source": "https://commons.wikimedia.org/wiki/File:Prinsentuin_in_Leeuwarden_Natuur_en_Recreatie,_05-01-1902,_archiefnr_2086.jpg",
+     "pins": []
+    },
+    {
+     "file": "leeuwarden-prinsentuin-winter-1902.jpg",
+     "caption": "Without leaves you can see the whole building. Another card, 1902.",
+     "credit": "Published by Vivat, 1902, via Tresoar and Wikimedia Commons, public domain, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:De_Prinsentuin_in_Leeuwarden_Natuur_en_Recreatie,_23-08-1902,_archiefnr_2086.jpg",
+     "pins": [
+      {
+       "x": 33.3,
+       "y": 53.7,
+       "label": "Veranda with arches"
+      },
+      {
+       "x": 59.8,
+       "y": 78.5,
+       "label": "Rock island in the pond"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The Prinsentuin in Leeuwarden",
+     "note": "The town was already a guess in the record."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A tea garden by a pond",
+     "note": ""
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Between 1890 and 1910",
+     "note": "According to the museum."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which park is it?",
+     "options": [
+      {
+       "name": "The Prinsentuin in Leeuwarden",
+       "verdict": "prime",
+       "why": "The same veranda, rock island, lamps and raised terrace."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A veranda with arches stands behind the trees.",
+    "A small island of rocks lies in the pond.",
+    "The lamps have groups of white globes."
+   ],
+   "steps": [
+    {
+     "title": "Test the guess",
+     "text": "The museum thought of Leeuwarden. So we looked at old postcards of its best known park."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Two cards of 1902 show the same building and the same rock island. The photographer stood a little further along the bank."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "Who took the photo, and when exactly?"
+   ],
+   "hints": [
+    "Do you have a dated photo of the Prinsentuin with these lamps and tables?"
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_park_met_vijver,_vermoedelijk_te_Leeuwarden,_RP-F-00-6577.jpg"
+    },
+    {
+     "label": "Postcard of the Prinsentuin, publisher Boon",
+     "url": "https://commons.wikimedia.org/wiki/File:Prinsentuin_in_Leeuwarden_Natuur_en_Recreatie,_05-01-1902,_archiefnr_2086.jpg"
+    },
+    {
+     "label": "Postcard of the Prinsentuin, publisher Vivat",
+     "url": "https://commons.wikimedia.org/wiki/File:De_Prinsentuin_in_Leeuwarden_Natuur_en_Recreatie,_23-08-1902,_archiefnr_2086.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found on Wikimedia Commons with a guess at the town. Two postcards of 1902 give the park."
+    }
+   ],
+   "board": {
+    "h": 1200,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-rp-f-00-6577-park.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "A park with a pond, probably in Leeuwarden.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "leeuwarden-prinsentuin-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 83,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r1",
+      "kind": "photo",
+      "image": "leeuwarden-prinsentuin-1902.jpg",
+      "title": "Prinsentuin, 1902",
+      "state": "known",
+      "x": 83,
+      "y": 33,
+      "w": 25
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same veranda, rock island and lamps.",
+      "title": "The Prinsentuin in Leeuwarden",
+      "state": "likely",
+      "x": 50,
+      "y": 45,
+      "w": 24
+     },
+     {
+      "id": "r2",
+      "kind": "photo",
+      "image": "leeuwarden-prinsentuin-winter-1902.jpg",
+      "title": "The same building without leaves",
+      "state": "known",
+      "x": 83,
+      "y": 67,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer is unknown, and the date is only a wide guess.",
+      "title": "Who and when?",
+      "state": "missing",
+      "x": 17,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The museum or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r1",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "nm",
+      "label": "name on the record",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "r2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "RP-F-2005-29",
+   "slug": "rp-f-2005-29-empty-quay",
+   "title": "The Empty Quay",
+   "place": "Willemskade, Rotterdam, Zuid-Holland",
+   "status": "strong-candidate",
+   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_kade,_vermoedelijk_in_Rotterdam,_RP-F-2005-29.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A wide quay with trees and grand houses, and nobody in sight. The museum wrote: probably in Rotterdam. It gives no street.",
+   "images": [
+    {
+     "file": "mystery-rp-f-2005-29-quay.jpg",
+     "caption": "The mystery photo, dated between 1850 and 1900.",
+     "credit": "Photographer unknown, 1850-1900, Rijksmuseum no. RP-F-2005-29, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_kade,_vermoedelijk_in_Rotterdam,_RP-F-2005-29.jpg",
+     "pins": [
+      {
+       "x": 69.9,
+       "y": 20.9,
+       "label": "Small tower on the roof"
+      },
+      {
+       "x": 70.2,
+       "y": 51.5,
+       "label": "Long balcony"
+      },
+      {
+       "x": 87.1,
+       "y": 63.6,
+       "label": "Hand cart"
+      },
+      {
+       "x": 42.7,
+       "y": 50.2,
+       "label": "Young tree"
+      },
+      {
+       "x": 18.5,
+       "y": 51.5,
+       "label": "Street lamp"
+      }
+     ]
+    },
+    {
+     "file": "rotterdam-willemskade-stereo.jpg",
+     "caption": "A double picture for a stereo viewer. The title on it is: Yachtclub, Rotterdam.",
+     "credit": "Photographer unknown, 1873-1890, Rijksmuseum no. RP-F-F12112, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Willemskade_met_de_voormalige_Yachtclub_in_Rotterdam,_waar_tegenwoordig_het_Wereldmuseum_gevestigd_is_Yachtclub,_Rotterdam_(titel_op_object),_RP-F-F12112.jpg",
+     "pins": [
+      {
+       "x": 37.7,
+       "y": 21.8,
+       "label": "Small tower on the roof"
+      },
+      {
+       "x": 38.2,
+       "y": 50.6,
+       "label": "Long balcony"
+      },
+      {
+       "x": 44.4,
+       "y": 63.2,
+       "label": "Hand cart"
+      },
+      {
+       "x": 28.0,
+       "y": 50.0,
+       "label": "Young tree"
+      },
+      {
+       "x": 19.4,
+       "y": 51.5,
+       "label": "Street lamp"
+      }
+     ]
+    },
+    {
+     "file": "rotterdam-willemskade-compare.jpg",
+     "caption": "Left: the mystery photo. Right: the stereo card. Even the hand cart is the same.",
+     "credit": "Details of Rijksmuseum nos. RP-F-2005-29 and RP-F-F12112, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Willemskade_met_de_voormalige_Yachtclub_in_Rotterdam,_waar_tegenwoordig_het_Wereldmuseum_gevestigd_is_Yachtclub,_Rotterdam_(titel_op_object),_RP-F-F12112.jpg",
+     "pins": []
+    },
+    {
+     "file": "rotterdam-willemskade-1971.jpg",
+     "caption": "The Willemskade in 1971. The building with the small tower is on the left.",
+     "credit": "Gerard Dukker, 1971, Rijksdienst voor het Cultureel Erfgoed no. 20192646, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Overzicht_-_Rotterdam_-_20192646_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 24.2,
+       "y": 46.6,
+       "label": "Small tower on the roof"
+      },
+      {
+       "x": 25.0,
+       "y": 74.1,
+       "label": "Long balcony"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The Willemskade in Rotterdam",
+     "note": "The grand building was the Yacht Club. It later became the Wereldmuseum."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A quay with trees",
+     "note": ""
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Probably between 1873 and 1890",
+     "note": "The date of the stereo card, taken at almost the same moment."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which quay is it?",
+     "options": [
+      {
+       "name": "The Willemskade in Rotterdam",
+       "verdict": "prime",
+       "why": "The same facade, trees and lamp, and the same hand cart in the same place."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The long building has two long iron balconies and a small tower.",
+    "A hand cart stands at the edge of the pavement.",
+    "On the back someone wrote: R'dam?"
+   ],
+   "steps": [
+    {
+     "title": "Look in the same museum",
+     "text": "The Rijksmuseum has another photo of this quay, and that one has a title."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Cart, trees and lamp stand in exactly the same places. The two pictures were taken at the same moment, or minutes apart."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "Who took the photo, and when exactly?"
+   ],
+   "hints": [
+    "Do you know who sold this stereo card? That could give us the photographer."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_kade,_vermoedelijk_in_Rotterdam,_RP-F-2005-29.jpg"
+    },
+    {
+     "label": "Stereo card of the Willemskade, Rijksmuseum",
+     "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Willemskade_met_de_voormalige_Yachtclub_in_Rotterdam,_waar_tegenwoordig_het_Wereldmuseum_gevestigd_is_Yachtclub,_Rotterdam_(titel_op_object),_RP-F-F12112.jpg"
+    },
+    {
+     "label": "Photo of 1971, Rotterdam",
+     "url": "https://commons.wikimedia.org/wiki/File:Overzicht_-_Rotterdam_-_20192646_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found on Wikimedia Commons with a guess at the city. A stereo card in the same museum gives the quay."
+    }
+   ],
+   "board": {
+    "h": 1200,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-rp-f-2005-29-quay.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "A quay, probably in Rotterdam. No street.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "rotterdam-willemskade-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 83,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r1",
+      "kind": "photo",
+      "image": "rotterdam-willemskade-stereo.jpg",
+      "title": "Stereo card with a title",
+      "state": "known",
+      "x": 83,
+      "y": 33,
+      "w": 25
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same building, trees, lamp and hand cart.",
+      "title": "The Willemskade in Rotterdam",
+      "state": "likely",
+      "x": 50,
+      "y": 45,
+      "w": 24
+     },
+     {
+      "id": "r2",
+      "kind": "photo",
+      "image": "rotterdam-willemskade-1971.jpg",
+      "title": "Willemskade, 1971",
+      "state": "known",
+      "x": 83,
+      "y": 67,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer is unknown, and the date is only a wide guess.",
+      "title": "Who and when?",
+      "state": "missing",
+      "x": 17,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The museum or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r1",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "nm",
+      "label": "name on the record",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "r2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "RP-F-00-2867",
+   "slug": "rp-f-00-2867-gate-behind-the-stakes",
+   "title": "The Gate behind the Stakes",
+   "place": "Helpoort, Maastricht, Limburg",
+   "status": "strong-candidate",
+   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Façade_van_een_gebouw,_vermoedelijk_in_Nederland,_RP-F-00-2867.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Two round stone towers stand behind a rough wooden fence. The museum record only says: front of a building, probably in the Netherlands.",
+   "images": [
+    {
+     "file": "mystery-rp-f-00-2867-gate.jpg",
+     "caption": "The mystery photo, dated between about 1875 and 1900.",
+     "credit": "Photographer unknown, 1875-1900, Rijksmuseum no. RP-F-00-2867, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Façade_van_een_gebouw,_vermoedelijk_in_Nederland,_RP-F-00-2867.jpg",
+     "pins": [
+      {
+       "x": 53.1,
+       "y": 31.6,
+       "label": "Front tower"
+      },
+      {
+       "x": 28.4,
+       "y": 35.0,
+       "label": "Back tower"
+      },
+      {
+       "x": 37.9,
+       "y": 67.9,
+       "label": "Arch of the gate"
+      },
+      {
+       "x": 72.1,
+       "y": 47.9,
+       "label": "Sloping side wall"
+      },
+      {
+       "x": 75.5,
+       "y": 74.4,
+       "label": "Fence of pointed stakes"
+      }
+     ]
+    },
+    {
+     "file": "maastricht-helpoort-1893.jpg",
+     "caption": "The Helpoort in Maastricht in 1893.",
+     "credit": "Photographer unknown, 1893, Rijksmuseum no. RP-F-00-5095, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Helpoort_te_Maastricht,_RP-F-00-5095.jpg",
+     "pins": [
+      {
+       "x": 44.2,
+       "y": 44.0,
+       "label": "Front tower"
+      },
+      {
+       "x": 24.2,
+       "y": 48.7,
+       "label": "Back tower"
+      },
+      {
+       "x": 28.8,
+       "y": 77.9,
+       "label": "Arch of the gate"
+      },
+      {
+       "x": 60.3,
+       "y": 55.6,
+       "label": "Sloping side wall"
+      },
+      {
+       "x": 65.2,
+       "y": 81.1,
+       "label": "Fence of pointed stakes"
+      }
+     ]
+    },
+    {
+     "file": "maastricht-helpoort-compare.jpg",
+     "caption": "Left: the mystery photo. Right: the Helpoort in 1893, with a wooden bay above the arch.",
+     "credit": "Details of Rijksmuseum nos. RP-F-00-2867 and RP-F-00-5095, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Helpoort_te_Maastricht,_RP-F-00-5095.jpg",
+     "pins": []
+    },
+    {
+     "file": "maastricht-helpoort-1912.jpg",
+     "caption": "The Helpoort in 1912, seen from the other side of the towers.",
+     "credit": "Photographer unknown, 1912, Rijksdienst voor het Cultureel Erfgoed no. 20145441, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Buitenkant_-_Maastricht_-_20145441_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 37.1,
+       "y": 45.4,
+       "label": "Front tower"
+      },
+      {
+       "x": 55.3,
+       "y": 47.7,
+       "label": "Back tower"
+      },
+      {
+       "x": 49.2,
+       "y": 68.7,
+       "label": "Arch of the gate"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The Helpoort in Maastricht",
+     "note": "An old city gate with two round towers."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A city gate",
+     "note": ""
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Between about 1875 and 1900, perhaps before 1893",
+     "note": "The wooden bay of 1893 is not there yet, or not there any more."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which gate is it?",
+     "options": [
+      {
+       "name": "The Helpoort in Maastricht",
+       "verdict": "prime",
+       "why": "The same two towers, side wall, shed and fence of stakes."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The two towers have pointed roofs and are not the same height in the photo.",
+    "A fence of rough pointed stakes stands on a low brick wall.",
+    "A very faint pencil note on the card seems to read: Helpoort. The record does not mention it."
+   ],
+   "steps": [
+    {
+     "title": "Read the edge of the card",
+     "text": "The pencil note is hard to read, so we did not trust it alone. It gave us a name to test."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "A photo of 1893 shows the same towers, the same shed and the same kind of fence. In 1893 there was also a wooden bay above the arch, and the roofs had weather vanes."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "When was the wooden bay above the arch built? That would date the photo."
+   ],
+   "hints": [
+    "Do you know when the Helpoort was restored? The photo may show it just before."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Façade_van_een_gebouw,_vermoedelijk_in_Nederland,_RP-F-00-2867.jpg"
+    },
+    {
+     "label": "Photo of the Helpoort, 1893, Rijksmuseum",
+     "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Helpoort_te_Maastricht,_RP-F-00-5095.jpg"
+    },
+    {
+     "label": "Photo of the Helpoort, 1912",
+     "url": "https://commons.wikimedia.org/wiki/File:Buitenkant_-_Maastricht_-_20145441_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found on Wikimedia Commons as a building, probably in the Netherlands. A photo of 1893 in the same museum shows the same gate."
+    }
+   ],
+   "board": {
+    "h": 1400,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-rp-f-00-2867-gate.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Front of a building, probably in the Netherlands.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "maastricht-helpoort-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 83,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r1",
+      "kind": "photo",
+      "image": "maastricht-helpoort-1893.jpg",
+      "title": "Helpoort, 1893",
+      "state": "known",
+      "x": 83,
+      "y": 33,
+      "w": 25
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same towers, side wall, shed and fence.",
+      "title": "The Helpoort in Maastricht",
+      "state": "likely",
+      "x": 50,
+      "y": 45,
+      "w": 24
+     },
+     {
+      "id": "r2",
+      "kind": "photo",
+      "image": "maastricht-helpoort-1912.jpg",
+      "title": "Helpoort, 1912",
+      "state": "known",
+      "x": 83,
+      "y": 67,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer is unknown, and the date is only a wide guess.",
+      "title": "Who and when?",
+      "state": "missing",
+      "x": 17,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The museum or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     },
+     {
+      "id": "pen",
+      "kind": "note",
+      "text": "Very faint on the card. It seems to read: Helpoort.",
+      "title": "A pencil note",
+      "state": "likely",
+      "x": 16,
+      "y": 30,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r1",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "nm",
+      "label": "name on the record",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "r2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "rec",
+      "b": "pen",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "pen",
+      "b": "nm",
+      "label": "",
+      "style": "dashed"
+     }
+    ]
+   }
+  },
+  {
    "id": "20515311",
    "slug": "20515311-door-with-overlapping-circles",
    "title": "The Door with the Overlapping Circles",
