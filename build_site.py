@@ -337,6 +337,112 @@ def card(c):
 <div class="minislots">{slots}</div>{waiting}</a>"""
 
 
+MAP_H = 850                       # the cork is 1000 units wide and this high
+MAP_BOX = (205, 24, 590, 802)     # the paper map on it: x, y, width, height
+
+
+def map_xy(lat, lon):
+    """Longitude and latitude to units on the paper map (a plain projection, good enough for one small country)."""
+    k = 220
+    return 33 + (lon - 3.36) * 0.6135 * k, 98 + (53.56 - lat) * k
+
+
+def province_of(lat, lon, provinces):
+    for name, rings in provinces.items():
+        for r in rings:
+            inside = False
+            for (x1, y1), (x2, y2) in zip(r, r[1:] + r[:1]):
+                if (y1 > lat) != (y2 > lat) and lon < (x2 - x1) * (lat - y1) / (y2 - y1) + x1:
+                    inside = not inside
+            if inside:
+                return name
+    return None
+
+
+def spread(points, gap=19):
+    """Push pins that would cover each other a little apart."""
+    pts = [list(p) for p in points]
+    for _ in range(200):
+        moved = False
+        for i in range(len(pts)):
+            for j in range(i):
+                dx, dy = pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]
+                d = (dx * dx + dy * dy) ** 0.5
+                if d < gap - 0.1:
+                    if d < 0.01:
+                        dx, dy, d = 1, 0, 1
+                    m = (gap - d) / 2
+                    pts[i][0] += dx / d * m; pts[i][1] += dy / d * m
+                    pts[j][0] -= dx / d * m; pts[j][1] -= dy / d * m
+                    moved = True
+        if not moved:
+            break
+    return pts
+
+
+def map_html(cases, data):
+    """The Netherlands on the cork: a pin for every placed case, the cold cases around it."""
+    prov = json.loads((SITE / "nl_map.json").read_text(encoding="utf-8"))["provinces"]
+    bx, by, bw, bh = MAP_BOX
+    placed = [c for c in cases if c.get("map") and not c["map"].get("guess")]
+    cold = [c for c in cases if c["status"] == "open"]
+    guesses = [c for c in cold if c.get("map")]
+    filled = {province_of(c["map"]["lat"], c["map"]["lon"], prov) for c in placed}
+    empty = [n for n in prov if n not in filled]
+    shapes, names = "", ""
+    for n, rings in prov.items():
+        xy = [[map_xy(la, lo) for lo, la in r] for r in rings]
+        d = "".join("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in r) + "Z" for r in xy)
+        shapes += f'<path class="prov{" empty" if n in empty else ""}" d="{d}"/>'
+        if n in empty:
+            big = max(xy, key=len)
+            x = (min(q[0] for q in big) + max(q[0] for q in big)) / 2
+            y = (min(q[1] for q in big) + max(q[1] for q in big)) / 2
+            names += f'<text class="pname" x="{x:.0f}" y="{y:.0f}">{E(T(n))}</text><text class="pnone" x="{x:.0f}" y="{y + 14:.0f}">{T("no case yet")}</text>'
+    spots = placed + guesses
+    xy = spread([map_xy(c["map"]["lat"], c["map"]["lon"]) for c in spots])
+    pins = ""
+    for c, (x, y) in zip(spots, xy):
+        state = "missing" if c["map"].get("guess") else "known" if c["status"] == "confirmed" else "likely"
+        side = ("below" if y < bh * .42 else "above") + (" toleft" if x > bw * .72 else " toright" if x < bw * .28 else "")
+        im = c["images"][0]
+        pins += (f'<a class="mpin {state} {side}" href="{E(c["slug"])}.html" style="left:{x / bw * 100:.2f}%;top:{y / bh * 100:.2f}%" aria-label="{E(c["title"])}: {E(c["place"])}">'
+                 f'<i class="bpin {state}"></i><span class="mcard"><img src="{R}img/{E(im["file"])}" alt="" loading="lazy"><b>{E(c["title"])}</b><small>{E(c["place"])}</small></span></a>')
+    half = (len(cold) + 1) // 2
+    order = sorted(cold, key=lambda c: -c["map"]["lat"] if c.get("map") else 0)   # guesses first, north to south, on the left
+    col_l, col_r = order[:half], order[half:]
+    spot_of = {c["slug"]: q for c, q in zip(spots, xy)}
+    cards, threads = "", ""
+    for col, x in ((col_l, 9.9), (col_r, 90.1)):
+        for i, c in enumerate(col):
+            y = 4 + i * (94 / max(len(col), 4))
+            tilt = ((zlib.crc32(c["id"].encode()) % 5) - 2) * 1.1
+            im = c["images"][0]
+            cards += (f'<a class="cold" href="{E(c["slug"])}.html" style="left:{x}%;top:{y:.1f}%;--tilt:{tilt:.1f}deg"><i class="bpin missing"></i>'
+                      f'<img src="{R}img/{E(im["file"])}" alt="{E(im["caption"])}" loading="lazy"><b>{E(c["title"])}</b></a>')
+            if c["slug"] in spot_of:
+                x1, y1 = x * 10, y * MAP_H / 100
+                x2, y2 = bx + spot_of[c["slug"]][0], by + spot_of[c["slug"]][1]
+                threads += f'<path class="string dashed" {STRING_ATTR["dashed"]} d="M{x1:.1f},{y1:.1f} Q{(x1 + x2) / 2:.1f},{(y1 + y2) / 2 + 26:.1f} {x2:.1f},{y2:.1f}"/>'
+    done = f'<span><i class="bpin known"></i> {T("solved and confirmed")}</span>' if any(c["status"] == "confirmed" for c in placed) else ""
+    todo = (f'<p class="hintline">{T("Provinces still without a case:")} <b>{E(", ".join(T(n) for n in empty))}</b>. {T("Do you have an unplaced old photograph from there?")} '
+            f'<a href="{E(data["site"]["feedback_url"])}" rel="noopener">{T("Send us a lead")}</a>.</p>') if empty else ""
+    return f"""<h2>{T('The Map')}</h2>
+<p class="hintline">{T('Each pin is the place where our evidence puts a photograph. The cold cases wait on the cork around the map. A red pin on the map is only a guess.')}</p>
+<div class="blegend">{done}<span><i class="bpin likely"></i> {T('strong evidence, not yet confirmed')}</span><span><i class="bpin missing"></i> {T('only a guess')}</span><span><i class="hatch"></i> {T('no case yet')}</span></div>
+<div class="mapboard" style="--ratio:1000/{MAP_H}">
+<div class="nlmap" role="group" aria-label="{T('Map of the Netherlands with the cases pinned on it')}" style="left:{bx / 10}%;top:{by / MAP_H * 100:.2f}%;width:{bw / 10}%;aspect-ratio:{bw}/{bh}">
+<svg viewBox="0 0 {bw} {bh}" aria-hidden="true"><defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0V7" stroke="#8a6a3c" stroke-width="1.6" opacity=".5"/></pattern></defs>
+<rect class="mframe" x="10" y="10" width="{bw - 20}" height="{bh - 20}"/><rect class="mframe thin" x="15" y="15" width="{bw - 30}" height="{bh - 30}"/>
+<g class="coast">{shapes}</g><g>{shapes}</g>{names}
+<text class="sea" x="130" y="265" transform="rotate(-58 130 265)">{T('North Sea')}</text>
+<g class="rose" transform="translate(92 118)"><circle r="33"/><circle r="26"/><path d="M0,-44L6,-6L44,0L6,6L0,44L-6,6L-44,0L-6,-6Z"/><path class="n" d="M0,-44L6,-6L0,0Z M0,44L-6,6L0,0Z M44,0L6,6L0,0Z M-44,0L-6,-6L0,0Z"/><text y="-49">N</text></g></svg>
+{pins}</div>
+<svg class="strings" viewBox="0 0 1000 {MAP_H}" preserveAspectRatio="none" aria-hidden="true">{threads}</svg>
+<div class="colds">{cards}</div></div>
+{todo}<p class="hintline mcredit">{T('Province borders: CBS and Kadaster, via cartomap (CC BY 4.0).')}</p>"""
+
+
 def index_page(data):
     cases = sorted(data["cases"], key=lambda c: STATUS_ORDER.index(c["status"]))
     counts = {s: sum(1 for c in cases if c["status"] == s) for s in STATUS_ORDER}
@@ -351,6 +457,7 @@ def index_page(data):
 <div class="stats">{stats}</div>
 {with_expert}
 </section>
+{map_html(cases, data)}
 <h2>{T('The Case Board')}</h2>
 <p class="hintline">{T('Every folder is pinned to the board. Open one to see its own evidence wall with the red thread.')}</p>
 <div class="board">{''.join(card(c) for c in cases)}</div>

@@ -199,6 +199,27 @@ class BuildTests(unittest.TestCase):
         n_conf = sum(1 for c in DATA["cases"] if c["status"] == "confirmed")
         self.assertIn(f"<b>{n_conf}</b><span>solved</span>", text)
 
+    def test_home_page_map(self):
+        prov = json.loads((build_site.SITE / "nl_map.json").read_text(encoding="utf-8"))["provinces"]
+        text = (self.out / "index.html").read_text(encoding="utf-8")
+        board = text.split('class="mapboard"')[1].split("The Case Board")[0]
+        for c in DATA["cases"]:
+            self.assertIn(f'href="{c["slug"]}.html"', board, c["id"])  # every case is on the map or around it
+            m = c.get("map")
+            if c["status"] == "open":
+                self.assertTrue(m is None or m.get("guess"), f"{c['id']}: an open case can only have a guess")
+            elif c["status"] != "rejected":
+                self.assertIsNotNone(m, f"{c['id']}: no place on the map")
+                self.assertFalse(m.get("guess"), c["id"])
+            if m:
+                found = build_site.province_of(m["lat"], m["lon"], prov)
+                self.assertIsNotNone(found, f"{c['id']}: the pin is not on land")
+                named = [n for n in prov if re.search(rf"\b{n}\b", c["place"])]
+                if named:
+                    self.assertIn(found, named, c["id"])
+        for lang in ("nl", "it"):
+            self.assertEqual((self.out / lang / "index.html").read_text(encoding="utf-8").count('class="mpin'), text.count('class="mpin'))
+
     def test_no_original_scans_published(self):
         for p in (self.out / "img").glob("*"):
             self.assertNotIn("original", p.name.lower())
