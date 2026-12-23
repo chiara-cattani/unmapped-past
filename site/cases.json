@@ -6404,6 +6404,203 @@
    }
   },
   {
+   "id": "603112",
+   "slug": "603112-carriage-in-an-unknown-town",
+   "title": "The Carriage in an Unknown Town",
+   "place": "Baarn, Utrecht",
+   "status": "strong-candidate",
+   "status_note": "Two dated photos in the National Archives show the same moment. The Utrecht archive has not checked it yet.",
+   "forum": "https://hetutrechtsarchief.nl/beeldmateriaal/?mode=gallery&q=603112&view=list",
+   "source_label": "Original photo record (Het Utrechts Archief)",
+   "summary": "Princess Juliana and Prince Bernhard smile from an open carriage. The archive says: an unknown town, between 1938 and 1940. The town turned out to be Baarn, and the year is wrong.",
+   "images": [
+    {
+     "file": "mystery-603112-carriage.jpg",
+     "caption": "The mystery photo. The record says \"an unknown town\".",
+     "credit": "G.J. Lauwers, Het Utrechts Archief no. 603112, CC BY 4.0",
+     "source": "https://hetutrechtsarchief.nl/beeldmateriaal/?mode=gallery&q=603112&view=list",
+     "pins": [
+      {
+       "x": 95,
+       "y": 28,
+       "label": "Glass conservatory with a rounded roof"
+      },
+      {
+       "x": 75,
+       "y": 12,
+       "label": "Bare tree with the same branches"
+      },
+      {
+       "x": 53.5,
+       "y": 59,
+       "label": "Flowers with long white ribbons"
+      },
+      {
+       "x": 66,
+       "y": 57,
+       "label": "Official with a chain"
+      }
+     ]
+    },
+    {
+     "file": "baarn-1937-entry-1.jpg",
+     "caption": "Baarn, 14 April 1937, according to the National Archives. The same people, flowers, tree and conservatory.",
+     "credit": "Rousel / RVD, 14 April 1937, Nationaal Archief 2.24.26 no. 006-0686, no known rights",
+     "source": "https://hdl.handle.net/10648/afb5d9a4-d0b4-102d-bcf8-003048976d84",
+     "pins": [
+      {
+       "x": 68.6,
+       "y": 36.5,
+       "label": "Glass conservatory with a rounded roof"
+      },
+      {
+       "x": 51.5,
+       "y": 12.5,
+       "label": "Bare tree with the same branches"
+      },
+      {
+       "x": 37.5,
+       "y": 60.5,
+       "label": "Flowers with long white ribbons"
+      },
+      {
+       "x": 71,
+       "y": 68,
+       "label": "Official with a chain"
+      }
+     ]
+    },
+    {
+     "file": "baarn-1937-entry-2.jpg",
+     "caption": "Another photo of the same moment. The brick house is easy to see here.",
+     "credit": "Rousel / RVD, 14 April 1937, Nationaal Archief 2.24.26 no. 006-0687, no known rights",
+     "source": "https://hdl.handle.net/10648/afb5d8e6-d0b4-102d-bcf8-003048976d84",
+     "pins": [
+      {
+       "x": 69,
+       "y": 43,
+       "label": "Glass conservatory with a rounded roof"
+      },
+      {
+       "x": 49.6,
+       "y": 12,
+       "label": "Bare tree with the same branches"
+      },
+      {
+       "x": 36.6,
+       "y": 68,
+       "label": "Flowers with long white ribbons"
+      },
+      {
+       "x": 56.4,
+       "y": 62,
+       "label": "Official with a chain"
+      }
+     ]
+    },
+    {
+     "file": "mystery-603109-carriage.jpg",
+     "caption": "A second photo from Utrecht, also without a town. It shows the same welcome.",
+     "credit": "G.J. Lauwers, Het Utrechts Archief no. 603109, CC BY 4.0",
+     "source": "https://hetutrechtsarchief.nl/beeldmateriaal/?mode=gallery&q=603109&view=list",
+     "pins": [
+      {
+       "x": 94.5,
+       "y": 12,
+       "label": "Bare tree with the same branches"
+      },
+      {
+       "x": 62.6,
+       "y": 51,
+       "label": "Flowers with long white ribbons"
+      },
+      {
+       "x": 82,
+       "y": 52.5,
+       "label": "Official with a chain"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Baarn, Utrecht",
+     "note": "We do not know the street yet."
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The welcome of the couple after their honeymoon"
+    },
+    "when": {
+     "state": "likely",
+     "answer": "14 April 1937",
+     "note": "The record says 1938 to 1940."
+    }
+   },
+   "questions": [],
+   "clues": [
+    "An official with a chain greets the couple, so this is a formal welcome.",
+    "At the right edge, behind the crowd, is part of a glass conservatory with a rounded roof."
+   ],
+   "steps": [
+    {
+     "title": "Look for the same visit elsewhere",
+     "text": "The National Archives also has photos of the couple in this carriage, with a place and a date."
+    },
+    {
+     "title": "Compare the background",
+     "text": "Two photos from Baarn show the same conservatory, tree, flowers and official, a moment earlier or later."
+    },
+    {
+     "title": "Check who knew it already",
+     "text": "This visit to Baarn was already known, and other photos of it are online with the name of the town. We found no page that names the town for these two Utrecht photos."
+    }
+   ],
+   "rejected": [
+    "Soest, 15 April 1937: the same carriage one day later, but the princess wears a light fur coat there."
+   ],
+   "open": [
+    "In which street of Baarn did the carriage stop?",
+    "Does the brick house with the conservatory still exist?"
+   ],
+   "hints": [
+    "Do you know Baarn? Look for a brick house with light bands and a glass conservatory."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Het Utrechts Archief)",
+     "url": "https://hetutrechtsarchief.nl/beeldmateriaal/?mode=gallery&q=603112&view=list"
+    },
+    {
+     "label": "The second Utrecht photo, no. 603109",
+     "url": "https://hetutrechtsarchief.nl/beeldmateriaal/?mode=gallery&q=603109&view=list"
+    },
+    {
+     "label": "Baarn, 14 April 1937 (National Archives, 006-0686)",
+     "url": "https://hdl.handle.net/10648/afb5d9a4-d0b4-102d-bcf8-003048976d84"
+    },
+    {
+     "label": "Baarn, 14 April 1937 (National Archives, 006-0687)",
+     "url": "https://hdl.handle.net/10648/afb5d8e6-d0b4-102d-bcf8-003048976d84"
+    },
+    {
+     "label": "Another photo of the couple in Baarn, with the town in the caption (Alamy)",
+     "url": "https://www.alamy.com/het-prinselijk-paar-prinses-juliana-en-prins-bernhard-in-een-open-rijtuig-op-bezoek-in-baarn-image644155069.html"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened, town and day found. The visit itself was already known."
+    }
+   ],
+   "map": {
+    "lat": 52.2115,
+    "lon": 5.288
+   }
+  },
+  {
    "id": "20511247",
    "slug": "20511247-pump-of-1799",
    "title": "The Pump of 1799",
