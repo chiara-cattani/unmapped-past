@@ -10550,6 +10550,475 @@
    }
   },
   {
+   "id": "JMel-0079",
+   "slug": "jmel-0079-green-pump",
+   "title": "The Green Pump with the Arrow",
+   "place": "Gildehof, Doesburg, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "The arrow, the shops and the map all lead to one courtyard. We have not yet seen another photo of the pump itself.",
+   "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/a3b0bc98-3c9f-6a4a-1a7b-8745f1db9961",
+   "source_label": "Original photo record (heritage agency image bank)",
+   "summary": "A green wooden pump against a brick pillar, photographed in 2009. The heritage agency knows that it is in Doesburg, but asks where exactly. A small sign on the pump gives it away.",
+   "images": [
+    {
+     "file": "mystery-jmel0079-green-pump.jpg",
+     "caption": "The mystery photo, 7 March 2009. The record gives only the town.",
+     "credit": "Jur Mellema, 7 March 2009, Rijksdienst voor het Cultureel Erfgoed no. JMel-0079, CC BY-SA 4.0",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/a3b0bc98-3c9f-6a4a-1a7b-8745f1db9961",
+     "pins": [
+      {
+       "x": 51,
+       "y": 26.5,
+       "label": "Arrow to the mustard factory"
+      },
+      {
+       "x": 12,
+       "y": 28,
+       "label": "Low shops with cream boards and small window panes"
+      },
+      {
+       "x": 33.5,
+       "y": 20,
+       "label": "Dark wooden posts under the roof"
+      },
+      {
+       "x": 92,
+       "y": 7,
+       "label": "Old-fashioned lamp post"
+      }
+     ]
+    },
+    {
+     "file": "mystery-jmel0079-sign.jpg",
+     "caption": "The sign, enlarged: 'Mosterdfabriek Restaurant', with an arrow to the right.",
+     "credit": "Jur Mellema, 7 March 2009, Rijksdienst voor het Cultureel Erfgoed no. JMel-0079, CC BY-SA 4.0, our crop",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/a3b0bc98-3c9f-6a4a-1a7b-8745f1db9961",
+     "pins": [
+      {
+       "x": 68,
+       "y": 29,
+       "label": "Arrow to the mustard factory"
+      }
+     ]
+    },
+    {
+     "file": "doesburg-gildehof-aerial.jpg",
+     "caption": "The Gildehof from the air: two long rows of low shops around a courtyard, behind the houses of the Meipoortstraat.",
+     "credit": "Beeldmateriaal Nederland via PDOK, current aerial photo, CC BY 4.0, cropped",
+     "source": "https://www.pdok.nl/introductie/-/article/pdok-luchtfoto-rgb-open-",
+     "pins": [
+      {
+       "x": 30,
+       "y": 40,
+       "label": "Western row of shops"
+      },
+      {
+       "x": 46,
+       "y": 34,
+       "label": "Eastern row of shops"
+      },
+      {
+       "x": 74,
+       "y": 74,
+       "label": "Meipoortstraat"
+      },
+      {
+       "x": 16,
+       "y": 9,
+       "label": "Direction of the mustard factory"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The courtyard Gildehof, behind the Meipoortstraat in Doesburg"
+    },
+    "what": {
+     "state": "known",
+     "answer": "A green wooden pump with an iron spout"
+    },
+    "when": {
+     "state": "known",
+     "answer": "7 March 2009, according to the record"
+    }
+   },
+   "questions": [],
+   "clues": [
+    "The sign points to the mustard factory and its restaurant. The Doesburg mustard factory is on the Boekholtstraat.",
+    "Behind the pump is a row of low shops with a grey tiled roof, dark posts and cream walls."
+   ],
+   "steps": [
+    {
+     "title": "Read the sign",
+     "text": "Enlarged, the sign says 'Mosterdfabriek Restaurant'. So the pump is near the mustard factory."
+    },
+    {
+     "title": "Look at the map",
+     "text": "Between the factory and the Meipoortstraat lies the Gildehof, a courtyard with small shops. The house numbers and the aerial photo show two long, low rows."
+    },
+    {
+     "title": "Compare the shops",
+     "text": "Recent photos of the Gildehof show the same grey tiles, dark posts, cream walls and small panes. We link to them because they are not free to copy."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A labelled photo of the pump itself.",
+    "Is the pump still there?"
+   ],
+   "hints": [
+    "Do you visit the Gildehof? Look for a green pump against a brick pillar and tell us."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (heritage agency image bank)",
+     "url": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/a3b0bc98-3c9f-6a4a-1a7b-8745f1db9961"
+    },
+    {
+     "label": "The Gildehof in Doesburg, with photos of the shops",
+     "url": "https://achterhoek.nl/Gildehof-Doesburg"
+    },
+    {
+     "label": "Café in the Gildehof, with its address on the Meipoortstraat",
+     "url": "https://gildecafedoesburg.nl/"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened from the agency's own list of search pictures. The sign and the shops lead to the Gildehof."
+    }
+   ],
+   "map": {
+    "lat": 52.0141,
+    "lon": 6.1371
+   }
+  },
+  {
+   "id": "JMel-0047",
+   "slug": "jmel-0047-well-on-the-terrace",
+   "title": "The Well on the Terrace",
+   "place": "Bronkhorst, Gelderland, exact spot unknown",
+   "status": "open",
+   "status_note": "A search picture of the Dutch heritage agency. The agency itself asks the public for the place.",
+   "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/c3a40a98-96a4-1e91-0e96-c0cd8f34b25a",
+   "source_label": "Original photo record (heritage agency image bank)",
+   "summary": "A round brick well with a tiled roof, between the chairs of a cafe terrace. The village is known and it is tiny. Still nobody has written down where the well stands.",
+   "images": [
+    {
+     "file": "mystery-jmel0047-well.jpg",
+     "caption": "The mystery photo, 3 May 2009.",
+     "credit": "Jur Mellema, 3 May 2009, Rijksdienst voor het Cultureel Erfgoed no. JMel-0047, CC BY-SA 4.0",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/c3a40a98-96a4-1e91-0e96-c0cd8f34b25a",
+     "pins": [
+      {
+       "x": 71,
+       "y": 40,
+       "label": "Wooden roller with a chain"
+      },
+      {
+       "x": 82,
+       "y": 20,
+       "label": "High old brick wall that slopes down"
+      },
+      {
+       "x": 10,
+       "y": 62,
+       "label": "Green iron post with a pine cone on top"
+      },
+      {
+       "x": 23,
+       "y": 27,
+       "label": "Lamp post with ornaments"
+      },
+      {
+       "x": 12,
+       "y": 38,
+       "label": "House with dark shutters across the street"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "unknown",
+     "answer": "Somewhere in Bronkhorst"
+    },
+    "what": {
+     "state": "known",
+     "answer": "A brick well on a cafe terrace"
+    },
+    "when": {
+     "state": "known",
+     "answer": "3 May 2009, according to the record"
+    }
+   },
+   "questions": [],
+   "clues": [
+    "The terrace lies next to a high, old garden wall and close to the street.",
+    "The metal chairs have a leaf pattern. The posts have a pine cone on top."
+   ],
+   "steps": [
+    {
+     "title": "Search the known photos",
+     "text": "We looked at free photos of the village and at pictures of its inns. None shows the well."
+    },
+    {
+     "title": "Look from above",
+     "text": "We could not pick out the well on the current aerial photo. Trees may hide it, or it may be gone."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "Which terrace was this in 2009?",
+    "Is the well still there?"
+   ],
+   "hints": [
+    "Did you have coffee in Bronkhorst around 2009? Perhaps the well is in your holiday photos."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (heritage agency image bank)",
+     "url": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/c3a40a98-96a4-1e91-0e96-c0cd8f34b25a"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened from the agency's own list of search pictures."
+    }
+   ],
+   "map": {
+    "lat": 52.0762,
+    "lon": 6.1792,
+    "guess": true
+   }
+  },
+  {
+   "id": "JMel-0421",
+   "slug": "jmel-0421-iron-pump-under-the-oak",
+   "title": "The Iron Pump under the Oak",
+   "place": "Wittelte, Drenthe, exact spot unknown",
+   "status": "open",
+   "status_note": "A search picture of the Dutch heritage agency. The agency itself asks the public for the place.",
+   "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/9600c134-7eb7-a1a3-be8c-e5519da281a3",
+   "source_label": "Original photo record (heritage agency image bank)",
+   "summary": "An iron hand pump against a concrete post, beside a country road, with a picnic table at the edge of a field. The record mentions a boules court with the name 'Elting Hof'. We cannot find that name on any map.",
+   "images": [
+    {
+     "file": "mystery-jmel0421-iron-pump.jpg",
+     "caption": "The mystery photo, 7 March 2020.",
+     "credit": "Jur Mellema, 7 March 2020, Rijksdienst voor het Cultureel Erfgoed no. JMel-0421, CC BY-SA 4.0",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/9600c134-7eb7-a1a3-be8c-e5519da281a3",
+     "pins": [
+      {
+       "x": 39.5,
+       "y": 45,
+       "label": "Iron pump on a concrete post"
+      },
+      {
+       "x": 88.5,
+       "y": 31.5,
+       "label": "Sign on two posts, not readable"
+      },
+      {
+       "x": 82,
+       "y": 34,
+       "label": "Picnic table"
+      },
+      {
+       "x": 15,
+       "y": 43.5,
+       "label": "Large boulders"
+      },
+      {
+       "x": 94,
+       "y": 46,
+       "label": "Small wooden bridge over a ditch"
+      }
+     ]
+    },
+    {
+     "file": "wittelte-brinkje-aerial.jpg",
+     "caption": "A small green in Wittelte with boulders and tables. We compared it, but it lies among trees and farms, not beside an open field.",
+     "credit": "Beeldmateriaal Nederland via PDOK, current aerial photo, CC BY 4.0, cropped",
+     "source": "https://www.pdok.nl/introductie/-/article/pdok-luchtfoto-rgb-open-",
+     "pins": [
+      {
+       "x": 48,
+       "y": 42,
+       "label": "Boulders and tables"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "unknown",
+     "answer": "Somewhere in Wittelte"
+    },
+    "what": {
+     "state": "known",
+     "answer": "An iron hand pump beside a boules court"
+    },
+    "when": {
+     "state": "known",
+     "answer": "7 March 2020, according to the record"
+    }
+   },
+   "questions": [],
+   "clues": [
+    "A sign on the post warns that the water is not for drinking.",
+    "Behind the oak lies a wide, open field with a ditch and a row of trees far away."
+   ],
+   "steps": [
+    {
+     "title": "Search the name",
+     "text": "We searched maps and the web for 'Elting Hof' in Wittelte. Nothing came up."
+    },
+    {
+     "title": "Check the village green",
+     "text": "A local history site mentions big boulders on the village green. The surroundings on the aerial photo do not seem to fit."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "Where is the boules court 'Elting Hof'?"
+   ],
+   "hints": [
+    "Do you play boules in Wittelte, or do you cycle past there? Then you probably know this pump."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (heritage agency image bank)",
+     "url": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/9600c134-7eb7-a1a3-be8c-e5519da281a3"
+    },
+    {
+     "label": "Ut Deevers Archief, local history of Wittelte",
+     "url": "http://www.dieversarchief.nl/bee-de-pompe-op-ut-plein-van-de-witteler-skoele/"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened from the agency's own list of search pictures."
+    }
+   ],
+   "map": {
+    "lat": 52.8283,
+    "lon": 6.2974,
+    "guess": true
+   }
+  },
+  {
+   "id": "D-05329",
+   "slug": "d-05329-windows-from-the-wrong-church",
+   "title": "The Windows from the Wrong Church",
+   "place": "Unknown, probably not the church in the record",
+   "status": "open",
+   "status_note": "A search picture of the Dutch heritage agency. The agency itself asks the public for the place.",
+   "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/68788521-b0f8-f07e-e9f5-5f0e1980f3d9",
+   "source_label": "Original photo record (heritage agency image bank)",
+   "summary": "In 1981 two stained glass windows stood in the sun in the yard of a workshop. The slides were filed under a church in Oldenzaal. The heritage agency thinks that is wrong and asks: which church do they belong to?",
+   "images": [
+    {
+     "file": "mystery-d05329-two-windows.jpg",
+     "caption": "The two windows, 1981.",
+     "credit": "Ton van der Wal, 1981, Rijksdienst voor het Cultureel Erfgoed no. D-05329, CC BY-SA 3.0",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/?mode=gallery&q=D-05329",
+     "pins": [
+      {
+       "x": 36,
+       "y": 62,
+       "label": "Crowned saint with a sword and a model of a church"
+      },
+      {
+       "x": 84,
+       "y": 62,
+       "label": "Young saint with a palm branch"
+      },
+      {
+       "x": 12,
+       "y": 45,
+       "label": "Border of yellow leaves with red and blue rounds"
+      }
+     ]
+    },
+    {
+     "file": "mystery-d05329-king.jpg",
+     "caption": "The crowned saint, enlarged. His church has one tall tower with a pointed roof and two rows of small windows.",
+     "credit": "Ton van der Wal, 1981, Rijksdienst voor het Cultureel Erfgoed no. D-05329, CC BY-SA 3.0, our crop",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/?mode=gallery&q=D-05329",
+     "pins": [
+      {
+       "x": 45,
+       "y": 50,
+       "label": "Model of a church with one tower"
+      },
+      {
+       "x": 74,
+       "y": 40,
+       "label": "Raised sword"
+      }
+     ]
+    },
+    {
+     "file": "mystery-d05327-leading.jpg",
+     "caption": "Work on the lead strips of one of the windows.",
+     "credit": "Ton van der Wal, 1981, Rijksdienst voor het Cultureel Erfgoed no. D-05327, CC BY-SA 3.0",
+     "source": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/68788521-b0f8-f07e-e9f5-5f0e1980f3d9",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "unknown",
+     "answer": "Church not known"
+    },
+    "what": {
+     "state": "known",
+     "answer": "Two stained glass windows during a restoration"
+    },
+    "when": {
+     "state": "known",
+     "answer": "1981, according to the record"
+    }
+   },
+   "questions": [],
+   "clues": [
+    "A crowned, bearded saint holds a sword and a small church. That often means a ruler who founded a church.",
+    "The second saint holds a palm branch, the sign of a martyr."
+   ],
+   "steps": [
+    {
+     "title": "Read the record",
+     "text": "Slides D-05326 to D-05329 are filed under the St. Plechelmus church in Oldenzaal. The agency writes that they do not seem to belong there."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "Which church has a window with these two saints?",
+    "Which workshop is this?"
+   ],
+   "hints": [
+    "Look up in your own church: is there a crowned saint with a small church in his hand?"
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (heritage agency image bank)",
+     "url": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/68788521-b0f8-f07e-e9f5-5f0e1980f3d9"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened from the agency's own list of search pictures."
+    }
+   ]
+  },
+  {
    "id": "20163489",
    "slug": "20163489-wooden-house-in-the-snow",
    "title": "The Wooden House in the Snow",
@@ -13861,6 +14330,18 @@
     "what": "Historical cadastral maps (1832) for parts of the Netherlands."
    },
    {
+    "group": "Maps",
+    "name": "PDOK",
+    "url": "https://www.pdok.nl",
+    "what": "Sharp aerial photos of the whole country, free to use."
+   },
+   {
+    "group": "Maps",
+    "name": "Google Street View",
+    "url": "https://www.google.com/maps",
+    "what": "To see what a place looks like today. We only link to it."
+   },
+   {
     "group": "Buildings and structures",
     "name": "Reliwiki",
     "url": "https://reliwiki.nl",
@@ -13913,6 +14394,36 @@
     "name": "Geheugen van Drenthe",
     "url": "https://www.geheugenvandrenthe.nl",
     "what": "Drenthe village histories and photos."
+   },
+   {
+    "group": "Photos and postcards",
+    "name": "Het Utrechts Archief",
+    "url": "https://hetutrechtsarchief.nl/beeldmateriaal",
+    "what": "Photos of Utrecht and of the Dutch railways, with the licence shown for each photo."
+   },
+   {
+    "group": "Photos and postcards",
+    "name": "Nationaal Archief",
+    "url": "https://www.nationaalarchief.nl/onderzoeken/fotos",
+    "what": "Press photos of the twentieth century, many of them free to use."
+   },
+   {
+    "group": "Photos and postcards",
+    "name": "Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/nl/collectie",
+    "what": "Early photographs from the nineteenth century, in high quality."
+   },
+   {
+    "group": "Photos and postcards",
+    "name": "Zeeuws Archief",
+    "url": "https://www.zeeuwsarchief.nl",
+    "what": "Photos of towns and villages in Zeeland, the flood of 1953 included."
+   },
+   {
+    "group": "Photos and postcards",
+    "name": "BHIC",
+    "url": "https://www.bhic.nl",
+    "what": "Photos of Noord-Brabant. Visitors help to name places."
    },
    {
     "group": "People and places",

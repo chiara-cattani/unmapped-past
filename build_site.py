@@ -467,7 +467,7 @@ def map_html(cases, data):
 <g class="rose" transform="translate(92 118)"><circle r="33"/><circle r="26"/><path d="M0,-44L6,-6L44,0L6,6L0,44L-6,6L-44,0L-6,-6Z"/><path class="n" d="M0,-44L6,-6L0,0Z M0,44L-6,6L0,0Z M44,0L6,6L0,0Z M-44,0L-6,-6L0,0Z"/><text y="-49">N</text></g></svg>
 {pins}</div>
 <svg class="strings" viewBox="0 0 1000 {MAP_H}" preserveAspectRatio="none" aria-hidden="true">{threads}</svg>
-<div class="colds">{cards}</div></div>
+<div class="colds{' dense' if half > 5 else ''}">{cards}</div></div>
 <p class="hintline mcredit">{T('Province borders: CBS and Kadaster, via cartomap (CC BY 4.0).')}</p>"""
 
 
