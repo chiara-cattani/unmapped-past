@@ -6448,6 +6448,116 @@
    }
   },
   {
+   "id": "1572-12-161",
+   "slug": "1572-12-161-town-hall-with-two-stairs",
+   "title": "The Town Hall with Two Stairs",
+   "place": "Former town hall of Gestel, Eindhoven, Noord-Brabant",
+   "status": "strong-candidate",
+   "status_note": "This was already known. Two organisations in Eindhoven published the same photo before us. Only the Brabant archive still has a question mark.",
+   "forum": "https://www.bhic.nl/memorix/images/search/?q=1572-12-161",
+   "source_label": "Original photo record (Brabant archive BHIC)",
+   "summary": "An old town hall with a double flight of stairs. The archive in Den Bosch asks: does anyone know where this is? People in Eindhoven did: it is the town hall of Gestel, which no longer exists.",
+   "images": [
+    {
+     "file": "mystery-1572-12-161-townhall.jpg",
+     "caption": "The mystery photo. The record gives a question mark as the place.",
+     "credit": "Photo C.J.A. van Helvoort, collection BHIC no. 1572-12-161",
+     "source": "https://www.bhic.nl/memorix/images/search/?q=1572-12-161",
+     "pins": [
+      {
+       "x": 33,
+       "y": 21,
+       "label": "Panel with raised shapes above the door"
+      },
+      {
+       "x": 24,
+       "y": 53,
+       "label": "Double stairs with a stone railing"
+      },
+      {
+       "x": 24,
+       "y": 66,
+       "label": "Arched door under the landing"
+      },
+      {
+       "x": 59,
+       "y": 63,
+       "label": "Low window with a stone frame"
+      },
+      {
+       "x": 83,
+       "y": 40,
+       "label": "Stone strip at the corner"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Hoogstraat, Gestel, now part of Eindhoven"
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The town hall of Gestel",
+     "note": "It was demolished in 1935."
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Between about 1899 and 1935",
+     "note": "The building was in use from 1899, according to Eindhoven in Beeld."
+    }
+   },
+   "questions": [],
+   "clues": [
+    "Two stairs meet at a landing in front of the door. That is typical of a town hall.",
+    "What looks like a tower at the top is only a dormer that the edge of the photo cuts off."
+   ],
+   "steps": [
+    {
+     "title": "Compare town halls in Brabant",
+     "text": "We looked at about 100 photos of town halls by the same photographer. None of them matched."
+    },
+    {
+     "title": "Search by image",
+     "text": "An image search found the same photo in a post by Eindhoven in Beeld (2025) and in a booklet of the architecture centre in Eindhoven (2020). Both write about the town hall of Gestel."
+    }
+   ],
+   "rejected": [
+    "The town hall of Mol in Belgium: it has white walls and no double stairs."
+   ],
+   "open": [
+    "Where exactly on the Hoogstraat did it stand?"
+   ],
+   "hints": [
+    "Do you know old Gestel? Tell us what stands on this spot today."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Brabant archive BHIC)",
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1572-12-161"
+    },
+    {
+     "label": "The same photo at Eindhoven in Beeld, 23 July 2025 (Facebook)",
+     "url": "https://www.facebook.com/EiB040/posts/gemeentehuis-gestel-het-gemeentehuis-van-gestel-werd-in-1899-in-gebruik-genomen/748284581077572/"
+    },
+    {
+     "label": "Booklet of the Eindhoven architecture centre, 2020, picture 3 on printed page 5 (PDF)",
+     "url": "https://www.architectuurcentrumeindhoven.nl/wp-content/uploads/2020/07/ACE-OMD-2020_WEB-1.pdf"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case added. The answer was already known in Eindhoven."
+    }
+   ],
+   "map": {
+    "lat": 51.4275,
+    "lon": 5.464
+   }
+  },
+  {
    "id": "603112",
    "slug": "603112-carriage-in-an-unknown-town",
    "title": "The Carriage in an Unknown Town",
