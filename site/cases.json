@@ -762,6 +762,361 @@
    }
   },
   {
+   "id": "905-7434",
+   "slug": "905-7434-dike-through-the-street",
+   "title": "The Dike through the Street",
+   "place": "Hoofdpoortstraat, Zierikzee, Zeeland",
+   "status": "strong-candidate",
+   "status_note": "Photos of the same dike in the Zeeland Archives, with the street name, show the same houses and mill. The National Archives has not confirmed it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Opbouwplaatjes_Zeeland._Opbouw_verwoeste_huizen,_Bestanddeelnr_905-7434.jpg",
+   "source_label": "Original archive record (Wikimedia Commons)",
+   "summary": "In May 1953, months after the great flood, a press photographer stood in front of a dike of sandbags that ran right through a town. The archive says only: Zeeland. A windmill and an unfinished tower tell us which town.",
+   "images": [
+    {
+     "file": "mystery-905-7434-sandbag-dike.jpg",
+     "caption": "The mystery photo, 25 May 1953. The record gives only the province.",
+     "credit": "Joop van Bilsen / Anefo, 25 May 1953, Nationaal Archief no. 905-7434, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Opbouwplaatjes_Zeeland._Opbouw_verwoeste_huizen,_Bestanddeelnr_905-7434.jpg",
+     "pins": [
+      {
+       "x": 56.5,
+       "y": 36,
+       "label": "Windmill with patches in the plaster"
+      },
+      {
+       "x": 31,
+       "y": 40,
+       "label": "Long end house with two small chimneys"
+      },
+      {
+       "x": 36.5,
+       "y": 46,
+       "label": "Broken piece of an old wall"
+      },
+      {
+       "x": 10,
+       "y": 43.5,
+       "label": "Row of pointed gables"
+      },
+      {
+       "x": 50,
+       "y": 70,
+       "label": "Dike of sandbags and branches"
+      }
+     ]
+    },
+    {
+     "file": "mystery-905-7435-street-and-tower.jpg",
+     "caption": "The next photo in the same series, also without a town. Behind the houses stands a broad, unfinished tower.",
+     "credit": "Joop van Bilsen / Anefo, 25 May 1953, Nationaal Archief no. 905-7435, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Opbouwplaatjes_Zeeland._Opbouw_verwoeste_huizen,_Bestanddeelnr_905-7435.jpg",
+     "pins": [
+      {
+       "x": 77.5,
+       "y": 21,
+       "label": "Broad, unfinished tower"
+      },
+      {
+       "x": 54,
+       "y": 36,
+       "label": "Stepped gable"
+      },
+      {
+       "x": 6,
+       "y": 40,
+       "label": "Flat-roofed building with a stovepipe"
+      },
+      {
+       "x": 35,
+       "y": 72,
+       "label": "Dike of sandbags and branches"
+      }
+     ]
+    },
+    {
+     "file": "zierikzee-de-haas-1953-1964.jpg",
+     "caption": "The mill, enlarged. Left: the mystery photo. Right: the mill De Haas in Zierikzee in May 1964. The door and the window are in the same places.",
+     "credit": "Left: Joop van Bilsen / Anefo, 1953, Nationaal Archief no. 905-7434, CC0. Right: W.A. Korpershoek, May 1964, Rijksdienst voor het Cultureel Erfgoed no. 20223942, CC BY-SA 4.0. Our crops",
+     "source": "https://commons.wikimedia.org/wiki/File:Korenmolen_%22De_Haas%22,_uitwendig_-_Zierikzee_-_20223942_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 14.9,
+       "y": 87,
+       "label": "Door with a round top"
+      },
+      {
+       "x": 23.7,
+       "y": 75.5,
+       "label": "Small window, higher and to the right"
+      },
+      {
+       "x": 64.6,
+       "y": 85,
+       "label": "Door with a round top"
+      },
+      {
+       "x": 76.2,
+       "y": 73,
+       "label": "Small window, higher and to the right"
+      }
+     ]
+    },
+    {
+     "file": "zierikzee-overview-1965.jpg",
+     "caption": "Zierikzee in February 1965. The end house, the gables and the mill are still there. The dike is gone.",
+     "credit": "Gerard Dukker, February 1965, Rijksdienst voor het Cultureel Erfgoed no. 20222390, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Overzicht_-_Zierikzee_-_20222390_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 37.6,
+       "y": 67,
+       "label": "Long end house with two small chimneys"
+      },
+      {
+       "x": 13,
+       "y": 60.6,
+       "label": "Row of pointed gables"
+      },
+      {
+       "x": 90.7,
+       "y": 52,
+       "label": "Windmill with patches in the plaster"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The west end of the Hoofdpoortstraat in Zierikzee"
+    },
+    "what": {
+     "state": "known",
+     "answer": "An emergency dike of sandbags after the flood of 1953"
+    },
+    "when": {
+     "state": "known",
+     "answer": "25 May 1953, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Which town is it?",
+     "options": [
+      {
+       "name": "Zierikzee",
+       "verdict": "prime",
+       "why": "The mill, the end house, the broken wall and the dike are all on photos with the name of the street."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The mill has a round-topped door at the lower left and a small window higher up on the right.",
+    "The end house has a long tiled roof with two small chimneys close together.",
+    "The second photo shows a broad, unfinished tower. Zierikzee has one like that."
+   ],
+   "steps": [
+    {
+     "title": "Look at the neighbours",
+     "text": "Photo 905-7435 was taken on the same day for the same series. It shows a tower that made us think of Zierikzee."
+    },
+    {
+     "title": "Compare the mill",
+     "text": "The mill De Haas in Zierikzee has the same door, window and light band under the cap. A photo of 1964 shows this well."
+    },
+    {
+     "title": "Find the street",
+     "text": "Photo RK-1050 in the Zeeland Archives shows the sandbag dike, the same end house, the same broken wall and the mill. Its title names the Hoofdpoortstraat."
+    },
+    {
+     "title": "Check the second photo",
+     "text": "Photo RK-1551 is titled 'Sandbag dam at the end of the Hoofdpoortstraat'. It shows the same flat-roofed building with its stovepipe, and the gables beside it."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the National Archives or someone who knows Zierikzee.",
+    "Which of these houses are still standing?"
+   ],
+   "hints": [
+    "Did your family live in the Hoofdpoortstraat in 1953? Tell us what you remember of the dike."
+   ],
+   "evidence": [
+    {
+     "label": "Original archive record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Opbouwplaatjes_Zeeland._Opbouw_verwoeste_huizen,_Bestanddeelnr_905-7434.jpg"
+    },
+    {
+     "label": "Record at the National Archives, 905-7434",
+     "url": "https://hdl.handle.net/10648/a90c9d72-d0b4-102d-bcf8-003048976d84"
+    },
+    {
+     "label": "Zeeland Archives, photos of the Hoofdpoortstraat (see RK-1050, RK-1052 and RK-1551)",
+     "url": "https://www.archieven.nl/nl/zoeken?mivast=0&mizig=210&miadt=239&miview=inv2&milang=nl&micode=5874&mizk_alle=Hoofdpoortstraat"
+    },
+    {
+     "label": "Mill De Haas, Zierikzee, May 1964",
+     "url": "https://commons.wikimedia.org/wiki/File:Korenmolen_%22De_Haas%22,_uitwendig_-_Zierikzee_-_20223942_-_RCE.jpg"
+    },
+    {
+     "label": "Zierikzee, overview, February 1965",
+     "url": "https://commons.wikimedia.org/wiki/File:Overzicht_-_Zierikzee_-_20222390_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found among press photos that name only the province. Matched with photos of 1953 that name the street."
+    }
+   ],
+   "map": {
+    "lat": 51.647,
+    "lon": 3.916
+   },
+   "board": {
+    "h": 1250,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 24,
+      "image": "mystery-905-7434-sandbag-dike.jpg",
+      "title": "The mystery photo"
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "state": "known",
+      "x": 15,
+      "y": 5,
+      "w": 20,
+      "title": "The record",
+      "text": "Rebuilding in Zeeland, 25 May 1953. No town."
+     },
+     {
+      "id": "p2",
+      "kind": "photo",
+      "state": "known",
+      "x": 84,
+      "y": 4,
+      "w": 26,
+      "image": "mystery-905-7435-street-and-tower.jpg",
+      "title": "The next photo"
+     },
+     {
+      "id": "ml",
+      "kind": "photo",
+      "state": "known",
+      "x": 17,
+      "y": 38,
+      "w": 27,
+      "image": "zierikzee-de-haas-1953-1964.jpg",
+      "title": "The same mill, twice"
+     },
+     {
+      "id": "ov",
+      "kind": "photo",
+      "state": "known",
+      "x": 84,
+      "y": 38,
+      "w": 27,
+      "image": "zierikzee-overview-1965.jpg",
+      "title": "Zierikzee, 1965"
+     },
+     {
+      "id": "za",
+      "kind": "note",
+      "state": "known",
+      "x": 50,
+      "y": 42,
+      "w": 24,
+      "title": "Zeeland Archives",
+      "text": "Photos RK-1050 and RK-1551 show this dike and name the street."
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "state": "likely",
+      "x": 50,
+      "y": 62,
+      "w": 24,
+      "title": "Hoofdpoortstraat, Zierikzee",
+      "text": "Mill, end house, broken wall and dike all match."
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "state": "missing",
+      "x": 50,
+      "y": 83,
+      "w": 24,
+      "title": "Independent check",
+      "text": "An answer from the National Archives."
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "p2",
+      "label": "same day, same series",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "ml",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "za",
+      "label": "same dike",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "ov",
+      "label": "same houses",
+      "style": "solid"
+     },
+     {
+      "a": "ml",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "ov",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "za",
+      "b": "nm",
+      "label": "names the street",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "20524701",
    "slug": "20524701-merchants-house-with-cellar-doors",
    "title": "The Merchant's House with the Cellar Doors",
