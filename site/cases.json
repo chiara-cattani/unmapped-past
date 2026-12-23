@@ -3914,10 +3914,10 @@
    "title": "The Bridge on the Cycling Tour",
    "place": "Beemsterbrug, Purmerend, Noord-Holland",
    "status": "strong-candidate",
-   "status_note": "The bridge and the house beside it match in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status_note": "The archive already knew the town. Its own record says Purmerend. We add the name of the bridge, and nobody independent has checked that part yet.",
    "forum": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9378.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "Riders in the Tour of the Netherlands cross a drawbridge on 8 August 1956. The record names the race, but not the place. Another photo of the same day shows the same bridge, and its caption says Purmerend. Old postcards add the name: the Beemsterbrug.",
+   "summary": "Riders in the Tour of the Netherlands cross a drawbridge on 8 August 1956. The copy on Wikimedia Commons names the race, but not the place. We found Purmerend by comparing pictures. The archive's own record says the same. Old postcards add what the archive does not say: this is the Beemsterbrug.",
    "images": [
     {
      "file": "mystery-907-9378-bridge.jpg",
@@ -4005,7 +4005,7 @@
     },
     {
      "file": "mystery-907-9381-tower.jpg",
-     "caption": "Photo 907-9381 of the same stage, also without a place. The tower gives it away.",
+     "caption": "Photo 907-9381 of the same stage. The copy on Commons gives no place, but the tower gives it away.",
      "credit": "Harry Pot / Anefo, 1956, Nationaal Archief no. 907-9381, CC0, cropped",
      "source": "https://commons.wikimedia.org/wiki/File:Vervolg_derde_etappe_Ronde_van_Nederland,_Bestanddeelnr_907-9381.jpg",
      "pins": [
@@ -4108,11 +4108,15 @@
     {
      "title": "Follow the race",
      "text": "Another photo of the stage without a place shows a white tower. That one is easy: the monument on the Afsluitdijk."
+    },
+    {
+     "title": "Check the newest record",
+     "text": "Commons keeps an older copy of the archive's text. The archive's own records say 'passing through Purmerend' for the bridge, and 'on the Afsluitdijk' for the tower. We should have looked there first."
     }
    ],
    "rejected": [],
    "open": [
-    "A check by the Nationaal Archief or someone who knows Purmerend.",
+    "A check of the bridge's name by someone who knows Purmerend.",
     "We have not compared other bridges of this type."
    ],
    "hints": [
@@ -4142,6 +4146,10 @@
     {
      "label": "Photo of 2019, monument on the Afsluitdijk",
      "url": "https://commons.wikimedia.org/wiki/File:Monument_afsluitdijk_en_omgeving_28-06-2019._(actm.)_01.jpg"
+    },
+    {
+     "label": "The archive's own record today",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/a94d1186-d0b4-102d-bcf8-003048976d84"
     }
    ],
    "log": [
@@ -4152,6 +4160,10 @@
     {
      "date": "2026-12-22",
      "text": "The bridge has a name: the Beemsterbrug, found on two old postcards."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Corrected: the archive's own records already named Purmerend and the Afsluitdijk. Only the name of the bridge is new."
     }
    ],
    "board": {
@@ -4180,7 +4192,7 @@
      {
       "id": "rec",
       "kind": "note",
-      "text": "Third stage, Tour of the Netherlands, 1956. No place.",
+      "text": "Old copy: third stage, Tour of the Netherlands, 1956. No place.",
       "title": "The record",
       "state": "known",
       "x": 11,
@@ -4232,7 +4244,7 @@
       "kind": "note",
       "text": "Same tower, lookout and strip of glass.",
       "title": "Monument on the Afsluitdijk",
-      "state": "likely",
+      "state": "known",
       "x": 14,
       "y": 81,
       "w": 22
@@ -4250,7 +4262,7 @@
      {
       "id": "m1",
       "kind": "missing",
-      "text": "The archive or someone from Purmerend still has to agree.",
+      "text": "The archive says Purmerend too. The name of the bridge still needs a check.",
       "title": "Independent check",
       "state": "missing",
       "x": 58,
@@ -4678,10 +4690,10 @@
    "title": "The White Mill from Below",
    "place": "Haastrechtse Molen, Gouda, Zuid-Holland",
    "status": "strong-candidate",
-   "status_note": "The mill matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status_note": "The archive already knew this one. Its own record names the same mill. The copy we worked from did not.",
    "forum": "https://commons.wikimedia.org/wiki/File:Molens_Molens,_Bestanddeelnr_901-3709.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "A white tower mill, photographed from close below. The record says only 'Mills'. Another photo from the same series does name its mill: the Haastrechtse Molen in Gouda. We think it is the same one.",
+   "summary": "A white tower mill, photographed from close below. The copy on Wikimedia Commons says only 'Mills'. We found the name by comparing pictures: the Haastrechtse Molen in Gouda. Later we saw that the archive's own record gives the same name.",
    "images": [
     {
      "file": "mystery-901-3709-white-mill.jpg",
@@ -4788,7 +4800,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Haastrechtse Molen, Gouda",
      "note": "The records call it a drainage mill of the Beneden-Haastrecht polder."
     },
@@ -4836,16 +4848,18 @@
     {
      "title": "Question the date",
      "text": "In January a tree has no leaves. So 12 January 1946 is probably the date of filing, not of the photo."
+    },
+    {
+     "title": "Check the newest record",
+     "text": "Commons keeps an older copy of the archive's text. The archive's own record says: Haastrechtse Molen near Gouda, built in 1862. We should have looked there first."
     }
    ],
    "rejected": [],
    "open": [
-    "A check by the Nationaal Archief or a mill expert.",
-    "We have not compared every white tower mill in the Netherlands.",
     "When was the photo really taken?"
    ],
    "hints": [
-    "Do you know another white mill with these bands and this carved board? Tell us, because that would weaken our match."
+    "Do you know a dated photo of this mill from the 1940s? It could help to date this one."
    ],
    "evidence": [
     {
@@ -4863,12 +4877,20 @@
     {
      "label": "Heritage photo of 2002, Haastrechtse Molen",
      "url": "https://commons.wikimedia.org/wiki/File:Ronde_stenen_stellingmolen_schuin_van_voren_gefotografeerd_-_AMR_Molenfoto_-_20538342_-_RCE.jpg"
+    },
+    {
+     "label": "The archive's own record today",
+     "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/a8946c44-d0b4-102d-bcf8-003048976d84"
     }
    ],
    "log": [
     {
      "date": "2026-12-22",
      "text": "Found among mills without a place on Wikimedia Commons. Matched with four details and a labelled photo from the same series."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Corrected: the archive's own record already named this mill."
     }
    ],
    "board": {
@@ -4887,7 +4909,7 @@
      {
       "id": "rec",
       "kind": "note",
-      "text": "'Mills'. No place.",
+      "text": "Old copy: 'Mills'. No place.",
       "title": "The record",
       "state": "known",
       "x": 14,
@@ -4939,7 +4961,7 @@
       "kind": "note",
       "text": "Same bands, windows, beams and carved board.",
       "title": "Haastrechtse Molen, Gouda",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 64,
       "w": 22
@@ -4956,10 +4978,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The archive or a mill expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "Its own record names the same mill.",
+      "title": "The archive agrees",
+      "state": "known",
       "x": 50,
       "y": 83,
       "w": 24
@@ -5030,7 +5052,7 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    }
@@ -7197,10 +7219,10 @@
    "title": "The Mill and the Electric Train",
    "place": "Schiedam (then Kethel): the Nieuwlandse molen on the Poldervaart",
    "status": "strong-candidate",
-   "status_note": "One of our strongest cases. Map, mill and train all point to one spot. Only the check by the archive or a local expert is still missing.",
+   "status_note": "The archive's record now names the same mill. We do not know since when. We wrote to the archive on 22 December and wait for the answer.",
    "forum": "https://commons.wikimedia.org/wiki/File:HUA-160496-Afbeelding_van_twee_gekoppelde_treinstellen_mat._1935_(%22Hoek_van_Hollanders%22)_van_de_N.S._ter_hoogte_van_een_molen,_vermoedelijk_langs_de_spoorlijn_tussen_Schiedam_en_Hoek_van_Holland.jpg",
    "source_label": "Original archive record (Wikimedia Commons)",
-   "summary": "A streamlined train passes a windmill by the water. The Utrecht Archives only says 'presumably' between Schiedam and Hoek van Holland, and names no mill. We think it is the Nieuwlandse molen, which was destroyed in October 1944.",
+   "summary": "A streamlined train passes a windmill by the water. The copy of the record on Wikimedia Commons only says 'presumably' between Schiedam and Hoek van Holland, and names no mill. We found the Nieuwlandse molen, which was destroyed in October 1944. The archive's own record now says the same.",
    "images": [
     {
      "file": "mystery-160496-mill-train.jpg",
@@ -7289,7 +7311,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "The Nieuwlandse molen, on the Poldervaart in Schiedam",
      "note": "In the 1930s this was the municipality of Kethel en Spaland."
     },
@@ -7356,7 +7378,7 @@
     "Other mills beside electric railways, for example at Leiden and Amsterdam - Haarlem: this train type was bought for the Hoek van Holland line."
    ],
    "open": [
-    "Confirmation by Het Utrechts Archief or a local expert.",
+    "Since when does the archive's record name this mill? We asked for a check and wait for the answer.",
     "The exact year between 1936 and 1940, and the photographer."
    ],
    "hints": [
@@ -7386,6 +7408,10 @@
     {
      "label": "Topotijdreis (Kadaster): choose 1940 and Schiedam",
      "url": "https://www.topotijdreis.nl"
+    },
+    {
+     "label": "The archive's own record today",
+     "url": "https://hetutrechtsarchief.nl/collectie/beeldmateriaal/catalogusnummer/160496"
     }
    ],
    "log": [
@@ -7396,6 +7422,10 @@
     {
      "date": "2026-12-22",
      "text": "Distance check of all listed mills leads to the Nieuwlandse molen; photos and maps agree. Waiting for an independent check."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The archive's own record now names the mill in the Nieuwlandsche Polder near Schiedam. We first read it on this day, so we do not know if it is older than our message."
     }
    ],
    "board": {
@@ -7425,7 +7455,7 @@
       "id": "ar",
       "kind": "note",
       "title": "The archive",
-      "text": "'Presumably' between Schiedam and Hoek van Holland. No mill named.",
+      "text": "Old copy: 'presumably' between Schiedam and Hoek van Holland. No mill named.",
       "state": "likely",
       "x": 87,
       "y": 6,
@@ -7466,17 +7496,17 @@
       "kind": "note",
       "title": "Nieuwlandse molen",
       "text": "On the Poldervaart, now Schiedam. Destroyed on 5 October 1944.",
-      "state": "likely",
+      "state": "known",
       "x": 32,
       "y": 80,
       "w": 22
      },
      {
       "id": "rv",
-      "kind": "missing",
-      "title": "Independent check",
-      "text": "The archive or a local expert still has to agree.",
-      "state": "missing",
+      "kind": "note",
+      "title": "The archive agrees",
+      "text": "Its record now names the same mill. Since when, we do not know.",
+      "state": "known",
       "x": 70,
       "y": 80,
       "w": 22
@@ -7535,7 +7565,7 @@
       "a": "nm",
       "b": "rv",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
