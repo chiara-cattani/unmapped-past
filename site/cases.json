@@ -5,7 +5,7 @@
   "author": "Chiara Cattani",
   "author_url": "https://github.com/chiara-cattani",
   "base_url": "https://chiara-cattani.github.io/unmapped-past/",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "feedback_url": "https://github.com/chiara-cattani/unmapped-past/issues"
  },
  "cases": [
@@ -325,8 +325,8 @@
     ]
    },
    "map": {
-    "lat": 53.0652,
-    "lon": 5.53
+    "lat": 53.0615,
+    "lon": 5.522
    },
    "reviewed_by": {
     "date": "2026-12-23",
@@ -343,7 +343,14 @@
      "date": "2026-12-23",
      "text": "The photos do show Marktstraat 6 and Jongemastraat 9 in Bolsward. [...] I am from Bolsward myself, so I would know these houses anywhere."
     }
-   ]
+   ],
+   "streetview": {
+    "lat": 53.0614,
+    "lon": 5.5219,
+    "heading": 112,
+    "pitch": 18,
+    "fov": 80
+   }
   },
   {
    "id": "20501275",
@@ -732,8 +739,8 @@
     ]
    },
    "map": {
-    "lat": 53.064,
-    "lon": 5.527
+    "lat": 53.0617,
+    "lon": 5.5231
    },
    "reviewed_by": {
     "date": "2026-12-23",
@@ -745,7 +752,14 @@
      "date": "2026-12-23",
      "text": "The photos do show Marktstraat 6 and Jongemastraat 9 in Bolsward. [...] I am from Bolsward myself, so I would know these houses anywhere."
     }
-   ]
+   ],
+   "streetview": {
+    "lat": 53.06175,
+    "lon": 5.52325,
+    "heading": 200,
+    "pitch": 10,
+    "fov": 80
+   }
   },
   {
    "id": "20524701",
@@ -7386,6 +7400,29 @@
      ]
     },
     {
+     "file": "sloten-de-kaai-2018.jpg",
+     "caption": "The mill in 2018, from across the water. This is close to the angle of the mystery photo: the gate, the wall and the mill still stand in the same order.",
+     "credit": "Baykedevries, 2018, via Wikimedia Commons, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Molen,_sloten.jpg",
+     "pins": [
+      {
+       "x": 53,
+       "y": 59,
+       "label": "Mill with a wooden stage"
+      },
+      {
+       "x": 23,
+       "y": 68,
+       "label": "Gate with a sloping top and an arch"
+      },
+      {
+       "x": 49,
+       "y": 69,
+       "label": "Plain wall below the mill"
+      }
+     ]
+    },
+    {
      "file": "sloten-de-kaai-2011.jpg",
      "caption": "The same mill in 2011. Since 2006 it has been called De Kaai, from the Frisian word for key.",
      "credit": "Gouwenaar, 2011, via Wikimedia Commons, CC0",
@@ -7466,6 +7503,10 @@
      "url": "https://commons.wikimedia.org/wiki/File:Stadsgezicht_met_molen_op_de_wal_en_poort_-_Sloten_-_20201005_-_RCE.jpg"
     },
     {
+     "label": "The mill in 2018",
+     "url": "https://commons.wikimedia.org/wiki/File:Molen,_sloten.jpg"
+    },
+    {
      "label": "The mill in 2011",
      "url": "https://commons.wikimedia.org/wiki/File:Molen_de_Kaai_Sloten.jpg"
     },
@@ -7490,10 +7531,14 @@
     {
      "date": "2026-12-23",
      "text": "The heritage agency confirms the mill. The place was already in its own system. Case solved."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Photo of 2018 added, taken from almost the same side as the mystery photo."
     }
    ],
    "board": {
-    "h": 820,
+    "h": 980,
     "nodes": [
      {
       "id": "my",
@@ -7502,7 +7547,7 @@
       "title": "The mystery photo",
       "state": "known",
       "x": 50,
-      "y": 3,
+      "y": 2.5,
       "w": 21
      },
      {
@@ -7512,7 +7557,7 @@
       "text": "Address: Sloten. Town: unknown.",
       "state": "known",
       "x": 14,
-      "y": 7,
+      "y": 5.9,
       "w": 18
      },
      {
@@ -7522,7 +7567,7 @@
       "text": "Present mill: 1991. Older mill: out in the polder.",
       "state": "known",
       "x": 86,
-      "y": 7,
+      "y": 5.9,
       "w": 19
      },
      {
@@ -7532,18 +7577,18 @@
       "title": "Sloten, 1966",
       "state": "known",
       "x": 16,
-      "y": 38,
+      "y": 31.8,
       "w": 21
      },
      {
       "id": "b",
       "kind": "photo",
-      "image": "sloten-de-kaai-2011.jpg",
-      "title": "Sloten, 2011",
+      "image": "sloten-de-kaai-2018.jpg",
+      "title": "Sloten, 2018",
       "state": "known",
       "x": 84,
-      "y": 38,
-      "w": 17
+      "y": 31.8,
+      "w": 22
      },
      {
       "id": "nm",
@@ -7552,7 +7597,7 @@
       "text": "Same mill, gate and wall.",
       "state": "known",
       "x": 50,
-      "y": 57,
+      "y": 47.7,
       "w": 20
      },
      {
@@ -7562,8 +7607,18 @@
       "text": "The heritage agency agrees.",
       "state": "known",
       "x": 50,
-      "y": 80,
+      "y": 66.9,
       "w": 24
+     },
+     {
+      "id": "c",
+      "kind": "photo",
+      "image": "sloten-de-kaai-2011.jpg",
+      "title": "Sloten, 2011",
+      "state": "known",
+      "x": 84,
+      "y": 67,
+      "w": 16
      }
     ],
     "links": [
@@ -7614,12 +7669,24 @@
       "b": "rv",
       "label": "",
       "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "b",
+      "label": "same view",
+      "style": "solid"
+     },
+     {
+      "a": "c",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
      }
     ]
    },
    "map": {
-    "lat": 52.895,
-    "lon": 5.645
+    "lat": 52.8936,
+    "lon": 5.6465
    },
    "reviewed_by": {
     "date": "2026-12-23",
@@ -7631,7 +7698,14 @@
      "date": "2026-12-23",
      "text": "This one, the mill with the cows, is certainly solved correctly too. In our own image bank system this location was already linked to it. Perhaps a mill expert looked at it before."
     }
-   ]
+   ],
+   "streetview": {
+    "lat": 52.8935,
+    "lon": 5.6461,
+    "heading": 70,
+    "pitch": 10,
+    "fov": 90
+   }
   },
   {
    "id": "20522381",
@@ -8034,8 +8108,8 @@
     ]
    },
    "map": {
-    "lat": 52.013,
-    "lon": 6.139
+    "lat": 52.015,
+    "lon": 6.1346
    },
    "reviewed_by": {
     "date": "2026-12-23",
@@ -8052,7 +8126,14 @@
      "date": "2026-12-23",
      "text": "The brick house in Doesburg should be the one on the corner with the Kerkstraat, where the shop 'Het Bovenhuys' is now."
     }
-   ]
+   ],
+   "streetview": {
+    "lat": 52.015,
+    "lon": 6.13462,
+    "heading": 52,
+    "pitch": 8,
+    "fov": 80
+   }
   },
   {
    "id": "160496",

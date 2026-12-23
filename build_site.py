@@ -151,6 +151,16 @@ def letters_home(cases):
     return f"<h2>{T('Letters to the detective')}</h2><p class='hintline'>{T('What archives and local experts wrote back.')}</p><div class='letters'>{cards}</div>" if cards else ""
 
 
+def streetview_html(c):
+    """A plain link to the place today. Google's pictures may not be copied to this site, so we only point to them."""
+    s = c.get("streetview")
+    if not s:
+        return ""
+    url = (f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={s['lat']},{s['lon']}"
+           f"&heading={s['heading']}&pitch={s['pitch']}&fov={s['fov']}")
+    return f"<p><a class='btn' href='{E(url)}' rel='noopener noreferrer'>{T('See the place today in Google Street View')}</a></p>"
+
+
 def ul(items):
     if not items:
         return f"<p class='none'>{T('Nothing yet.')}</p>"
@@ -331,6 +341,7 @@ def case_page(c, data):
 {review_html(c)}
 <p class="summary">{E(c['summary'])}</p>
 <p><a href="{E(c['forum'])}" rel="noopener">{E(c.get('source_label') or T('Original forum thread'))}</a></p>
+{streetview_html(c)}
 </section>
 {letters_html(c)}
 {board_html(c)}

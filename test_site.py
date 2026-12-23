@@ -190,6 +190,14 @@ class BuildTests(unittest.TestCase):
                 self.assertTrue(l["from"] and l["date"] and l["text"], c["id"])
                 self.assertIn("class='letter'", (self.out / f"{c['slug']}.html").read_text(encoding="utf-8"), c["id"])
 
+    def test_solved_cases_link_to_the_place_today(self):
+        for c in DATA["cases"]:
+            text = (self.out / f"{c['slug']}.html").read_text(encoding="utf-8")
+            self.assertEqual("map_action=pano" in text, c["status"] == "confirmed", c["id"])
+            if c["status"] == "confirmed":
+                s = c["streetview"]
+                self.assertLess(abs(s["lat"] - c["map"]["lat"]) + abs(s["lon"] - c["map"]["lon"]), 0.002, c["id"])
+
     def test_author_about_page_and_sitemap(self):
         about = (self.out / "about.html").read_text(encoding="utf-8")
         self.assertIn("Chiara Cattani", about)
