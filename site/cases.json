@@ -5125,6 +5125,357 @@
    }
   },
   {
+   "id": "901-7372",
+   "slug": "901-7372-sluice-with-three-gates",
+   "title": "The Sluice with Three Gates",
+   "place": "Kadoelersluis, Kraggenburg, Flevoland",
+   "status": "strong-candidate",
+   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Noordoostpolder,_Bestanddeelnr_901-7372.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Fresh white concrete, heavy steel gates and a little house that is not finished. The record says only 'Noordoostpolder', the name of a whole new piece of land.",
+   "images": [
+    {
+     "file": "mystery-901-7372-sluice.jpg",
+     "caption": "The mystery photo of 10 May 1946.",
+     "credit": "Klaas van Buiten, 1946, Nationaal Archief / Anefo no. 901-7372, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Noordoostpolder,_Bestanddeelnr_901-7372.jpg",
+     "pins": [
+      {
+       "x": 25.4,
+       "y": 47.6,
+       "label": "Three wide lifting gates, side by side"
+      },
+      {
+       "x": 43.8,
+       "y": 30.1,
+       "label": "Steel crane with a sloping arm"
+      },
+      {
+       "x": 72.3,
+       "y": 34.4,
+       "label": "Separate steel frame over the passage for boats"
+      },
+      {
+       "x": 87.0,
+       "y": 45.5,
+       "label": "Small brick house with a steep roof"
+      },
+      {
+       "x": 6.2,
+       "y": 60.3,
+       "label": "Steel wall with a sloping concrete edge"
+      },
+      {
+       "x": 47.7,
+       "y": 57.1,
+       "label": "Concrete pier with a rounded foot"
+      }
+     ]
+    },
+    {
+     "file": "kadoelersluis-2004.jpg",
+     "caption": "The Kadoelersluis in 2004, seen from the same side.",
+     "credit": "A.J. van der Wal, 2004, Rijksdienst voor het Cultureel Erfgoed no. 20409855, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Overzicht_keersluis_in_de_Zwolse_Vaart_met_ophaalbrug,_gezien_vanaf_de_kant_-_Kraggenburg_-_20409855_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 29.7,
+       "y": 50.0,
+       "label": "Three wide lifting gates, side by side"
+      },
+      {
+       "x": 59.1,
+       "y": 28.9,
+       "label": "Steel crane with a sloping arm"
+      },
+      {
+       "x": 68.8,
+       "y": 36.2,
+       "label": "Separate steel frame over the passage for boats"
+      },
+      {
+       "x": 78.6,
+       "y": 45.7,
+       "label": "Small brick house with a steep roof"
+      },
+      {
+       "x": 15.3,
+       "y": 62.8,
+       "label": "Steel wall with a sloping concrete edge"
+      },
+      {
+       "x": 47.2,
+       "y": 60.6,
+       "label": "Concrete pier with a rounded foot"
+      }
+     ]
+    },
+    {
+     "file": "kadoelersluis-compare.jpg",
+     "caption": "Above: 1946. Below: 2004. Every part stands in the same order.",
+     "credit": "Klaas van Buiten, 1946, CC0 (above), and A.J. van der Wal, 2004, CC BY-SA 4.0 (below), our comparison",
+     "source": "https://commons.wikimedia.org/wiki/File:Overzicht_keersluis_in_de_Zwolse_Vaart_met_ophaalbrug,_gezien_vanaf_de_kant_-_Kraggenburg_-_20409855_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "kadoelersluis-2004-bridge.jpg",
+     "caption": "The same sluice in 2004 from the other side, with its bridge.",
+     "credit": "A.J. van der Wal, 2004, Rijksdienst voor het Cultureel Erfgoed no. 20409856, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Overzicht_keersluis_in_de_Zwolse_Vaart_met_ophaalbrug,_gezien_vanaf_de_waterkant_-_Kraggenburg_-_20409856_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 48.4,
+       "y": 27.9,
+       "label": "Steel crane with a sloping arm"
+      },
+      {
+       "x": 39.1,
+       "y": 37.1,
+       "label": "Separate steel frame over the passage for boats"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The Kadoelersluis near Kraggenburg",
+     "note": "On the edge of the Noordoostpolder, east of Kraggenburg."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A sluice that keeps high water out",
+     "note": "Its gates are normally up, so boats can pass."
+    },
+    "when": {
+     "state": "known",
+     "answer": "10 May 1946, according to the archive",
+     "note": ""
+    }
+   },
+   "questions": [
+    {
+     "q": "Which sluice is it?",
+     "options": [
+      {
+       "name": "The Kadoelersluis near Kraggenburg",
+       "verdict": "prime",
+       "why": "The three gates, the crane, the separate frame, the piers and the little house are all in the same order."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "The steel gates hang above the water. This sluice is not there to lift boats, but to close when the water is high.",
+    "The concrete looks new, and behind the sluice stands a house without roof tiles.",
+    "On the horizon stands a line of tall trees. In a brand new polder that means old land is close by."
+   ],
+   "steps": [
+    {
+     "title": "List the sluices",
+     "text": "Most sluices of the polder are locks for boats. The one at Kadoelen is different: it only closes at high water."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "Two heritage photos of 2004 show the Kadoelersluis. Everything is still there: the gates, the crane, the frame and the house, now with a finished roof."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "What was the small house built for?"
+   ],
+   "hints": [
+    "Do you know the Kadoelersluis? Tell us what the little house was for."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Noordoostpolder,_Bestanddeelnr_901-7372.jpg"
+    },
+    {
+     "label": "Heritage photo of the Kadoelersluis, 2004",
+     "url": "https://commons.wikimedia.org/wiki/File:Overzicht_keersluis_in_de_Zwolse_Vaart_met_ophaalbrug,_gezien_vanaf_de_kant_-_Kraggenburg_-_20409855_-_RCE.jpg"
+    },
+    {
+     "label": "The same sluice from the waterside, 2004",
+     "url": "https://commons.wikimedia.org/wiki/File:Overzicht_keersluis_in_de_Zwolse_Vaart_met_ophaalbrug,_gezien_vanaf_de_waterkant_-_Kraggenburg_-_20409856_-_RCE.jpg"
+    },
+    {
+     "label": "What the sluice does (Visit Flevoland)",
+     "url": "https://www.visitflevoland.nl/en/locaties/1821499637/kadoeler-floodgate"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found among press photos with only the name of the polder. Two heritage photos of 2004 show the same sluice. First case in Flevoland."
+    }
+   ],
+   "board": {
+    "h": 1300,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-901-7372-sluice.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "'Noordoostpolder', 10 May 1946. Nothing more.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "kadoelersluis-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 83,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r1",
+      "kind": "photo",
+      "image": "kadoelersluis-2004.jpg",
+      "title": "Kadoelersluis, 2004",
+      "state": "known",
+      "x": 83,
+      "y": 33,
+      "w": 25
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same gates, crane, frame, piers and house.",
+      "title": "The Kadoelersluis near Kraggenburg",
+      "state": "likely",
+      "x": 50,
+      "y": 45,
+      "w": 24
+     },
+     {
+      "id": "r2",
+      "kind": "photo",
+      "image": "kadoelersluis-2004-bridge.jpg",
+      "title": "The other side, with the bridge",
+      "state": "known",
+      "x": 83,
+      "y": 67,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "What was the small house built for?",
+      "title": "The house",
+      "state": "missing",
+      "x": 17,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The archive or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     },
+     {
+      "id": "hs",
+      "kind": "note",
+      "text": "In 1946 the roof has no tiles yet and there are scaffolding poles. In 2004 it is finished.",
+      "title": "The unfinished house",
+      "state": "known",
+      "x": 17,
+      "y": 36,
+      "w": 22
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r1",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "nm",
+      "label": "name on the record",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "r2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "my",
+      "b": "hs",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "hs",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     }
+    ]
+   },
+   "map": {
+    "lat": 52.6583,
+    "lon": 5.9604
+   }
+  },
+  {
    "id": "1572-11-038",
    "slug": "1572-11-038-church-with-the-striped-tower",
    "title": "The Church with the Striped Tower",
