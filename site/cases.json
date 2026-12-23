@@ -6215,6 +6215,195 @@
    }
   },
   {
+   "id": "1572-08-024",
+   "slug": "1572-08-024-tower-above-the-roofs",
+   "title": "The Tower above the Roofs",
+   "place": "Town hall of Heusden, Noord-Brabant",
+   "status": "strong-candidate",
+   "status_note": "The tower matches labelled photos in every detail we can see. Nobody independent has checked it yet.",
+   "forum": "https://www.bhic.nl/memorix/images/search/?q=1572-08-024",
+   "source_label": "Original photo record (Brabant archive BHIC)",
+   "summary": "A faint tower rises above dark roofs. The archive calls it a church and asks where it is. It is not a church but a town hall, and it no longer exists.",
+   "images": [
+    {
+     "file": "mystery-1572-08-024-tower.jpg",
+     "caption": "The mystery photo. The record gives a question mark as the place.",
+     "credit": "Photo C.J.A. van Helvoort, collection BHIC no. 1572-08-024",
+     "source": "https://www.bhic.nl/memorix/images/search/?q=1572-08-024",
+     "pins": [
+      {
+       "x": 54.6,
+       "y": 36.5,
+       "label": "Open lantern with an onion top"
+      },
+      {
+       "x": 56.8,
+       "y": 49,
+       "label": "Clock in a pointed gable"
+      },
+      {
+       "x": 54.5,
+       "y": 60,
+       "label": "Light and dark bands"
+      },
+      {
+       "x": 46.3,
+       "y": 59,
+       "label": "Small turret on the roof"
+      },
+      {
+       "x": 43.7,
+       "y": 60.5,
+       "label": "Tall chimney beside the turret"
+      }
+     ]
+    },
+    {
+     "file": "heusden-townhall-compare.jpg",
+     "caption": "Left: the mystery tower, enlarged. Right: the town hall of Heusden in 1916.",
+     "credit": "Details of BHIC no. 1572-08-024 (C.J.A. van Helvoort) and RCE no. 20111753 (C.J. Steenbergh, CC BY-SA 4.0)",
+     "source": "https://commons.wikimedia.org/wiki/File:Zicht_op_het_stadhuis,_verwoest_in_1944_-_Heusden_-_20111753_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "heusden-townhall-1916.jpg",
+     "caption": "The town hall of Heusden in 1916, from the same side as the mystery photo.",
+     "credit": "C.J. Steenbergh, 1916, Rijksdienst voor het Cultureel Erfgoed no. 20111753, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Zicht_op_het_stadhuis,_verwoest_in_1944_-_Heusden_-_20111753_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 58.5,
+       "y": 14,
+       "label": "Open lantern with an onion top"
+      },
+      {
+       "x": 57.5,
+       "y": 30,
+       "label": "Clock in a pointed gable"
+      },
+      {
+       "x": 63,
+       "y": 38,
+       "label": "Light and dark bands"
+      },
+      {
+       "x": 26,
+       "y": 43,
+       "label": "Small turret on the roof"
+      },
+      {
+       "x": 15,
+       "y": 44,
+       "label": "Tall chimney beside the turret"
+      }
+     ]
+    },
+    {
+     "file": "heusden-townhall-1930.jpg",
+     "caption": "The same building from the churchyard. From this side the turret is on the right.",
+     "credit": "Prentenkabinet, 1930, Rijksdienst voor het Cultureel Erfgoed no. 20111756, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Overzicht_vanaf_Kerkhof_-_Heusden_-_20111756_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 52.5,
+       "y": 25,
+       "label": "Open lantern with an onion top"
+      },
+      {
+       "x": 56,
+       "y": 37,
+       "label": "Clock in a pointed gable"
+      },
+      {
+       "x": 46.5,
+       "y": 44,
+       "label": "Light and dark bands"
+      },
+      {
+       "x": 72.3,
+       "y": 44,
+       "label": "Small turret on the roof"
+      },
+      {
+       "x": 80,
+       "y": 44,
+       "label": "Tall chimney beside the turret"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Heusden, looking towards the old town hall"
+    },
+    "what": {
+     "state": "likely",
+     "answer": "The tower of a town hall, not of a church"
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Before 5 November 1944",
+     "note": "The building was destroyed that night."
+    }
+   },
+   "questions": [],
+   "clues": [
+    "The tower has light and dark bands, one tall window and a clock near the top.",
+    "Left of the tower is a long roof with a small turret and a tall chimney. A church would rarely have a chimney there."
+   ],
+   "steps": [
+    {
+     "title": "Doubt the word church",
+     "text": "Visitors of the archive site had suggested churches in Herpen, Berghem and Tilburg. We also looked at town halls."
+    },
+    {
+     "title": "Compare the outline",
+     "text": "The old town hall of Heusden has the same parts in the same order: chimney, turret, long roof, banded tower, clock, open lantern and onion top."
+    },
+    {
+     "title": "Remember what happened",
+     "text": "In the night of 4 to 5 November 1944 German soldiers blew up the tower. People were sheltering in the building, and 134 of them died. A monument now stands on the spot."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "From which street or window was the photo taken?",
+    "In which year?"
+   ],
+   "hints": [
+    "Do you know the roofs of old Heusden? The dark roof on the left could show where the photographer stood."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Brabant archive BHIC)",
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1572-08-024"
+    },
+    {
+     "label": "The town hall in 1916 (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Zicht_op_het_stadhuis,_verwoest_in_1944_-_Heusden_-_20111753_-_RCE.jpg"
+    },
+    {
+     "label": "The town hall from the churchyard, 1930 (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Overzicht_vanaf_Kerkhof_-_Heusden_-_20111756_-_RCE.jpg"
+    },
+    {
+     "label": "History of the town hall (Wikipedia, Dutch)",
+     "url": "https://nl.wikipedia.org/wiki/Stadhuis_van_Heusden"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened and place found. We found no earlier solution elsewhere."
+    }
+   ],
+   "map": {
+    "lat": 51.735,
+    "lon": 5.1374
+   }
+  },
+  {
    "id": "20511247",
    "slug": "20511247-pump-of-1799",
    "title": "The Pump of 1799",
@@ -10700,12 +10889,12 @@
    "id": "JMel-0047",
    "slug": "jmel-0047-well-on-the-terrace",
    "title": "The Well on the Terrace",
-   "place": "Bronkhorst, Gelderland, exact spot unknown",
-   "status": "open",
-   "status_note": "A search picture of the Dutch heritage agency. The agency itself asks the public for the place.",
+   "place": "Yard of the former Dickens Museum, Onderstraat, Bronkhorst, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "A street photo from 2018 shows the same well, and a permit from that year names a well at this address. The heritage agency has not checked it yet.",
    "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/c3a40a98-96a4-1e91-0e96-c0cd8f34b25a",
    "source_label": "Original photo record (heritage agency image bank)",
-   "summary": "A round brick well with a tiled roof, between the chairs of a cafe terrace. The village is known and it is tiny. Still nobody has written down where the well stands.",
+   "summary": "A round brick well with a tiled roof, between the chairs of a cafe terrace. The village was known, but nobody had written down where the well stood. It stood beside a museum about Charles Dickens, and it is probably gone now.",
    "images": [
     {
      "file": "mystery-jmel0047-well.jpg",
@@ -10743,8 +10932,8 @@
    ],
    "envelope": {
     "where": {
-     "state": "unknown",
-     "answer": "Somewhere in Bronkhorst"
+     "state": "likely",
+     "answer": "The yard of the former Dickens Museum, on the Onderstraat"
     },
     "what": {
      "state": "known",
@@ -10766,21 +10955,25 @@
      "text": "We looked at free photos of the village and at pictures of its inns. None shows the well."
     },
     {
-     "title": "Look from above",
-     "text": "We could not pick out the well on the current aerial photo. Trees may hide it, or it may be gone."
-    },
-    {
      "title": "Find the well in another photo",
      "text": "A photo on Pinterest with the title 'Waterput in Bronkhorst' shows the same well: the same roller, chain, posts and bench. It supports the village, but it does not name the terrace."
+    },
+    {
+     "title": "Walk through the village online",
+     "text": "A street panorama from May 2018 shows the well: the same roof, roller and brickwork, in front of the same old wall with its step. We link to it because it is not free to copy."
+    },
+    {
+     "title": "Find the address",
+     "text": "A permit from February 2018 is about the farmhouse on the corner of the Boterstraat and the Onderstraat, once the Dickens Museum. The plan was to remove the garden walls and the well. No other well in the village turned up in our search."
     }
    ],
    "rejected": [],
    "open": [
-    "Which terrace was this in 2009?",
-    "Is the well still there?"
+    "A labelled photo of the museum terrace around 2009.",
+    "Was the well really removed after 2018?"
    ],
    "hints": [
-    "Did you have coffee in Bronkhorst around 2009? Perhaps the well is in your holiday photos."
+    "Did you visit the Dickens Museum in Bronkhorst? Perhaps the well is in your holiday photos."
    ],
    "evidence": [
     {
@@ -10790,6 +10983,18 @@
     {
      "label": "Another photo of the same well (Pinterest)",
      "url": "https://www.pinterest.com/pin/443323157046914438/"
+    },
+    {
+     "label": "The well in a street panorama, May 2018 (Google Maps)",
+     "url": "https://www.google.com/maps/@52.0761624,6.1792592,3a,25y,313h,86t/data=!3m6!1e1!3m4!1sCIHM0ogKEICAgIDqi8n_owE!2e10!7i9608!8i4804"
+    },
+    {
+     "label": "The yard from the street in 2009 (Google Maps)",
+     "url": "https://www.google.com/maps/@52.0759551,6.1796393,3a,60y,290h,85t/data=!3m6!1e1!3m4!1sFMkqF2e_h_IDmvC7IGdQ5A!2e0!7i13312!8i6656"
+    },
+    {
+     "label": "Town permit of February 2018 that names the well (PDF, Dutch)",
+     "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2018-7291/currentItem"
     }
    ],
    "log": [
@@ -10800,12 +11005,15 @@
     {
      "date": "2026-12-23",
      "text": "Added the full-size photo and a new finding."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Found: the yard of the former Dickens Museum. We found no earlier solution elsewhere."
     }
    ],
    "map": {
-    "lat": 52.0762,
-    "lon": 6.1792,
-    "guess": true
+    "lat": 52.076,
+    "lon": 6.1794
    }
   },
   {
