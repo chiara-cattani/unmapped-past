@@ -10230,6 +10230,321 @@
    }
   },
   {
+   "id": "20163489",
+   "slug": "20163489-wooden-house-in-the-snow",
+   "title": "The Wooden House in the Snow",
+   "place": "Unknown, the record probably has the wrong village",
+   "status": "open",
+   "status_note": "No candidate yet. The heritage agency itself asks the public where this house stood.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Gevels_-_Neeritter_-_20163489_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A low house on a street corner, half brick and half dark wooden boards, with melting snow along the kerb. The record says Neeritter in Limburg, May 1965. The snow and the house both disagree.",
+   "images": [
+    {
+     "file": "mystery-20163489-wooden-house.jpg",
+     "caption": "The mystery photo. The front part is brick, the rest is wood.",
+     "credit": "G.Th. Delemarre, May 1965 according to the record, Rijksdienst voor het Cultureel Erfgoed no. 20163489, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gevels_-_Neeritter_-_20163489_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 75.3,
+       "y": 9,
+       "label": "Finial on the gable, with two openwork ovals"
+      },
+      {
+       "x": 42.6,
+       "y": 23,
+       "label": "Finial on the dormer, with a heart cut out"
+      },
+      {
+       "x": 84,
+       "y": 77,
+       "label": "Crates with bottles"
+      },
+      {
+       "x": 30,
+       "y": 90,
+       "label": "Melting snow along the kerb"
+      },
+      {
+       "x": 8,
+       "y": 57,
+       "label": "Tall plastered house across the corner"
+      },
+      {
+       "x": 91,
+       "y": 35,
+       "label": "Large brick building behind it"
+      }
+     ]
+    },
+    {
+     "file": "mystery-20163489-finials.jpg",
+     "caption": "The two wooden finials, enlarged. Such shapes can differ from region to region.",
+     "credit": "G.Th. Delemarre, May 1965 according to the record, Rijksdienst voor het Cultureel Erfgoed no. 20163489, CC BY-SA 4.0, our crop",
+     "source": "https://commons.wikimedia.org/wiki/File:Gevels_-_Neeritter_-_20163489_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 24,
+       "y": 30,
+       "label": "Finial on the gable, with two openwork ovals"
+      },
+      {
+       "x": 70,
+       "y": 25,
+       "label": "Finial on the dormer, with a heart cut out"
+      }
+     ]
+    },
+    {
+     "file": "mystery-20163489-crates.jpg",
+     "caption": "The crates beside the house, enlarged. There is lettering on some of them, but we cannot read it with certainty.",
+     "credit": "G.Th. Delemarre, May 1965 according to the record, Rijksdienst voor het Cultureel Erfgoed no. 20163489, CC BY-SA 4.0, our crop",
+     "source": "https://commons.wikimedia.org/wiki/File:Gevels_-_Neeritter_-_20163489_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 62,
+       "y": 5,
+       "label": "Crates with bottles"
+      },
+      {
+       "x": 75.5,
+       "y": 77,
+       "label": "Box with large letters, perhaps ending in 'er'"
+      }
+     ]
+    },
+    {
+     "file": "neeritter-driessensstraat29-1965.jpg",
+     "caption": "Driessensstraat 29 in Neeritter, also May 1965 and by the same photographer. This is the address in the record, and it is a different house: brick up to the top of the gable.",
+     "credit": "G.Th. Delemarre, May 1965, Rijksdienst voor het Cultureel Erfgoed no. 20163494, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Neeritter_-_20163494_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 70,
+       "y": 30,
+       "label": "Brick gable, no wood and no finial"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "unknown",
+     "answer": "No place yet",
+     "note": "The record says Driessensstraat 27-29, Neeritter."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A house of brick and wooden boards on a street corner",
+     "note": ""
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Not known",
+     "note": "The record says May 1965, but there is snow on the ground."
+    }
+   },
+   "questions": [],
+   "clues": [
+    "The side and the rear of the house are covered with wide, dark, overlapping boards.",
+    "Two carved wooden finials stand on the roof: one on the gable and one, with a heart, on the dormer.",
+    "Crates and bottles are piled up beside the house. Perhaps there was a cafe or a shop next door.",
+    "The buildings around it are tall, so this looks like a small town or the centre of a village."
+   ],
+   "steps": [
+    {
+     "title": "Check the date",
+     "text": "The record says May 1965. Snow in May would be very unusual, so the date may belong to another photo."
+    },
+    {
+     "title": "Check the address",
+     "text": "Other photos of Driessensstraat 27 and 29, from 1965 to 1970, show long brick farmhouses. The wooden house is not among them."
+    },
+    {
+     "title": "Look for a twin",
+     "text": "We began to search for labelled photos of similar wooden houses. No match yet, and most regions still have to be compared."
+    }
+   ],
+   "rejected": [
+    "Driessensstraat 27-29, Neeritter: brick farmhouses, no wooden gable."
+   ],
+   "open": [
+    "The town or village.",
+    "The winter in which the photo was taken.",
+    "The words on the crates."
+   ],
+   "hints": [
+    "Do you know finials like these, or a wooden house on a corner in your own town? Tell us where.",
+    "Do you know which drinks firm used crates like these? That could give us the region."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Gevels_-_Neeritter_-_20163489_-_RCE.jpg"
+    },
+    {
+     "label": "Driessensstraat 29, Neeritter, May 1965",
+     "url": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Neeritter_-_20163494_-_RCE.jpg"
+    },
+    {
+     "label": "Driessensstraat 27, Neeritter, August 1970",
+     "url": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Neeritter_-_20163491_-_RCE.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Case opened. The address in the record is ruled out by other photos of the same houses."
+    }
+   ],
+   "board": {
+    "h": 870,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "state": "known",
+      "x": 50,
+      "y": 2.4,
+      "w": 30,
+      "image": "mystery-20163489-wooden-house.jpg",
+      "title": "The mystery photo"
+     },
+     {
+      "id": "fi",
+      "kind": "photo",
+      "state": "known",
+      "x": 16,
+      "y": 7.2,
+      "w": 25,
+      "image": "mystery-20163489-finials.jpg",
+      "title": "The finials"
+     },
+     {
+      "id": "cr",
+      "kind": "photo",
+      "state": "known",
+      "x": 84,
+      "y": 7.2,
+      "w": 25,
+      "image": "mystery-20163489-crates.jpg",
+      "title": "The crates"
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "state": "known",
+      "x": 50,
+      "y": 44.2,
+      "w": 23,
+      "title": "The record",
+      "text": "Driessensstraat 27-29, Neeritter, May 1965."
+     },
+     {
+      "id": "sn",
+      "kind": "note",
+      "state": "known",
+      "x": 84,
+      "y": 47.8,
+      "w": 21,
+      "title": "Snow in May?",
+      "text": "The date does not fit the picture."
+     },
+     {
+      "id": "ref",
+      "kind": "photo",
+      "state": "known",
+      "x": 50,
+      "y": 66.9,
+      "w": 25,
+      "image": "neeritter-driessensstraat29-1965.jpg",
+      "title": "Neeritter, May 1965"
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "state": "missing",
+      "x": 16,
+      "y": 71.7,
+      "w": 22,
+      "title": "Not this address",
+      "text": "The houses there are brick up to the top."
+     },
+     {
+      "id": "reg",
+      "kind": "missing",
+      "state": "missing",
+      "x": 16,
+      "y": 43.0,
+      "w": 22,
+      "title": "Which region?",
+      "text": "Where did people make finials like these?"
+     },
+     {
+      "id": "firm",
+      "kind": "missing",
+      "state": "missing",
+      "x": 84,
+      "y": 74.1,
+      "w": 22,
+      "title": "Whose crates?",
+      "text": "A brewery or drinks firm could name the town."
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "fi",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cr",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "sn",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "rec",
+      "b": "ref",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "ref",
+      "b": "out",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "fi",
+      "b": "reg",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "cr",
+      "b": "firm",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "164639",
    "slug": "164639-two-goods-trains",
    "title": "The Two Goods Trains",
