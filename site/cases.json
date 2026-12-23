@@ -11326,18 +11326,23 @@
     },
     {
      "file": "mystery-20163489-crates.jpg",
-     "caption": "The crates beside the house, enlarged. There is lettering on some of them, but we cannot read it with certainty.",
+     "caption": "The crates beside the house, enlarged. One seems to say VEILING (auction), with a second line that we cannot read.",
      "credit": "G.Th. Delemarre, May 1965 according to the record, Rijksdienst voor het Cultureel Erfgoed no. 20163489, CC BY-SA 4.0, our crop",
      "source": "https://commons.wikimedia.org/wiki/File:Gevels_-_Neeritter_-_20163489_-_RCE.jpg",
      "pins": [
       {
-       "x": 62,
-       "y": 5,
+       "x": 75.0,
+       "y": 5.5,
        "label": "Crates with bottles"
       },
       {
-       "x": 75.5,
-       "y": 77,
+       "x": 18.3,
+       "y": 51.6,
+       "label": "Crate that seems to say VEILING"
+      },
+      {
+       "x": 95.7,
+       "y": 91.8,
        "label": "Box with large letters, perhaps ending in 'er'"
       }
      ]
@@ -11377,9 +11382,9 @@
    "clues": [
     "The side and the rear of the house are covered with wide, dark, overlapping boards.",
     "Two carved wooden finials stand on the roof: one on the gable and one, with a heart, on the dormer.",
-    "Crates and bottles are piled up beside the house. Perhaps there was a cafe or a shop next door.",
+    "Crates and bottles are piled up beside the house. One crate seems to carry the word VEILING, Dutch for auction. Fruit and vegetables were sold in such crates.",
     "The buildings around it are tall, so this looks like a small town or the centre of a village.",
-    "Houses of this type, with dark boards and a low front, stand in old towns around the former Zuiderzee, such as Edam. It is a direction to search in, not a proof."
+    "Houses with dark boards stand in several regions, such as the old towns around the former Zuiderzee. The boards alone do not give a place."
    ],
    "steps": [
     {
@@ -11389,6 +11394,10 @@
     {
      "title": "Check the address",
      "text": "Other photos of Driessensstraat 27 and 29, from 1965 to 1970, show long brick farmhouses. The wooden house is not among them."
+    },
+    {
+     "title": "Read the crates",
+     "text": "We enlarged the crates in the largest version of the photo. The word VEILING seems to be there. The line below it probably has the name of the auction, but we cannot read it."
     },
     {
      "title": "Look for a twin",
@@ -11401,7 +11410,7 @@
    "open": [
     "The town or village.",
     "The winter in which the photo was taken.",
-    "The words on the crates."
+    "The name of the auction on the crate."
    ],
    "hints": [
     "Do you know finials like these, or a wooden house on a corner in your own town? Tell us where.",
@@ -11425,6 +11434,10 @@
     {
      "date": "2026-12-23",
      "text": "Case opened. The address in the record is ruled out by other photos of the same houses."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Enlarged the crates: one seems to come from an auction."
     }
    ],
    "board": {
