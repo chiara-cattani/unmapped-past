@@ -1071,6 +1071,313 @@
    }
   },
   {
+   "id": "RP-F-F00794-H",
+   "slug": "rp-f-f00794-h-market-with-the-turret",
+   "title": "The Market and the Turret",
+   "place": "Grote Markt, Nijmegen, Gelderland",
+   "status": "strong-candidate",
+   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Straatgezicht_met_markt,_vermoedelijk_in_Nederland,_RP-F-F00794-H.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "Market sellers sit in the shade, and three men stand in the sun. The museum wrote: a street with a market, probably in the Netherlands. No town is named.",
+   "images": [
+    {
+     "file": "mystery-rp-f-f00794-h-market.jpg",
+     "caption": "The mystery photo, a small picture in an album, dated between about 1860 and 1890.",
+     "credit": "Photographer unknown, 1860-1890, Rijksmuseum no. RP-F-F00794-H, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Straatgezicht_met_markt,_vermoedelijk_in_Nederland,_RP-F-F00794-H.jpg",
+     "pins": [
+      {
+       "x": 68.9,
+       "y": 48.5,
+       "label": "Turret at the end of the street"
+      },
+      {
+       "x": 49.4,
+       "y": 34.2,
+       "label": "Pyramid roof"
+      },
+      {
+       "x": 56.7,
+       "y": 36.0,
+       "label": "Curved gable"
+      },
+      {
+       "x": 56.5,
+       "y": 64.4,
+       "label": "Arched shop window"
+      },
+      {
+       "x": 42.7,
+       "y": 37.5,
+       "label": "Windows with round tops"
+      },
+      {
+       "x": 77.2,
+       "y": 37.5,
+       "label": "Tall corner block"
+      }
+     ]
+    },
+    {
+     "file": "nijmegen-grote-markt-1873.jpg",
+     "caption": "A watercolour of June 1873. Under it is written: Groote markt en Korte Burgstraat.",
+     "credit": "F.H. Ampt, June 1873, Regionaal Archief Nijmegen no. DF2315, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Het_gezicht_vanaf_de_Grote_Markt_via_de_Korte-_en_Lange_Burchtstraat_Regionaal_Archief_Nijmegen_DF2315.jpg",
+     "pins": [
+      {
+       "x": 48.5,
+       "y": 50.1,
+       "label": "Turret at the end of the street"
+      },
+      {
+       "x": 20.2,
+       "y": 41.7,
+       "label": "Pyramid roof"
+      },
+      {
+       "x": 29.9,
+       "y": 43.0,
+       "label": "Curved gable"
+      },
+      {
+       "x": 28.8,
+       "y": 76.8,
+       "label": "Arched shop window"
+      },
+      {
+       "x": 11.0,
+       "y": 50.1,
+       "label": "Windows with round tops"
+      },
+      {
+       "x": 60.4,
+       "y": 45.6,
+       "label": "Tall corner block"
+      }
+     ]
+    },
+    {
+     "file": "nijmegen-grote-markt-compare.jpg",
+     "caption": "Left: the mystery photo. Right: the watercolour, painted from a higher window.",
+     "credit": "Details of Rijksmuseum no. RP-F-F00794-H (CC0) and Regionaal Archief Nijmegen no. DF2315 (public domain)",
+     "source": "https://commons.wikimedia.org/wiki/File:Het_gezicht_vanaf_de_Grote_Markt_via_de_Korte-_en_Lange_Burchtstraat_Regionaal_Archief_Nijmegen_DF2315.jpg",
+     "pins": []
+    },
+    {
+     "file": "nijmegen-schouwburg-compare.jpg",
+     "caption": "The end of the street, enlarged. Both show a small tower above a triangle. This was the city theatre.",
+     "credit": "Details of Rijksmuseum no. RP-F-F00794-H (CC0) and Regionaal Archief Nijmegen no. DF2315 (public domain)",
+     "source": "https://commons.wikimedia.org/wiki/File:Het_gezicht_vanaf_de_Grote_Markt_via_de_Korte-_en_Lange_Burchtstraat_Regionaal_Archief_Nijmegen_DF2315.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "The Grote Markt in Nijmegen",
+     "note": "We look into the Korte Burchtstraat, with the theatre at the end."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A market square",
+     "note": ""
+    },
+    "when": {
+     "state": "likely",
+     "answer": "Between about 1860 and 1890",
+     "note": "According to the museum."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which market square is it?",
+     "options": [
+      {
+       "name": "The Grote Markt in Nijmegen",
+       "verdict": "prime",
+       "why": "The same houses in the same order, and the same turret at the end of the street."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "A house with a pyramid roof stands next to one with a curved gable.",
+    "A small round tower rises at the far end of the street.",
+    "One shop sold coffee and tea, tobacco and cigars. The words are on the front."
+   ],
+   "steps": [
+    {
+     "title": "Look for the turret",
+     "text": "A market square with a turret at the end of one street is rare. So we looked for old views of Dutch squares with one."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "A watercolour of 1873 shows the same row of houses. It is a drawing, not a photo, so small details can differ. The club sign on the corner house is only in the drawing, and the shop words are only in the photo."
+    }
+   ],
+   "rejected": [],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "Who took the photo, and when exactly?"
+   ],
+   "hints": [
+    "Do you have an old photo of the Grote Markt in Nijmegen, looking this way?",
+    "Do you know when the coffee and tobacco shop was there? That would date the photo."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Straatgezicht_met_markt,_vermoedelijk_in_Nederland,_RP-F-F00794-H.jpg"
+    },
+    {
+     "label": "Watercolour of the Grote Markt, 1873, Regionaal Archief Nijmegen",
+     "url": "https://commons.wikimedia.org/wiki/File:Het_gezicht_vanaf_de_Grote_Markt_via_de_Korte-_en_Lange_Burchtstraat_Regionaal_Archief_Nijmegen_DF2315.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-23",
+     "text": "Found on Wikimedia Commons as a market, probably in the Netherlands. A watercolour of 1873 shows the same square."
+    }
+   ],
+   "board": {
+    "h": 1200,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-rp-f-f00794-h-market.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 22
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "A street with a market, probably in the Netherlands.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "nijmegen-grote-markt-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 83,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r1",
+      "kind": "photo",
+      "image": "nijmegen-grote-markt-1873.jpg",
+      "title": "Watercolour, June 1873",
+      "state": "known",
+      "x": 83,
+      "y": 33,
+      "w": 25
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same houses in the same order, same turret.",
+      "title": "The Grote Markt in Nijmegen",
+      "state": "likely",
+      "x": 50,
+      "y": 45,
+      "w": 24
+     },
+     {
+      "id": "r2",
+      "kind": "photo",
+      "image": "nijmegen-schouwburg-compare.jpg",
+      "title": "The end of the street",
+      "state": "known",
+      "x": 83,
+      "y": 67,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer is unknown, and the date is only a wide guess.",
+      "title": "Who and when?",
+      "state": "missing",
+      "x": 17,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The museum or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r1",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "nm",
+      "label": "name written under it",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r1",
+      "b": "r2",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "RP-F-00-6577",
    "slug": "rp-f-00-6577-tea-garden-by-the-pond",
    "title": "The Tea Garden by the Pond",
