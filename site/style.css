@@ -230,10 +230,8 @@ repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#000
 .nlmap svg{display:block;width:100%;height:100%}
 .mframe{fill:none;stroke:#6e5430;stroke-width:2}.mframe.thin{stroke-width:.8}
 .prov{fill:#d9bf86;stroke:#6e5430;stroke-width:1.1;stroke-linejoin:round}
-.prov.empty{fill:url(#hatch)}
 .coast .prov{fill:#efe0b8;stroke:#a9c0b5;stroke-width:11;opacity:.55}
-.pname,.pnone,.sea{text-anchor:middle;font-family:Georgia,serif;fill:#5a4222;paint-order:stroke;stroke:#efe2c0;stroke-width:3.5px;stroke-linejoin:round}
-.pname{font-size:13px;letter-spacing:.08em;text-transform:uppercase}.pnone{font-size:12px;font-style:italic;fill:#8e2c25}
+.sea{text-anchor:middle;font-family:Georgia,serif;fill:#5a4222;paint-order:stroke;stroke:#efe2c0;stroke-width:3.5px;stroke-linejoin:round}
 .sea{font-size:22px;font-style:italic;letter-spacing:.22em;fill:#5f7f7c;stroke:none}
 .rose circle{fill:none;stroke:#6e5430}.rose path{fill:#efe2c0;stroke:#6e5430}.rose .n{fill:#6b1a26}.rose text{text-anchor:middle;font:bold 15px Georgia,serif;fill:#6b1a26}
 .mpin{position:absolute;z-index:4;width:26px;height:26px;margin:-13px 0 0 -13px;text-decoration:none}
@@ -248,7 +246,6 @@ repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#000
 .cold{position:absolute;z-index:2;width:15.4%;transform:translate(-50%,-9px) rotate(var(--tilt));background:#fbf6e8;color:var(--ink);padding:7px 7px 8px;box-shadow:0 6px 12px #0008;text-decoration:none;font:11.5px/1.3 system-ui,sans-serif;transition:transform .12s}
 .cold:hover,.cold:focus{color:var(--ink);transform:translate(-50%,-9px) rotate(0) scale(1.06);z-index:6}
 .cold img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:5px}
-.hatch{display:inline-block;width:18px;height:14px;border:1px solid #8a6a3c;background:repeating-linear-gradient(135deg,#8a6a3c 0 1.5px,#efe2c0 1.5px 5px)}
 .mcredit{font-size:12px}
 @media(max-width:760px){.mapboard{aspect-ratio:auto;border-width:5px;padding:8px 8px 18px}.nlmap{position:relative;left:0!important;top:0!important;width:100%!important}
 .mapboard .strings,.mcard{display:none!important}
