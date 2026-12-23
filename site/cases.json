@@ -2425,16 +2425,49 @@
    "title": "The Gate behind the Stakes",
    "place": "Helpoort, Maastricht, Limburg",
    "status": "strong-candidate",
-   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status_note": "This was already known. The heritage agency has the same photo and names the Helpoort. We found the gate another way and saw this later.",
    "forum": "https://commons.wikimedia.org/wiki/File:Façade_van_een_gebouw,_vermoedelijk_in_Nederland,_RP-F-00-2867.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "Two round stone towers stand behind a rough wooden fence. The museum record only says: front of a building, probably in the Netherlands.",
+   "summary": "Two round stone towers stand behind a rough wooden fence. The museum record only says: front of a building, probably in the Netherlands. Another collection already had the answer: the Helpoort in Maastricht.",
    "images": [
     {
      "file": "mystery-rp-f-00-2867-gate.jpg",
      "caption": "The mystery photo, dated between about 1875 and 1900.",
      "credit": "Photographer unknown, 1875-1900, Rijksmuseum no. RP-F-00-2867, CC0",
      "source": "https://commons.wikimedia.org/wiki/File:Façade_van_een_gebouw,_vermoedelijk_in_Nederland,_RP-F-00-2867.jpg",
+     "pins": [
+      {
+       "x": 53.1,
+       "y": 31.6,
+       "label": "Front tower"
+      },
+      {
+       "x": 28.4,
+       "y": 35.0,
+       "label": "Back tower"
+      },
+      {
+       "x": 37.9,
+       "y": 67.9,
+       "label": "Arch of the gate"
+      },
+      {
+       "x": 72.1,
+       "y": 47.9,
+       "label": "Sloping side wall"
+      },
+      {
+       "x": 75.5,
+       "y": 74.4,
+       "label": "Fence of pointed stakes"
+      }
+     ]
+    },
+    {
+     "file": "maastricht-helpoort-20145446.jpg",
+     "caption": "The same photo in the collection of the heritage agency, with the name Helpoort. Even the shadows are the same.",
+     "credit": "A. Mulder, Rijksdienst voor het Cultureel Erfgoed no. 20145446, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Maastricht_-_20145446_-_RCE.jpg",
      "pins": [
       {
        "x": 53.1,
@@ -2569,11 +2602,14 @@
     {
      "title": "Compare the pictures",
      "text": "A photo of 1893 shows the same towers, the same shed and the same kind of fence. In 1893 there was also a wooden bay above the arch, and the roofs had weather vanes."
+    },
+    {
+     "title": "Look for the same photo elsewhere",
+     "text": "A search by image led to a second print in another collection. Its record names the Helpoort and the photographer, A. Mulder. We should have done this search first."
     }
    ],
    "rejected": [],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
     "When was the wooden bay above the arch built? That would date the photo."
    ],
    "hints": [
@@ -2583,6 +2619,10 @@
     {
      "label": "Original photo record (Wikimedia Commons)",
      "url": "https://commons.wikimedia.org/wiki/File:Façade_van_een_gebouw,_vermoedelijk_in_Nederland,_RP-F-00-2867.jpg"
+    },
+    {
+     "label": "The same photo at the heritage agency, no. 20145446",
+     "url": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Maastricht_-_20145446_-_RCE.jpg"
     },
     {
      "label": "Photo of the Helpoort, 1893, Rijksmuseum",
@@ -2597,10 +2637,14 @@
     {
      "date": "2026-12-23",
      "text": "Found on Wikimedia Commons as a building, probably in the Netherlands. A photo of 1893 in the same museum shows the same gate."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Correction: the heritage agency already had this photo, with the right name."
     }
    ],
    "board": {
-    "h": 1400,
+    "h": 1680,
     "nodes": [
      {
       "id": "my",
@@ -2647,7 +2691,7 @@
       "kind": "note",
       "text": "Same towers, side wall, shed and fence.",
       "title": "The Helpoort in Maastricht",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 45,
       "w": 24
@@ -2665,8 +2709,8 @@
      {
       "id": "m2",
       "kind": "missing",
-      "text": "The photographer is unknown, and the date is only a wide guess.",
-      "title": "Who and when?",
+      "text": "The date is only a wide guess.",
+      "title": "When exactly?",
       "state": "missing",
       "x": 17,
       "y": 78,
@@ -2674,13 +2718,13 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The museum or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "photo",
+      "title": "Already known",
+      "state": "known",
       "x": 50,
       "y": 78,
-      "w": 24
+      "w": 24,
+      "image": "maastricht-helpoort-20145446.jpg"
      },
      {
       "id": "pen",
@@ -2737,10 +2781,10 @@
       "style": "missing"
      },
      {
-      "a": "nm",
+      "a": "my",
       "b": "m1",
-      "label": "",
-      "style": "missing"
+      "label": "same photo",
+      "style": "solid"
      },
      {
       "a": "rec",
@@ -6005,7 +6049,7 @@
       {
        "name": "The old church of Duizel",
        "verdict": "unlikely",
-       "why": "A reader of the archive's site wondered about its demolished tower. We found no reason to link it to this photo."
+       "why": "A reader of the archive's site named its demolished tower. The shed, the clock and the bands fit Rosmalen instead."
       }
      ]
     }
@@ -10703,6 +10747,7 @@
     "Less likely: Idaard and Roordahuizum, two churches nearby. Their towers have another shape."
    ],
    "open": [
+    "The same photo is printed in a book of 1991 about the farm researcher Klaas Uilkema. We have not read its caption yet, so the place may have been named before.",
     "A check by someone from Friens or a local history group.",
     "When was the photo taken?"
    ],
