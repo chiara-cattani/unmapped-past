@@ -1071,6 +1071,671 @@
    }
   },
   {
+   "id": "20515311",
+   "slug": "20515311-door-with-overlapping-circles",
+   "title": "The Door with the Overlapping Circles",
+   "place": "Breedstraat 43, Enkhuizen, Noord-Holland",
+   "status": "strong-candidate",
+   "status_note": "Every detail around the door matches, down to a small plate on the wall. We consider this one found, and wait for an independent check.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A front door between striped brick arches, photographed in 1942. The record describes the door but not the town. The window above it, with two overlapping circles, is still there.",
+   "images": [
+    {
+     "file": "mystery-20515311-door.jpg",
+     "caption": "The mystery photo of 1942.",
+     "credit": "Siebe Jan Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20515311, CC BY-SA 4.0, cropped, name plates blurred",
+     "source": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 58,
+       "y": 30,
+       "label": "Window with two overlapping circles"
+      },
+      {
+       "x": 91,
+       "y": 12,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 93,
+       "y": 61,
+       "label": "Small plate on the wall"
+      },
+      {
+       "x": 28,
+       "y": 90,
+       "label": "Stone block at the foot of the pillar"
+      }
+     ]
+    },
+    {
+     "file": "enkhuizen-breedstraat43-heritage.jpg",
+     "caption": "The whole front of Breedstraat 43, in an undated heritage photo. The door is on the right.",
+     "credit": "Rijksdienst voor het Cultureel Erfgoed no. 20070625 (C. Hoogendijk), undated, CC BY-SA 4.0, cropped, name plate blurred",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Enkhuizen_-_20070625_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 79,
+       "y": 60,
+       "label": "Window with two overlapping circles"
+      },
+      {
+       "x": 90,
+       "y": 53,
+       "label": "Iron wall anchor"
+      },
+      {
+       "x": 92,
+       "y": 71,
+       "label": "Small plate on the wall"
+      },
+      {
+       "x": 69,
+       "y": 81,
+       "label": "Stone block at the foot of the pillar"
+      }
+     ]
+    },
+    {
+     "file": "enkhuizen-breedstraat43-window-compare.jpg",
+     "caption": "The window above the door, enlarged. Left: the mystery photo. Right: Breedstraat 43.",
+     "credit": "Details of Rijksdienst voor het Cultureel Erfgoed nos. 20515311 and 20070625, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Enkhuizen_-_20070625_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "enkhuizen-breedstraat43-today.jpg",
+     "caption": "A recent photo of Breedstraat 43. The bars of the window are now dark, but the circles are the same.",
+     "credit": "Parsifal2000, via Wikimedia Commons, CC BY-SA 3.0 NL, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Enkhuizen_Breedstraat_43.jpg",
+     "pins": []
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Breedstraat 43, Enkhuizen",
+     "note": "National monument no. 14982."
+    },
+    "what": {
+     "state": "known",
+     "answer": "The front door of an old house with striped arches"
+    },
+    "when": {
+     "state": "known",
+     "answer": "1942, according to the archive"
+    }
+   },
+   "questions": [
+    {
+     "q": "Whose door is it?",
+     "options": [
+      {
+       "name": "Breedstraat 43, Enkhuizen",
+       "verdict": "prime",
+       "why": "The same circles, arches, wall anchor, stone blocks and even the same plate on the wall."
+      },
+      {
+       "name": "Breedstraat 41, next door",
+       "verdict": "eliminated",
+       "why": "It also has striped arches, but the window above the door has pointed shapes and the door is carved."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "Two overlapping circles in the window above the door: a rare pattern.",
+    "Light and dark bands on the pillars, under striped arches.",
+    "The record groups the photo under Drechterland, the region around Enkhuizen."
+   ],
+   "steps": [
+    {
+     "title": "Follow the photographer",
+     "text": "Other photos by the same man, with the same date, show Enkhuizen. So we looked there first."
+    },
+    {
+     "title": "Find the neighbour",
+     "text": "He also photographed Breedstraat 41, and that record does name the street. At its edge you see the striped pillar of number 43."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "An older heritage photo of number 43 shows the same circles, wall anchor, door studs and plate on the wall."
+    }
+   ],
+   "rejected": [
+    "Breedstraat 41, Enkhuizen: another window above the door and a carved door."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or someone who knows Enkhuizen.",
+    "A second small plate, left of the door in 1942, is not on the later photo."
+   ],
+   "hints": [
+    "Do you know another door with this pattern? Tell us, because that would weaken our match."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg"
+    },
+    {
+     "label": "Heritage photo of Breedstraat 43, undated",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Enkhuizen_-_20070625_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 1942 of the neighbour, Breedstraat 41",
+     "url": "https://commons.wikimedia.org/wiki/File:Burgerwoning,_speklagen_-_Unknown_-_20524703_-_RCE.jpg"
+    },
+    {
+     "label": "Recent photo of Breedstraat 43",
+     "url": "https://commons.wikimedia.org/wiki/File:Enkhuizen_Breedstraat_43.jpg"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found among photos of doors without a place on Wikimedia Commons. Matched with an older and a recent photo of Breedstraat 43."
+    }
+   ],
+   "board": {
+    "h": 1240,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20515311-door.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 21
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Striped brick, arches, decorated window above the door, 1942. City unknown.",
+      "title": "The record",
+      "state": "known",
+      "x": 14,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "nb",
+      "kind": "note",
+      "text": "The same photographer took Breedstraat 41 too, and that record names the street.",
+      "title": "The house next door",
+      "state": "known",
+      "x": 86,
+      "y": 4,
+      "w": 19
+     },
+     {
+      "id": "hp",
+      "kind": "photo",
+      "image": "enkhuizen-breedstraat43-heritage.jpg",
+      "title": "Breedstraat 43, undated",
+      "state": "known",
+      "x": 16,
+      "y": 34,
+      "w": 22
+     },
+     {
+      "id": "cw",
+      "kind": "photo",
+      "image": "enkhuizen-breedstraat43-window-compare.jpg",
+      "title": "The same window, twice",
+      "state": "known",
+      "x": 50,
+      "y": 38,
+      "w": 26
+     },
+     {
+      "id": "td",
+      "kind": "photo",
+      "image": "enkhuizen-breedstraat43-today.jpg",
+      "title": "Breedstraat 43, recent",
+      "state": "known",
+      "x": 84,
+      "y": 36,
+      "w": 24
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same circles, arches, wall anchor and plate.",
+      "title": "Breedstraat 43, Enkhuizen",
+      "state": "likely",
+      "x": 50,
+      "y": 62,
+      "w": 22
+     },
+     {
+      "id": "ro",
+      "kind": "ruled",
+      "text": "Breedstraat 41: another window above the door.",
+      "title": "Ruled out",
+      "state": "missing",
+      "x": 84,
+      "y": 63,
+      "w": 20
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "Someone who knows Enkhuizen still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 82,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nb",
+      "label": "same day",
+      "style": "dashed"
+     },
+     {
+      "a": "my",
+      "b": "cw",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "hp",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "hp",
+      "b": "cw",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cw",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "hp",
+      "b": "nm",
+      "label": "address in the record",
+      "style": "solid"
+     },
+     {
+      "a": "td",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "ro",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "20496426",
+   "slug": "20496426-gatehouse-over-the-moat",
+   "title": "The Gatehouse over the Moat",
+   "place": "Kasteel Rivieren, near Klimmen, Limburg",
+   "status": "strong-candidate",
+   "status_note": "The gate matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "forum": "https://commons.wikimedia.org/wiki/File:Poortgebouw_-_Unknown_-_20496426_-_RCE.jpg",
+   "source_label": "Original photo record (Wikimedia Commons)",
+   "summary": "A bridge leads to a gatehouse with a steep roof. The record only says that it stands somewhere in the province of Limburg.",
+   "images": [
+    {
+     "file": "mystery-20496426-gatehouse.jpg",
+     "caption": "The mystery photo. The date is unknown.",
+     "credit": "Photographer unknown, Rijksdienst voor het Cultureel Erfgoed no. 20496426, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Poortgebouw_-_Unknown_-_20496426_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 42.9,
+       "y": 11.2,
+       "label": "Small roof window"
+      },
+      {
+       "x": 70.5,
+       "y": 11.2,
+       "label": "Small roof window"
+      },
+      {
+       "x": 37.4,
+       "y": 30.5,
+       "label": "Window in a stone frame"
+      },
+      {
+       "x": 68.7,
+       "y": 42.6,
+       "label": "Arch in a square stone frame"
+      },
+      {
+       "x": 30.0,
+       "y": 74.1,
+       "label": "Sloping stones that support the bridge wall"
+      }
+     ]
+    },
+    {
+     "file": "rivieren-castle-1941.jpg",
+     "caption": "Kasteel Rivieren in 1941. The gatehouse is on the left, partly behind branches.",
+     "credit": "Photographer unknown, 1941, Rijksdienst voor het Cultureel Erfgoed no. 20125579, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterieur_-_Retersbeek_-_20125579_-_RCE.jpg",
+     "pins": [
+      {
+       "x": 19.5,
+       "y": 25,
+       "label": "Small roof window"
+      },
+      {
+       "x": 20,
+       "y": 33.5,
+       "label": "Window in a stone frame"
+      },
+      {
+       "x": 21,
+       "y": 46,
+       "label": "Arch in a square stone frame"
+      },
+      {
+       "x": 37.5,
+       "y": 53.5,
+       "label": "Sloping stones that support the bridge wall"
+      }
+     ]
+    },
+    {
+     "file": "rivieren-gatehouse-compare.jpg",
+     "caption": "Left: the mystery photo. Right: the gatehouse in 1941.",
+     "credit": "Details of Rijksdienst voor het Cultureel Erfgoed nos. 20496426 and 20125579, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Exterieur_-_Retersbeek_-_20125579_-_RCE.jpg",
+     "pins": []
+    },
+    {
+     "file": "rivieren-castle-2010.jpg",
+     "caption": "The gatehouse and the castle in 2010.",
+     "credit": "Romaine, 2010, via Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voerendaal-Kasteel_Rivieren_(10).JPG",
+     "pins": [
+      {
+       "x": 30.5,
+       "y": 22,
+       "label": "Small roof window"
+      },
+      {
+       "x": 44,
+       "y": 22.5,
+       "label": "Small roof window"
+      },
+      {
+       "x": 27.7,
+       "y": 35.6,
+       "label": "Window in a stone frame"
+      },
+      {
+       "x": 44,
+       "y": 58,
+       "label": "Arch in a square stone frame"
+      }
+     ]
+    }
+   ],
+   "envelope": {
+    "where": {
+     "state": "likely",
+     "answer": "Gatehouse of Kasteel Rivieren",
+     "note": "A listed castle near Klimmen."
+    },
+    "what": {
+     "state": "known",
+     "answer": "A castle gatehouse with a bridge",
+     "note": ""
+    },
+    "when": {
+     "state": "unknown",
+     "answer": "Date unknown",
+     "note": "The bridge looks as it did in 1941."
+    }
+   },
+   "questions": [
+    {
+     "q": "Which gatehouse is it?",
+     "options": [
+      {
+       "name": "Kasteel Rivieren, Klimmen",
+       "verdict": "prime",
+       "why": "The same roof windows, stone frames and arch, and the same sloping stones along the bridge."
+      },
+      {
+       "name": "Kasteel Hoensbroek",
+       "verdict": "unlikely",
+       "why": "Also a steep roof and an arch, but the windows and the stonework are different."
+      }
+     ]
+    }
+   ],
+   "clues": [
+    "Three windows form the shape of the letter L.",
+    "Sloping stones support the low walls of the bridge. That is unusual.",
+    "The archive filed the photo under farms in Limburg."
+   ],
+   "steps": [
+    {
+     "title": "Look at castle gates in Limburg",
+     "text": "We compared the photo with several gatehouses. Only one has the same three windows."
+    },
+    {
+     "title": "Compare the pictures",
+     "text": "A photo of 1941 shows the same sloping stones along the bridge. By 2010 most of them had gone."
+    }
+   ],
+   "rejected": [
+    "The gatehouse of Kasteel Hoensbroek has other windows and other stonework.",
+    "Less likely: the gatehouses of Arcen, Neubourg, Aldenghoor and Heijen. They look different in the photos we saw."
+   ],
+   "open": [
+    "A check by the Cultural Heritage Agency or a local history society.",
+    "When was the photo taken, and by whom?"
+   ],
+   "hints": [
+    "Do you have an old photo of this gatehouse? The castle is private property, so please do not enter the grounds for us."
+   ],
+   "evidence": [
+    {
+     "label": "Original photo record (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Poortgebouw_-_Unknown_-_20496426_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 1941, Kasteel Rivieren",
+     "url": "https://commons.wikimedia.org/wiki/File:Exterieur_-_Retersbeek_-_20125579_-_RCE.jpg"
+    },
+    {
+     "label": "Photo of 2010, Kasteel Rivieren",
+     "url": "https://commons.wikimedia.org/wiki/File:Voerendaal-Kasteel_Rivieren_(10).JPG"
+    }
+   ],
+   "log": [
+    {
+     "date": "2026-12-22",
+     "text": "Found on Wikimedia Commons with only the province. A photo of 1941 shows the same gatehouse and bridge."
+    }
+   ],
+   "board": {
+    "h": 1180,
+    "nodes": [
+     {
+      "id": "my",
+      "kind": "photo",
+      "image": "mystery-20496426-gatehouse.jpg",
+      "title": "The mystery photo",
+      "state": "known",
+      "x": 50,
+      "y": 2,
+      "w": 19
+     },
+     {
+      "id": "rec",
+      "kind": "note",
+      "text": "Province of Limburg. No castle, no date.",
+      "title": "The record",
+      "state": "known",
+      "x": 16,
+      "y": 4,
+      "w": 22
+     },
+     {
+      "id": "cmp",
+      "kind": "photo",
+      "image": "rivieren-gatehouse-compare.jpg",
+      "title": "Side by side",
+      "state": "known",
+      "x": 82,
+      "y": 3,
+      "w": 25
+     },
+     {
+      "id": "r41",
+      "kind": "photo",
+      "image": "rivieren-castle-1941.jpg",
+      "title": "Kasteel Rivieren, 1941",
+      "state": "known",
+      "x": 82,
+      "y": 34,
+      "w": 17
+     },
+     {
+      "id": "nm",
+      "kind": "note",
+      "text": "Same windows, arch and bridge.",
+      "title": "Gatehouse of Kasteel Rivieren",
+      "state": "likely",
+      "x": 50,
+      "y": 44,
+      "w": 24
+     },
+     {
+      "id": "out",
+      "kind": "ruled",
+      "text": "Kasteel Hoensbroek: other windows and stonework.",
+      "title": "Set aside",
+      "state": "missing",
+      "x": 15,
+      "y": 42,
+      "w": 21
+     },
+     {
+      "id": "r10",
+      "kind": "photo",
+      "image": "rivieren-castle-2010.jpg",
+      "title": "Kasteel Rivieren, 2010",
+      "state": "known",
+      "x": 82,
+      "y": 68,
+      "w": 24
+     },
+     {
+      "id": "m2",
+      "kind": "missing",
+      "text": "The photographer and the date are unknown.",
+      "title": "When and by whom?",
+      "state": "missing",
+      "x": 18,
+      "y": 78,
+      "w": 23
+     },
+     {
+      "id": "m1",
+      "kind": "missing",
+      "text": "The heritage agency or a local expert still has to agree.",
+      "title": "Independent check",
+      "state": "missing",
+      "x": 50,
+      "y": 78,
+      "w": 24
+     }
+    ],
+    "links": [
+     {
+      "a": "my",
+      "b": "rec",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "cmp",
+      "label": "enlarged",
+      "style": "solid"
+     },
+     {
+      "a": "cmp",
+      "b": "r41",
+      "label": "same details",
+      "style": "solid"
+     },
+     {
+      "a": "r41",
+      "b": "nm",
+      "label": "name on the record",
+      "style": "solid"
+     },
+     {
+      "a": "my",
+      "b": "nm",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "r41",
+      "b": "r10",
+      "label": "",
+      "style": "solid"
+     },
+     {
+      "a": "rec",
+      "b": "out",
+      "label": "",
+      "style": "dashed"
+     },
+     {
+      "a": "nm",
+      "b": "m2",
+      "label": "",
+      "style": "missing"
+     },
+     {
+      "a": "nm",
+      "b": "m1",
+      "label": "",
+      "style": "missing"
+     }
+    ]
+   }
+  },
+  {
    "id": "5436",
    "slug": "5436-church-between-two-trees",
    "title": "The Church between Two Trees",
