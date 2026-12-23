@@ -10989,12 +10989,17 @@
    "questions": [],
    "clues": [
     "A crowned, bearded saint holds a sword and a small church. That often means a ruler who founded a church.",
-    "The second saint holds a palm branch, the sign of a martyr."
+    "The second saint holds a palm branch, the sign of a martyr.",
+    "Our best guess for the crowned saint is Charlemagne or Emperor Henry II. There is no name on the glass."
    ],
    "steps": [
     {
      "title": "Read the record",
      "text": "Slides D-05326 to D-05329 are filed under the St. Plechelmus church in Oldenzaal. The agency writes that they do not seem to belong there."
+    },
+    {
+     "title": "Compare the windows in Oldenzaal",
+     "text": "The windows we could see in photos of that church look different: high, pointed canopies and no border of leaves and rounds. That supports the doubt of the agency."
     }
    ],
    "rejected": [],
@@ -11139,7 +11144,8 @@
     "The side and the rear of the house are covered with wide, dark, overlapping boards.",
     "Two carved wooden finials stand on the roof: one on the gable and one, with a heart, on the dormer.",
     "Crates and bottles are piled up beside the house. Perhaps there was a cafe or a shop next door.",
-    "The buildings around it are tall, so this looks like a small town or the centre of a village."
+    "The buildings around it are tall, so this looks like a small town or the centre of a village.",
+    "Houses of this type, with dark boards and a low front, stand in old towns around the former Zuiderzee, such as Edam. It is a direction to search in, not a proof."
    ],
    "steps": [
     {
@@ -13083,9 +13089,9 @@
    "id": "8435g",
    "slug": "8435g-kerkenveld-chapel",
    "title": "The Little Brick Chapel",
-   "place": "Probably Kerkenveld, Drenthe",
+   "place": "Kerkenveld, Drenthe",
    "status": "strong-candidate",
-   "status_note": "Hypothesis from one visual comparison and a place-name match. Not solved: no independent human has confirmed it.",
+   "status_note": "The house beside the chapel matches a photo with the village name printed on it, detail by detail. We still look for a photo of the old chapel front, and for an independent check.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15361",
    "summary": "A small brick chapel with a belfry turret with a weathercock, a house beside it, bare winter fields. The card back is said to read 'Kerken Bovenveen'. That is the old name of Kerkenveld in Drenthe, where a Reformed evangelisation chapel was founded in 1900 and enlarged in 1912.",
    "images": [
@@ -13196,6 +13202,10 @@
     {
      "title": "Compare with a local-history photo",
      "text": "A book photo of the 1930s shows the chapel and its neighbouring dwelling. Same turret, same arrangement; only the front gable differs, and its caption names the 1912 enlargement."
+    },
+    {
+     "title": "Compare the house",
+     "text": "A sharp scan of the 1930s photo reads 'Kerkenveld, Kerk en Pastorie'. The house has the same two windows, door and two windows with low arches, the same shutters, the same dormer and a chimney at each end."
     }
    ],
    "rejected": [
@@ -13260,6 +13270,10 @@
     {
      "date": "2026-12-22",
      "text": "Added the surviving street name. Old maps turn out to be too coarse to show the shape of the chapel."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Compared again with a sharp scan. The house beside the chapel now matches in every visible detail."
     }
    ],
    "board": {
@@ -13516,7 +13530,8 @@
     "One window is filled with brick and carries iron S-shaped wall anchors.",
     "The 'stone portal on the right' that the poster mentions is a pair of garden gate piers at the picture's edge, not part of the church.",
     "The 'nursery garden' reading is unproven: it could just be a vegetable garden.",
-    "Two of the gardeners wear peaked caps, all are in shirtsleeves, and behind them stands a pavilion of birch poles. German soldiers built gardens like this behind the front in the First World War. That is a lead, not proof: no badge can be read."
+    "Two of the gardeners wear peaked caps, all are in shirtsleeves, and behind them stands a pavilion of birch poles. German soldiers built gardens like this behind the front in the First World War. That is a lead, not proof: no badge can be read.",
+    "The walls look like chalk or limestone, and the square tower has a slim pointed roof. Similar village churches stand in the north-east of France, in Champagne and the Ardennes."
    ],
    "steps": [
     {
