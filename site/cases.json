@@ -1684,15 +1684,15 @@
    "title": "The Empty Quay",
    "place": "Willemskade, Rotterdam, Zuid-Holland",
    "status": "strong-candidate",
-   "status_note": "The place matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status_note": "The museum already knew this one. Its newer data names the same quay. The copy we worked from did not.",
    "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_kade,_vermoedelijk_in_Rotterdam,_RP-F-2005-29.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
-   "summary": "A wide quay with trees and grand houses, and nobody in sight. The museum wrote: probably in Rotterdam. It gives no street.",
+   "summary": "A wide quay with trees and grand houses, and nobody in sight. The copy on Wikimedia Commons says: probably in Rotterdam, without a street. We found the quay by comparing pictures. Later we saw that the museum's newer data gives the same answer.",
    "images": [
     {
      "file": "mystery-rp-f-2005-29-quay.jpg",
      "caption": "The mystery photo, dated between 1850 and 1900.",
-     "credit": "Photographer unknown, 1850-1900, Rijksmuseum no. RP-F-2005-29, CC0",
+     "credit": "Attributed to Pieter Oosterhuis, 1850-1900, Rijksmuseum no. RP-F-2005-29, CC0",
      "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_een_kade,_vermoedelijk_in_Rotterdam,_RP-F-2005-29.jpg",
      "pins": [
       {
@@ -1783,7 +1783,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "The Willemskade in Rotterdam",
      "note": "The grand building was the Yacht Club. It later became the Wereldmuseum."
     },
@@ -1823,15 +1823,18 @@
     {
      "title": "Compare the pictures",
      "text": "Cart, trees and lamp stand in exactly the same places. The two pictures were taken at the same moment, or minutes apart."
+    },
+    {
+     "title": "Check the newest record",
+     "text": "Commons keeps an older copy of the museum's text. The museum's own data now says: Willemskade in Rotterdam, with the Yacht Club on the right. We should have looked there first."
     }
    ],
    "rejected": [],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
-    "Who took the photo, and when exactly?"
+    "Is the photographer really Pieter Oosterhuis? The museum thinks so. And when exactly was it taken?"
    ],
    "hints": [
-    "Do you know who sold this stereo card? That could give us the photographer."
+    "Do you know who sold this stereo card? That could help to check the photographer."
    ],
    "evidence": [
     {
@@ -1845,12 +1848,20 @@
     {
      "label": "Photo of 1971, Rotterdam",
      "url": "https://commons.wikimedia.org/wiki/File:Overzicht_-_Rotterdam_-_20192646_-_RCE.jpg"
+    },
+    {
+     "label": "The museum's newest data for this photo",
+     "url": "https://data.rijksmuseum.nl/200473175"
     }
    ],
    "log": [
     {
      "date": "2026-12-23",
      "text": "Found on Wikimedia Commons with a guess at the city. A stereo card in the same museum gives the quay."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Corrected: the museum's own data already named the Willemskade."
     }
    ],
    "board": {
@@ -1869,7 +1880,7 @@
      {
       "id": "rec",
       "kind": "note",
-      "text": "A quay, probably in Rotterdam. No street.",
+      "text": "Old copy: a quay, probably in Rotterdam. No street.",
       "title": "The record",
       "state": "known",
       "x": 16,
@@ -1901,7 +1912,7 @@
       "kind": "note",
       "text": "Same building, trees, lamp and hand cart.",
       "title": "The Willemskade in Rotterdam",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 45,
       "w": 24
@@ -1919,7 +1930,7 @@
      {
       "id": "m2",
       "kind": "missing",
-      "text": "The photographer is unknown, and the date is only a wide guess.",
+      "text": "The museum thinks of Pieter Oosterhuis. The exact date is missing.",
       "title": "Who and when?",
       "state": "missing",
       "x": 17,
@@ -1928,10 +1939,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The museum or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "Its newest data gives the same quay.",
+      "title": "The museum agrees",
+      "state": "known",
       "x": 50,
       "y": 78,
       "w": 24
@@ -1984,7 +1995,7 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    }
