@@ -184,6 +184,12 @@ class BuildTests(unittest.TestCase):
                 self.assertIn("Waiting for confirmation", (self.out / f"{c['slug']}.html").read_text(encoding="utf-8"))
                 self.assertIn("In attesa di conferma", (self.out / "it" / f"{c['slug']}.html").read_text(encoding="utf-8"))
 
+    def test_letters_are_shown_on_their_case(self):
+        for c in DATA["cases"]:
+            for l in c.get("letters", []):
+                self.assertTrue(l["from"] and l["date"] and l["text"], c["id"])
+                self.assertIn("class='letter'", (self.out / f"{c['slug']}.html").read_text(encoding="utf-8"), c["id"])
+
     def test_author_about_page_and_sitemap(self):
         about = (self.out / "about.html").read_text(encoding="utf-8")
         self.assertIn("Chiara Cattani", about)

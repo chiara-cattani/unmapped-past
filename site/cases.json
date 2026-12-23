@@ -331,7 +331,19 @@
    "reviewed_by": {
     "date": "2026-12-23",
     "text": "Two independent checks on 23 December 2026: the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, and the municipal archive of Súdwest-Fryslân both confirm that this is Marktstraat 6 in Bolsward."
-   }
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-23",
+     "text": "Both are right on target. Good detective work! The evidence on your website is ample and convincing."
+    },
+    {
+     "from": "Municipal archive of Súdwest-Fryslân",
+     "date": "2026-12-23",
+     "text": "The photos do show Marktstraat 6 and Jongemastraat 9 in Bolsward. [...] I am from Bolsward myself, so I would know these houses anywhere."
+    }
+   ]
   },
   {
    "id": "20501275",
@@ -726,7 +738,14 @@
    "reviewed_by": {
     "date": "2026-12-23",
     "text": "On 23 December 2026 the municipal archive of Súdwest-Fryslân confirmed that this is Jongemastraat 9 in Bolsward, and that the address was Polstraat 10 between 1921 and 1950."
-   }
+   },
+   "letters": [
+    {
+     "from": "Municipal archive of Súdwest-Fryslân",
+     "date": "2026-12-23",
+     "text": "The photos do show Marktstraat 6 and Jongemastraat 9 in Bolsward. [...] I am from Bolsward myself, so I would know these houses anywhere."
+    }
+   ]
   },
   {
    "id": "20524701",
@@ -7314,8 +7333,8 @@
    "slug": "20484887-mill-with-the-resting-cows",
    "title": "The Mill with the Resting Cows",
    "place": "The mill at Sloten, Friesland",
-   "status": "strong-candidate",
-   "status_note": "Mill, gate and wall stand in the same position as on a dated photo. We consider this one found, and wait for an independent check.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency agrees, and its own system already had this place.",
    "forum": "https://commons.wikimedia.org/wiki/File:Molen_COLL.S.J.BOUMA,GR.VOOR_42_-_Unknown_-_20484887_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "Four cows in a meadow, a mill behind a wall. The record says 'town unknown', with one word in the address field: Sloten. There are two Slotens with a mill. We asked which one it is.",
@@ -7376,12 +7395,12 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Sloten, Friesland",
      "note": "From the meadow outside the town wall."
     },
     "what": {
-     "state": "likely",
+     "state": "known",
      "answer": "The corn mill De Kaai, built in 1755",
      "note": "It stands beside one of the water gates."
     },
@@ -7432,8 +7451,7 @@
     "Sloten near Amsterdam: its present mill dates from 1991, and the older one stood in the polder."
    ],
    "open": [
-    "In which year was the photo taken?",
-    "A check by the Cultural Heritage Agency or someone who knows Sloten."
+    "In which year was the photo taken?"
    ],
    "hints": [
     "Do you know Sloten? Tell us from which meadow you see the gate and the mill like this."
@@ -7468,6 +7486,10 @@
     {
      "date": "2026-12-22",
      "text": "Found among photos without a town on Wikimedia Commons. Matched with a photo of 1966 of the mill at Sloten, Friesland."
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The heritage agency confirms the mill. The place was already in its own system. Case solved."
     }
    ],
    "board": {
@@ -7528,17 +7550,17 @@
       "kind": "note",
       "title": "De Kaai",
       "text": "Same mill, gate and wall.",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 57,
       "w": 20
      },
      {
       "id": "rv",
-      "kind": "missing",
-      "title": "Independent check",
-      "text": "Someone who knows Sloten still has to agree.",
-      "state": "missing",
+      "kind": "note",
+      "title": "Independent check: yes",
+      "text": "The heritage agency agrees.",
+      "state": "known",
       "x": 50,
       "y": 80,
       "w": 24
@@ -7591,18 +7613,25 @@
       "a": "nm",
       "b": "rv",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
-   },
-   "review": {
-    "asked": "2026-12-22",
-    "text": "On 22 December 2026 we sent our finding to the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, and asked for a check. No answer yet. The answer will appear here, also if it proves us wrong."
    },
    "map": {
     "lat": 52.895,
     "lon": 5.645
-   }
+   },
+   "reviewed_by": {
+    "date": "2026-12-23",
+    "text": "On 23 December 2026 the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, confirmed that this is the mill at Sloten in Friesland. Its own system already named the place. The version on Wikimedia Commons still says 'unknown'."
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-23",
+     "text": "This one, the mill with the cows, is certainly solved correctly too. In our own image bank system this location was already linked to it. Perhaps a mill expert looked at it before."
+    }
+   ]
   },
   {
    "id": "20522381",
@@ -8011,7 +8040,19 @@
    "reviewed_by": {
     "date": "2026-12-23",
     "text": "On 23 December 2026 the image bank of the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, confirmed that this is the Gasthuisstraat in Doesburg."
-   }
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-23",
+     "text": "Both are right on target. Good detective work! The evidence on your website is ample and convincing."
+    },
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-23",
+     "text": "The brick house in Doesburg should be the one on the corner with the Kerkstraat, where the shop 'Het Bovenhuys' is now."
+    }
+   ]
   },
   {
    "id": "160496",
@@ -8380,7 +8421,14 @@
    "map": {
     "lat": 51.93,
     "lon": 4.37
-   }
+   },
+   "letters": [
+    {
+     "from": "Het Utrechts Archief",
+     "date": "2026-12-23",
+     "text": "That wording used to be in the description, but it was removed some time ago."
+    }
+   ]
   },
   {
    "id": "155580",

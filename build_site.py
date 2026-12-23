@@ -128,6 +128,29 @@ def review_html(c):
     return f"<aside class='review'><b>{T('Waiting for confirmation')}</b><p>{E(c['review']['text'])}</p></aside>"
 
 
+def letter_card(l, tilt, link=""):
+    return (f"<blockquote class='letter' style='--tilt:{tilt}deg'><p>{E(l['text'])}</p><div class='sig'><b>{E(l['from'])}</b>"
+            f"<small>{T('From an e-mail, translated from Dutch')}, <time>{E(l['date'])}</time></small>{link}</div></blockquote>")
+
+
+def letters_html(c):
+    """Answers from archives and local experts. Institution only, never a person's name without permission."""
+    if not c.get("letters"):
+        return ""
+    cards = "".join(letter_card(l, (-0.8, 0.9)[i % 2]) for i, l in enumerate(c["letters"]))
+    return f"<h2>{T('Letters to the detective')}</h2><div class='letters'>{cards}</div>"
+
+
+def letters_home(cases):
+    seen, cards = set(), ""
+    for c in cases:
+        for l in c.get("letters", []) if c["status"] == "confirmed" else []:
+            if l["text"] not in seen:
+                cards += letter_card(l, (-0.8, 0.9, -0.4)[len(seen) % 3], f"<a href='{E(c['slug'])}.html'>{E(c['title'])}</a>")
+                seen.add(l["text"])
+    return f"<h2>{T('Letters to the detective')}</h2><p class='hintline'>{T('What archives and local experts wrote back.')}</p><div class='letters'>{cards}</div>" if cards else ""
+
+
 def ul(items):
     if not items:
         return f"<p class='none'>{T('Nothing yet.')}</p>"
@@ -309,6 +332,7 @@ def case_page(c, data):
 <p class="summary">{E(c['summary'])}</p>
 <p><a href="{E(c['forum'])}" rel="noopener">{E(c.get('source_label') or T('Original forum thread'))}</a></p>
 </section>
+{letters_html(c)}
 {board_html(c)}
 <h2>{T('The Exhibits')}</h2><p class="hintline">{T('Click an exhibit to look closer. Numbered pins mark what to look at.')}</p>
 <div class="gallery">{gallery}</div>
@@ -460,6 +484,7 @@ def index_page(data):
 {with_expert}
 </section>
 {map_html(cases, data)}
+{letters_home(cases)}
 <h2>{T('The Case Board')}</h2>
 <p class="hintline">{T('Every folder is pinned to the board. Open one to see its own evidence wall with the red thread.')}</p>
 <div class="board">{''.join(card(c) for c in cases)}</div>

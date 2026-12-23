@@ -146,5 +146,8 @@
  "updated": "bijgewerkt",
  "yes": "ja",
  "{n} findings are now with an archive or a local expert to be checked.": "{n} bevindingen liggen nu bij een archief of een kenner ter plaatse om te worden gecontroleerd.",
- "Confirmed": "Bevestigd"
+ "Confirmed": "Bevestigd",
+ "Letters to the detective": "Post voor de speurder",
+ "What archives and local experts wrote back.": "Wat archieven en lokale kenners terugschreven.",
+ "From an e-mail, translated from Dutch": "Uit een e-mail"
 }
