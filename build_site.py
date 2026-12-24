@@ -145,7 +145,7 @@ def letters_home(cases):
     seen, cards = set(), ""
     for c in cases:
         for l in c.get("letters", []) if c["status"] == "confirmed" else []:
-            if l["text"] not in seen:
+            if l["text"] not in seen and not l.get("case_only"):
                 cards += letter_card(l, (-0.8, 0.9, -0.4)[len(seen) % 3], f"<a href='{E(c['slug'])}.html'>{E(c['title'])}</a>")
                 seen.add(l["text"])
     return f"<h2>{T('Letters to the detective')}</h2><p class='hintline'>{T('What archives and local experts wrote back.')}</p><div class='letters'>{cards}</div>" if cards else ""
@@ -157,8 +157,8 @@ def streetview_html(c):
     if not s:
         return ""
     url = (f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={s['lat']},{s['lon']}"
-           + "".join(f"&{k}={s[k]}" for k in ("heading", "pitch", "fov") if k in s))
-    return f"<p><a class='btn' href='{E(url)}' rel='noopener noreferrer'>{T('See the place today in Google Street View')}</a></p>"
+           + "".join(f"&{k}={s[k]}" for k in ("pano", "heading", "pitch", "fov") if k in s))
+    return f"<p><a class='btn' href='{E(url)}' rel='noopener noreferrer'>{E(s.get('label') or T('See the place today in Google Street View'))}</a></p>"
 
 
 def ul(items):
@@ -596,7 +596,7 @@ def toolkit_page(data):
     return page(f"{T('Toolkit')} - {data['site']['name']}", body, data, path="toolkit.html")
 
 
-KEEP = {"url", "source", "file", "image", "slug", "id", "status", "style", "kind", "state", "verdict", "date",
+KEEP = {"url", "pano", "source", "file", "image", "slug", "id", "status", "style", "kind", "state", "verdict", "date",
         "a", "b", "author", "asked", "author_url", "base_url", "feedback_url", "forum", "updated"}
 
 

@@ -336,6 +336,11 @@
     {
      "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
      "date": "2026-12-23",
+     "text": "And may I compliment you on that really nice website? Our small team regularly goes on searches like this too, often after a question or a comment."
+    },
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-23",
      "text": "Both are right on target. Good detective work! The evidence on your website is ample and convincing."
     },
     {
@@ -347,9 +352,9 @@
    "streetview": {
     "lat": 53.0614,
     "lon": 5.5219,
-    "heading": 112,
-    "pitch": 18,
-    "fov": 80
+    "heading": 113,
+    "pitch": 16,
+    "fov": 60
    }
   },
   {
@@ -751,14 +756,20 @@
      "from": "Municipal archive of Súdwest-Fryslân",
      "date": "2026-12-23",
      "text": "The photos do show Marktstraat 6 and Jongemastraat 9 in Bolsward. [...] I am from Bolsward myself, so I would know these houses anywhere."
+    },
+    {
+     "from": "Municipal archive of Súdwest-Fryslân",
+     "date": "2026-12-23",
+     "case_only": true,
+     "text": "In the period 1921-1950 the address of the second house was indeed Polstraat 10. The street name was changed to Jongemastraat in 1950."
     }
    ],
    "streetview": {
     "lat": 53.06175,
     "lon": 5.52325,
-    "heading": 200,
-    "pitch": 10,
-    "fov": 80
+    "heading": 204,
+    "pitch": 8,
+    "fov": 50
    }
   },
   {
@@ -1476,17 +1487,27 @@
     ]
    },
    "map": {
-    "lat": 52.7035,
-    "lon": 5.296
+    "lat": 52.7034,
+    "lon": 5.29705
    },
    "reviewed_by": {
     "date": "2026-12-24",
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 52.7035,
-    "lon": 5.296
-   }
+    "lat": 52.70332,
+    "lon": 5.29723,
+    "heading": 322,
+    "pitch": 9,
+    "fov": 70
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "RP-F-F00794-H",
@@ -3153,8 +3174,18 @@
    },
    "streetview": {
     "lat": 52.70463,
-    "lon": 5.29478
-   }
+    "lon": 5.29465,
+    "heading": 74,
+    "pitch": 3,
+    "fov": 45
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "20496426",
@@ -3499,17 +3530,27 @@
     ]
    },
    "map": {
-    "lat": 50.89675,
-    "lon": 5.9243
+    "lat": 50.89713,
+    "lon": 5.92413
    },
    "reviewed_by": {
     "date": "2026-12-24",
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 50.89675,
-    "lon": 5.9243
-   }
+    "lat": 50.897,
+    "lon": 5.9234,
+    "heading": 88,
+    "pitch": 2,
+    "fov": 15
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "5436",
@@ -4131,9 +4172,19 @@
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 52.44826,
-    "lon": 5.83581
-   }
+    "lat": 52.44828,
+    "lon": 5.83555,
+    "heading": 82,
+    "pitch": 4,
+    "fov": 50
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "20520657",
@@ -4438,17 +4489,27 @@
     ]
    },
    "map": {
-    "lat": 52.05034,
-    "lon": 5.35
+    "lat": 52.04945,
+    "lon": 5.3523
    },
    "reviewed_by": {
     "date": "2026-12-24",
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 52.05034,
-    "lon": 5.35
-   }
+    "lat": 52.04918,
+    "lon": 5.35223,
+    "heading": 8,
+    "pitch": 3,
+    "fov": 35
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "907-9378",
@@ -6932,7 +6993,7 @@
     "where": {
      "state": "known",
      "answer": "Rijssen, Overijssel",
-     "note": "The pump was moved later. Where it stood in 1938 is still open."
+     "note": "A local newspaper says that it once stood close to the Baan garage. The word GARAGE can be read behind the pump in the photo."
     },
     "what": {
      "state": "known",
@@ -6972,15 +7033,19 @@
     {
      "title": "Look at the background",
      "text": "The background is different in 1938, 1967 and 2013. A pump can be moved, so we do not use the background as proof."
+    },
+    {
+     "title": "Read the garage sign",
+     "text": "In 2018 a local newspaper wrote that the pump once stood close to the Baan garage, and that it belongs on the Haarstraat. That fits the garage sign in the photo. We have not yet found a picture of that garage."
     }
    ],
    "rejected": [],
    "open": [
-    "Where in Rijssen did the pump stand in 1938, in front of a garage?",
+    "Is the garage in the photo the Baan garage, and where exactly did it stand?",
     "The online copy is small and coarse, so fine carving cannot be compared."
    ],
    "hints": [
-    "Do you know old Rijssen? Look for the garage behind the pump."
+    "Do you know old Rijssen? Look for a photo of the Baan garage."
    ],
    "evidence": [
     {
@@ -6998,6 +7063,10 @@
     {
      "label": "Photo of 2013, Rijssen",
      "url": "https://commons.wikimedia.org/wiki/File:Zandstenen_stadspomp_Rijssen.jpg"
+    },
+    {
+     "label": "Local newspaper of April 2018: the pump is back near the Haarstraat (in Dutch)",
+     "url": "https://www.hartvanrijssen.nl/algemeen/algemeen/25277/rijssense-stadspomp-weer-terug-op-oude-plek-op-het-plein-voor-winkelcentru"
     }
    ],
    "log": [
@@ -7008,6 +7077,10 @@
     {
      "date": "2026-12-24",
      "text": "The heritage agency takes over our finding. Case solved."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "A local newspaper gives a clue to the garage behind the pump."
     }
    ],
    "board": {
@@ -7086,7 +7159,7 @@
      {
       "id": "m2",
       "kind": "missing",
-      "text": "Where in Rijssen was this building in 1938?",
+      "text": "Perhaps the Baan garage, named in a local newspaper. We still need a picture of it.",
       "title": "The garage",
       "state": "missing",
       "x": 84,
@@ -7168,17 +7241,27 @@
     ]
    },
    "map": {
-    "lat": 52.30848,
-    "lon": 6.51342
+    "lat": 52.30746,
+    "lon": 6.5177
    },
    "reviewed_by": {
     "date": "2026-12-24",
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 52.30848,
-    "lon": 6.51342
-   }
+    "lat": 52.30745,
+    "lon": 6.5173,
+    "heading": 91,
+    "pitch": 0,
+    "fov": 15
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "20511795",
@@ -7548,8 +7631,8 @@
     ]
    },
    "map": {
-    "lat": 52.475,
-    "lon": 6.064
+    "lat": 52.47499,
+    "lon": 6.0669
    },
    "reviewed_by": {
     "date": "2026-12-24",
@@ -7557,8 +7640,18 @@
    },
    "streetview": {
     "lat": 52.475,
-    "lon": 6.064
-   }
+    "lon": 6.0667,
+    "heading": 94,
+    "pitch": -1,
+    "fov": 20
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "8194g",
@@ -11186,9 +11279,19 @@
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 53.099,
-    "lon": 5.8
-   }
+    "lat": 53.099686,
+    "lon": 5.798756,
+    "heading": 130,
+    "pitch": 3,
+    "fov": 45
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "JMel-0079",
@@ -11339,7 +11442,14 @@
    "map": {
     "lat": 52.0141,
     "lon": 6.1371
-   }
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "I have adopted all your suggestions, except the pump in Doesburg. I could not work out its exact spot. So as far as I am concerned, that one stays open!"
+    }
+   ]
   },
   {
    "id": "JMel-0047",
@@ -11480,9 +11590,21 @@
     "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
    },
    "streetview": {
-    "lat": 52.076,
-    "lon": 6.1794
-   }
+    "lat": 52.0761624,
+    "lon": 6.1792592,
+    "pano": "CIHM0ogKEICAgIDqi8n_owE",
+    "heading": 313,
+    "pitch": -4,
+    "fov": 40,
+    "label": "See the well in a street panorama of 2018 (Google Street View)"
+   },
+   "letters": [
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-24",
+     "text": "Many thanks again. It was a quiet day today, so I had time to look at this. I have adopted all your suggestions, except the pump in Doesburg."
+    }
+   ]
   },
   {
    "id": "JMel-0421",
@@ -13806,7 +13928,7 @@
    "title": "The Little Brick Chapel",
    "place": "Kerkenveld, Drenthe",
    "status": "strong-candidate",
-   "status_note": "The house beside the chapel matches a photo with the village name printed on it, detail by detail. We still look for a photo of the old chapel front, and for an independent check.",
+   "status_note": "The keeper of the local digital archive also thinks that this is Kerkenveld. The house beside the chapel matches a photo with the village name on it. We still look for a photo of the old chapel front, from before 1912.",
    "forum": "https://inoudeansichten.nl/zoekplaatjes/viewtopic.php?t=15361",
    "summary": "A small brick chapel with a belfry turret with a weathercock, a house beside it, bare winter fields. The card back is said to read 'Kerken Bovenveen'. That is the old name of Kerkenveld in Drenthe, where a Reformed evangelisation chapel was founded in 1900 and enlarged in 1912.",
    "images": [
@@ -13989,6 +14111,10 @@
     {
      "date": "2026-12-23",
      "text": "Compared again with a sharp scan. The house beside the chapel now matches in every visible detail."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The keeper of the local digital archive sent a photo and thinks that it matches the card. It shows the chapel after 1912, so the old front is still missing."
     }
    ],
    "board": {
@@ -14076,13 +14202,13 @@
      },
      {
       "id": "rev",
-      "kind": "missing",
+      "kind": "note",
       "x": 84,
       "y": 64,
       "w": 20,
-      "state": "missing",
+      "state": "likely",
       "title": "INDEPENDENT REVIEW",
-      "text": "Someone who knows Kerkenveld or its archives must confirm it. Until then, not solved."
+      "text": "The keeper of the local digital archive thinks that it matches. A photo of the old front would settle it."
      }
     ],
     "links": [
@@ -14144,7 +14270,7 @@
       "a": "old",
       "b": "rev",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      },
      {
       "a": "m2",
@@ -14162,12 +14288,19 @@
    },
    "review": {
     "asked": "2026-12-22",
-    "text": "On 22 December 2026 we asked the people behind the village website of Alteveer and Kerkenveld to check this. The answer will appear here, also if it proves us wrong."
+    "text": "On 23 December 2026 the keeper of the local digital archive answered: a photo from that archive matches, in the keeper's opinion. That supports Kerkenveld. The photo shows the chapel after 1912, so we still wait for one with the old front."
    },
    "map": {
     "lat": 52.679,
     "lon": 6.567
-   }
+   },
+   "letters": [
+    {
+     "from": "Keeper of the digital archive of Alteveer and Kerkenveld",
+     "date": "2026-12-23",
+     "text": "How nice that you are looking into this. I had a look in my archives and came across a photo that, in my opinion, matches yours."
+    }
+   ]
   },
   {
    "id": "8429g",
