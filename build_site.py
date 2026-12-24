@@ -157,7 +157,7 @@ def streetview_html(c):
     if not s:
         return ""
     url = (f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={s['lat']},{s['lon']}"
-           f"&heading={s['heading']}&pitch={s['pitch']}&fov={s['fov']}")
+           + "".join(f"&{k}={s[k]}" for k in ("heading", "pitch", "fov") if k in s))
     return f"<p><a class='btn' href='{E(url)}' rel='noopener noreferrer'>{T('See the place today in Google Street View')}</a></p>"
 
 

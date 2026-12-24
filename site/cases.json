@@ -5,7 +5,7 @@
   "author": "Chiara Cattani",
   "author_url": "https://github.com/chiara-cattani",
   "base_url": "https://chiara-cattani.github.io/unmapped-past/",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "feedback_url": "https://github.com/chiara-cattani/unmapped-past/issues"
  },
  "cases": [
@@ -743,8 +743,8 @@
     "lon": 5.5231
    },
    "reviewed_by": {
-    "date": "2026-12-23",
-    "text": "On 23 December 2026 the municipal archive of Súdwest-Fryslân confirmed that this is Jongemastraat 9 in Bolsward, and that the address was Polstraat 10 between 1921 and 1950."
+    "date": "2026-12-24",
+    "text": "On 23 December 2026 the municipal archive of Súdwest-Fryslân confirmed that this is Jongemastraat 9 in Bolsward, and that the address was Polstraat 10 between 1921 and 1950. On 24 December the Rijksdienst voor het Cultureel Erfgoed (the heritage agency) answered that it has taken over the place too."
    },
    "letters": [
     {
@@ -1121,8 +1121,8 @@
    "slug": "20524701-merchants-house-with-cellar-doors",
    "title": "The Merchant's House with the Cellar Doors",
    "place": "Wierdijk 16, Enkhuizen, Noord-Holland",
-   "status": "strong-candidate",
-   "status_note": "The whole front matches detail by detail. We consider this one found, and wait for an independent check.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:Koopmanswoningen_-_Unknown_-_20524701_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "In 1942 a photographer recorded an old merchant's house with a cut-off gable. The record says only 'Noord-Holland, city unknown'. Six years later a museum photographed the same house, before it was restored.",
@@ -1226,7 +1226,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Wierdijk 16, Enkhuizen",
      "note": "The Zuiderzeemuseum lists it among its own buildings."
     },
@@ -1281,7 +1281,6 @@
     "Other old fronts on the Dijk and the Wierdijk: other windows and gables."
    ],
    "open": [
-    "A check by the Zuiderzeemuseum or the Cultural Heritage Agency.",
     "When exactly was the gable rebuilt?"
    ],
    "hints": [
@@ -1313,6 +1312,10 @@
     {
      "date": "2026-12-22",
      "text": "Two photos without a place, found on Wikimedia Commons. Both show Wierdijk 16 in Enkhuizen, matched with museum photos of 1948."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -1383,7 +1386,7 @@
       "kind": "note",
       "text": "Same windows, stone bands, cellar doors and neighbours.",
       "title": "Wierdijk 16, Enkhuizen",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 62,
       "w": 22
@@ -1400,10 +1403,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The museum or the heritage agency still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 50,
       "y": 82,
       "w": 24
@@ -1468,11 +1471,19 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
+    "lat": 52.7035,
+    "lon": 5.296
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
     "lat": 52.7035,
     "lon": 5.296
    }
@@ -2810,8 +2821,8 @@
    "slug": "20515311-door-with-overlapping-circles",
    "title": "The Door with the Overlapping Circles",
    "place": "Breedstraat 43, Enkhuizen, Noord-Holland",
-   "status": "strong-candidate",
-   "status_note": "Every detail around the door matches, down to a small plate on the wall. We consider this one found, and wait for an independent check.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:Speklagen,_bogen,_boven_ramen_en_deur,_bewerkt_bovenlicht_-_Unknown_-_20515311_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A front door between striped brick arches, photographed in 1942. The record describes the door but not the town. The window above it, with two overlapping circles, is still there.",
@@ -2889,7 +2900,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Breedstraat 43, Enkhuizen",
      "note": "National monument no. 14982."
     },
@@ -2942,7 +2953,6 @@
     "Breedstraat 41, Enkhuizen: another window above the door and a carved door."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or someone who knows Enkhuizen.",
     "A second small plate, left of the door in 1942, is not on the later photo."
    ],
    "hints": [
@@ -2970,6 +2980,10 @@
     {
      "date": "2026-12-22",
      "text": "Found among photos of doors without a place on Wikimedia Commons. Matched with an older and a recent photo of Breedstraat 43."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -3040,7 +3054,7 @@
       "kind": "note",
       "text": "Same circles, arches, wall anchor and plate.",
       "title": "Breedstraat 43, Enkhuizen",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 62,
       "w": 22
@@ -3057,10 +3071,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "Someone who knows Enkhuizen still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 50,
       "y": 82,
       "w": 24
@@ -3125,13 +3139,21 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
-    "lat": 52.702,
-    "lon": 5.29
+    "lat": 52.70463,
+    "lon": 5.29478
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
+    "lat": 52.70463,
+    "lon": 5.29478
    }
   },
   {
@@ -3139,8 +3161,8 @@
    "slug": "20496426-gatehouse-over-the-moat",
    "title": "The Gatehouse over the Moat",
    "place": "Kasteel Rivieren, near Klimmen, Limburg",
-   "status": "strong-candidate",
-   "status_note": "The gate matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:Poortgebouw_-_Unknown_-_20496426_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A bridge leads to a gatehouse with a steep roof. The record only says that it stands somewhere in the province of Limburg.",
@@ -3244,7 +3266,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Gatehouse of Kasteel Rivieren",
      "note": "A listed castle near Klimmen."
     },
@@ -3296,7 +3318,6 @@
     "Less likely: the gatehouses of Arcen, Neubourg, Aldenghoor and Heijen. They look different in the photos we saw."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
     "When was the photo taken, and by whom?"
    ],
    "hints": [
@@ -3320,6 +3341,10 @@
     {
      "date": "2026-12-22",
      "text": "Found on Wikimedia Commons with only the province. A photo of 1941 shows the same gatehouse and bridge."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -3370,7 +3395,7 @@
       "kind": "note",
       "text": "Same windows, arch and bridge.",
       "title": "Gatehouse of Kasteel Rivieren",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 44,
       "w": 24
@@ -3407,10 +3432,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The heritage agency or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 50,
       "y": 78,
       "w": 24
@@ -3469,13 +3494,21 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
-    "lat": 50.879,
-    "lon": 5.896
+    "lat": 50.89675,
+    "lon": 5.9243
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
+    "lat": 50.89675,
+    "lon": 5.9243
    }
   },
   {
@@ -3791,8 +3824,8 @@
    "slug": "20520649-gate-of-1650",
    "title": "The Gate of 1650",
    "place": "Weduwenhof, Elburg, Gelderland",
-   "status": "strong-candidate",
-   "status_note": "The gate matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:Poort_met_jaartal_1650_-_Unknown_-_20520649_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "An old brick gate opens onto a courtyard. The words 'ANNO 1650' stand above the arch. The archive knows the photographer and the date, but not the town.",
@@ -3873,7 +3906,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "The Weduwenhof in Elburg",
      "note": "A court of small houses, once built for widows."
     },
@@ -3925,7 +3958,6 @@
     "Less likely: the gates we saw in Harderwijk and Hattem. They look very different."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
     "What did the second line of letters say? In 1962 most of it was already gone."
    ],
    "hints": [
@@ -3949,6 +3981,10 @@
     {
      "date": "2026-12-22",
      "text": "Found on Wikimedia Commons without a town. One word in the description led us to Elburg, and a photo of 1962 shows the same gate."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -3999,7 +4035,7 @@
       "kind": "note",
       "text": "Same date, shell, knob, balls and small stone.",
       "title": "The Weduwenhof in Elburg",
-      "state": "likely",
+      "state": "known",
       "x": 48,
       "y": 48,
       "w": 24
@@ -4026,10 +4062,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The heritage agency or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 56,
       "y": 78,
       "w": 24
@@ -4082,13 +4118,21 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
-    "lat": 52.447,
-    "lon": 5.833
+    "lat": 52.44826,
+    "lon": 5.83581
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
+    "lat": 52.44826,
+    "lon": 5.83581
    }
   },
   {
@@ -4096,8 +4140,8 @@
    "slug": "20520657-gate-with-the-clock",
    "title": "The Gate with the Clock",
    "place": "Maarten Maartenshuis, Doorn, Utrecht",
-   "status": "strong-candidate",
-   "status_note": "The gate matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:Poort_met_klok;_MM_fecit_MIMIII_-_Unknown_-_20520657_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A drive runs through a tall gate with a clock above the arch. The archive says it stands between Doorn and Maarn, but not which building it is.",
@@ -4178,7 +4222,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Gatehouse of the Maarten Maartenshuis, Doorn",
      "note": "The house is used for meetings today, according to Wikipedia."
     },
@@ -4222,7 +4266,6 @@
    ],
    "rejected": [],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
     "When was the photo taken, and by whom?",
     "Where do the letters 'MM fecit' stand? We cannot see them in the photo."
    ],
@@ -4247,6 +4290,10 @@
     {
      "date": "2026-12-22",
      "text": "Found on Wikimedia Commons without the name of the building. A photo of 2010 shows the same clock and wall anchors."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -4307,7 +4354,7 @@
       "kind": "note",
       "text": "Same clock, anchors, window sill and arch.",
       "title": "Gatehouse of the Maarten Maartenshuis, Doorn",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 50,
       "w": 24
@@ -4324,10 +4371,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The heritage agency or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 52,
       "y": 78,
       "w": 24
@@ -4386,13 +4433,21 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
-    "lat": 52.033,
-    "lon": 5.345
+    "lat": 52.05034,
+    "lon": 5.35
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
+    "lat": 52.05034,
+    "lon": 5.35
    }
   },
   {
@@ -6759,8 +6814,8 @@
    "slug": "20511247-pump-of-1799",
    "title": "The Pump of 1799",
    "place": "Town pump, Rijssen, Overijssel",
-   "status": "strong-candidate",
-   "status_note": "The pump matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:PBK;_stadspomp_anno_1799_-_Unknown_-_20511247_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A picture postcard of a stone town pump, dated 1938. The record gives the province, Overijssel, and the year on the pump, 1799, but no town. The arms on the pump give the town away: Rijssen.",
@@ -6875,7 +6930,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Rijssen, Overijssel",
      "note": "The pump was moved later. Where it stood in 1938 is still open."
     },
@@ -6921,7 +6976,6 @@
    ],
    "rejected": [],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
     "Where in Rijssen did the pump stand in 1938, in front of a garage?",
     "The online copy is small and coarse, so fine carving cannot be compared."
    ],
@@ -6950,6 +7004,10 @@
     {
      "date": "2026-12-22",
      "text": "Found among pumps without a place on Wikimedia Commons. Matched with photos of the town pump of Rijssen."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -7020,7 +7078,7 @@
       "kind": "note",
       "text": "Same arms, year, stone ball and iron band.",
       "title": "The town pump of Rijssen",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 64,
       "w": 22
@@ -7037,10 +7095,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The heritage agency or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 50,
       "y": 83,
       "w": 24
@@ -7105,13 +7163,21 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
-    "lat": 52.307,
-    "lon": 6.518
+    "lat": 52.30848,
+    "lon": 6.51342
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
+    "lat": 52.30848,
+    "lon": 6.51342
    }
   },
   {
@@ -7119,8 +7185,8 @@
    "slug": "20511795-pump-with-the-lion",
    "title": "The Pump with the Lion",
    "place": "Town pump, Hattem, Gelderland",
-   "status": "strong-candidate",
-   "status_note": "The pump matches in every detail we can see. We think this one is found, but nobody independent has checked it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://commons.wikimedia.org/wiki/File:Waterpomp,_nalatenschap_Hoeffer_-_Unknown_-_20511795_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A stone pump with a lion on top, against a brick wall. The record has no date and no town, only the province, Gelderland. A photo of 1907 shows the same pump, the same wooden post and the same wall in Hattem.",
@@ -7225,7 +7291,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "Hattem, Gelderland",
      "note": "The wall behind the pump is different in 1953. The exact earlier spot is still open."
     },
@@ -7279,7 +7345,6 @@
     "Town pumps in Zwolle and Ootmarsum: another shape and another top."
    ],
    "open": [
-    "A check by the Cultural Heritage Agency or a local history society.",
     "When was the photo taken, and by whom?",
     "Was the pump moved between 1907 and 1953, or was the wall behind it changed?",
     "The online copy is small and coarse, so fine carving cannot be compared."
@@ -7309,6 +7374,10 @@
     {
      "date": "2026-12-22",
      "text": "Found among pumps without a place on Wikimedia Commons. Matched with a photo of Hattem from 1907."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -7379,7 +7448,7 @@
       "kind": "note",
       "text": "Same lion, cap, panel, post and arch.",
       "title": "The town pump of Hattem",
-      "state": "likely",
+      "state": "known",
       "x": 50,
       "y": 64,
       "w": 22
@@ -7406,10 +7475,10 @@
      },
      {
       "id": "m1",
-      "kind": "missing",
-      "text": "The heritage agency or a local expert still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 50,
       "y": 83,
       "w": 24
@@ -7474,11 +7543,19 @@
       "a": "nm",
       "b": "m1",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      }
     ]
    },
    "map": {
+    "lat": 52.475,
+    "lon": 6.064
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
     "lat": 52.475,
     "lon": 6.064
    }
@@ -10667,8 +10744,8 @@
    "slug": "20467213-church-on-the-mound",
    "title": "The Church on the Mound",
    "place": "Friens, Friesland",
-   "status": "strong-candidate",
-   "status_note": "This was already known. A book of 1991 prints the same photo with the name Friens. We found the place another way and saw this later.",
+   "status": "confirmed",
+   "status_note": "Solved, but not first: a book of 1991 already printed this photo with the name Friens. The heritage agency has now taken over the place.",
    "forum": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_terp_-_Unknown_-_20467213_-_RCE.jpg",
    "source_label": "Original photo record (Wikimedia Commons)",
    "summary": "A small church hides behind trees on a mound in the fields. The record calls it 'View of the terp' and gives no place. The answer was already in a book of 1991: this is Friens.",
@@ -10793,7 +10870,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "The church of Friens",
      "note": "Seen from the fields on the north-west side."
     },
@@ -10861,7 +10938,6 @@
     "Less likely: Idaard and Roordahuizum, two churches nearby. Their towers have another shape."
    ],
    "open": [
-    "A check by someone from Friens or a local history group.",
     "When was the photo taken?",
     "Who took the photo? The record names Klaas Uilkema, the book only names the foundation SHBO."
    ],
@@ -10906,6 +10982,10 @@
     {
      "date": "2026-12-23",
      "text": "Correction: a book of 1991 already named the place."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "board": {
@@ -10966,7 +11046,7 @@
       "kind": "note",
       "text": "Same outline from the same field, barn included.",
       "title": "Friens, Friesland",
-      "state": "likely",
+      "state": "known",
       "x": 46,
       "y": 46,
       "w": 22
@@ -10993,10 +11073,10 @@
      },
      {
       "id": "miss",
-      "kind": "missing",
-      "text": "Someone from Friens still has to agree.",
-      "title": "Independent check",
-      "state": "missing",
+      "kind": "note",
+      "text": "The heritage agency has taken over this place.",
+      "title": "Independent check: yes",
+      "state": "known",
       "x": 46,
       "y": 85,
       "w": 25
@@ -11087,7 +11167,7 @@
       "a": "t26",
       "b": "miss",
       "label": "",
-      "style": "missing"
+      "style": "solid"
      },
      {
       "a": "u",
@@ -11100,6 +11180,14 @@
    "map": {
     "lat": 53.099,
     "lon": 5.8
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
+    "lat": 53.099,
+    "lon": 5.8
    }
   },
   {
@@ -11108,7 +11196,7 @@
    "title": "The Green Pump with the Arrow",
    "place": "Gildehof, Doesburg, Gelderland",
    "status": "strong-candidate",
-   "status_note": "The arrow, the shops and the map all lead to one courtyard. We have not yet seen another photo of the pump itself.",
+   "status_note": "Strong candidate, not confirmed. The arrow, the shops and the map all lead to one courtyard, but the heritage agency could not verify the exact spot of the pump. The case stays open.",
    "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/a3b0bc98-3c9f-6a4a-1a7b-8745f1db9961",
    "source_label": "Original photo record (heritage agency image bank)",
    "summary": "A green wooden pump against a brick pillar, photographed in 2009. The heritage agency knows that it is in Doesburg, but asks where exactly. A small sign on the pump gives it away.",
@@ -11242,6 +11330,10 @@
     {
      "date": "2026-12-23",
      "text": "Case opened from the agency's own list of search pictures. The sign and the shops lead to the Gildehof."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency could not verify the exact spot. The case stays open."
     }
    ],
    "map": {
@@ -11254,8 +11346,8 @@
    "slug": "jmel-0047-well-on-the-terrace",
    "title": "The Well on the Terrace",
    "place": "Yard of the former Dickens Museum, Onderstraat, Bronkhorst, Gelderland",
-   "status": "strong-candidate",
-   "status_note": "A street photo from 2018 shows the same well, and a permit from that year names a well at this address. The heritage agency has not checked it yet.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/c3a40a98-96a4-1e91-0e96-c0cd8f34b25a",
    "source_label": "Original photo record (heritage agency image bank)",
    "summary": "A round brick well with a tiled roof, between the chairs of a cafe terrace. The village was known, but nobody had written down where the well stood. It stood beside a museum about Charles Dickens, and it is probably gone now.",
@@ -11296,7 +11388,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "The yard of the former Dickens Museum, on the Onderstraat"
     },
     "what": {
@@ -11373,9 +11465,21 @@
     {
      "date": "2026-12-23",
      "text": "Found: the yard of the former Dickens Museum. We found no earlier solution elsewhere."
+    },
+    {
+     "date": "2026-12-24",
+     "text": "The heritage agency takes over our finding. Case solved."
     }
    ],
    "map": {
+    "lat": 52.076,
+    "lon": 6.1794
+   },
+   "reviewed_by": {
+    "date": "2026-12-24",
+    "text": "On 24 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, answered that it has taken over the place we proposed."
+   },
+   "streetview": {
     "lat": 52.076,
     "lon": 6.1794
    }
