@@ -277,8 +277,68 @@ def auto_board(c):
     return {"h": H, "nodes": nodes, "links": links}
 
 
+def full_board(c):
+    """The case's board plus every picture and every written source that is not on it yet,
+    in rows of four below the rest. Notes that already tell about a source get a link to it."""
+    base = c.get("board") or auto_board(c)
+    nodes = [dict(n) for n in base["nodes"]]
+    links = list(base["links"])
+    H = base.get("h", 900)
+    if c.get("reviewed_by") and not c.get("board"):
+        links.append({"a": nodes[0]["id"], "b": "rv", "label": "", "style": "solid"})
+    ids = {n["id"]: n for n in nodes}
+    shown = {n["image"] for n in nodes if n["kind"] == "photo"}
+    extra = []
+    if c.get("reviewed_by") and not c.get("board"):
+        extra.append({"id": "rv", "kind": "note", "title": T("Independent check: yes"), "text": c["reviewed_by"]["text"], "state": "known"})
+    for i, im in enumerate(c["images"]):
+        if im["file"] not in shown:
+            extra.append({"id": f"xi{i}", "kind": "photo", "image": im["file"], "title": im.get("title") or _short(im["caption"], 60),
+                          "state": "known", "to": im.get("to")})
+    for i, e in enumerate(c["evidence"]):
+        p = e.get("proof")
+        if p and p.get("node") in ids:
+            n = ids[p["node"]]
+            n["urls"] = n.get("urls", []) + [e["url"]]
+        elif p:
+            extra.append({"id": f"xe{i}", "kind": "paper", "title": T(p["type"]), "text": e.get("text") or e["label"], "urls": [e["url"]],
+                          "state": "known", "to": p["to"]})
+    if not extra:
+        return {"h": H, "nodes": nodes, "links": links}
+    rows = [extra[i:i + 4] for i in range(0, len(extra), 4)]
+    heights = [345 if any(n["kind"] == "photo" for n in r) else 265 for r in rows]
+    total = H + sum(heights)
+    for n in nodes:
+        n["y"] = round(n["y"] * H / total, 2)
+    top = H + 10
+    for r, h in zip(rows, heights):
+        aim = lambda n: ids[n["to"]]["x"] if n.get("to") in ids else 50
+        r.sort(key=aim)   # keeps the threads from crossing
+        for i, n in enumerate(r):
+            x = min(86, max(14, aim(n))) if len(r) == 1 else 100 * (i + 0.5) / len(r)
+            n["x"], n["y"], n["w"] = round(x, 1), round(100 * top / total, 2), 20
+            to = n.pop("to", None)
+            if n["id"] != "rv":
+                links.append({"a": to if to in ids else nodes[0]["id"], "b": n["id"], "label": "", "style": "solid"})
+        nodes += r
+        top += h
+    return {"h": total, "nodes": nodes, "links": links}
+
+
+def papers_html(c):
+    """Written sources as exhibits of their own."""
+    papers = [e for e in c["evidence"] if e.get("proof")]
+    if not papers:
+        return ""
+    cards = "".join(f'''<div class="paper"><h3>{T(e["proof"]["type"])}</h3><p>{E(e.get("text") or e["label"])}</p>
+<a href="{E(e["url"])}" rel="noopener">{T("Read the source")}</a></div>''' for e in papers)
+    return f'''<h3 class="papers-h">{T("Written proof")}</h3>
+<p class="hintline">{T("Newspapers, books, archives and other sources behind the case. Most are linked, not copied, because of their rights.")}</p>
+<div class="papers">{cards}</div>'''
+
+
 def board_html(c):
-    b = c.get("board") or auto_board(c)
+    b = full_board(c)
     H = b.get("h", 900)
     by_img = {im["file"]: im for im in c["images"]}
     ids = {n["id"]: n for n in b["nodes"]}
@@ -304,9 +364,10 @@ def board_html(c):
 <button class="zoom" type="button" aria-label="{T('Enlarge')}: {E(n.get('title', ''))}"><div class="frame"><img src="{R}img/{E(im['file'])}" alt="{E(im['caption'])}">{pins_html(im.get('pins'))}</div></button>
 <figcaption><b>{E(n.get('title', ''))}</b><span class="more"><br>{E(im['caption'])}{pinlist(im.get('pins'))}<small>{T('Credit')}: {E(im['credit'])} &middot; <a href="{E(im['source'])}" rel="noopener">{T('source')}</a></small></span></figcaption></figure>"""
         else:
-            word = {"note": "", "missing": T("MISSING"), "ruled": T("RULED OUT")}[n["kind"]]
+            word = {"note": "", "missing": T("MISSING"), "ruled": T("RULED OUT"), "paper": ""}[n["kind"]]
+            src = "".join(f' <a class="nsrc" href="{E(x)}" rel="noopener">{T("source")}</a>' for x in n.get("urls", []))
             cards += f"""<div class="bnode {E(n['kind'])} {E(n['state'])}" style="{style}"><i class="bpin"></i>
-<h4>{E(n.get('title', word))}</h4><p>{E(n['text'])}</p></div>"""
+<h4>{E(n.get('title', word))}</h4><p>{E(n['text'])}{src}</p></div>"""
     legend = (f'<div class="blegend"><span><i class="bpin known"></i> {T("known")}</span><span><i class="bpin likely"></i> {T("hypothesis")}</span>'
               f'<span><i class="bpin missing"></i> {T("missing")}</span><span><svg width="38" height="8"><path class="string solid" fill="none" stroke="#c0281f" stroke-width="3" stroke-linecap="round" d="M0,4 L38,4"/></svg> ' + T("supported link") + '</span>'
               '<span><svg width="38" height="8"><path class="string dashed" fill="none" stroke="#c0281f" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 7" d="M0,4 L38,4"/></svg> ' + T("guess") + '</span>'
@@ -347,6 +408,7 @@ def case_page(c, data):
 {board_html(c)}
 <h2>{T('The Exhibits')}</h2><p class="hintline">{T('Click an exhibit to look closer. Numbered pins mark what to look at.')}</p>
 <div class="gallery">{gallery}</div>
+{papers_html(c)}
 <h2>{T('The Solution Envelope')}</h2>
 <p class="hintline">{T('Like the envelope in the board game: Where, What and When. Filled circle: known. Half: our best guess. Empty: still hidden.')}</p>
 {envelope_html(c['envelope'])}
@@ -597,7 +659,7 @@ def toolkit_page(data):
 
 
 KEEP = {"url", "pano", "source", "file", "image", "slug", "id", "status", "style", "kind", "state", "verdict", "date",
-        "a", "b", "author", "asked", "author_url", "base_url", "feedback_url", "forum", "updated"}
+        "a", "b", "author", "asked", "author_url", "base_url", "feedback_url", "forum", "updated", "proof", "to"}
 
 
 def translate(o):

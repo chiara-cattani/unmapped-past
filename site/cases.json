@@ -92,6 +92,22 @@
      "credit": "Pa3ems, 2011, via Wikimedia Commons, CC BY-SA 3.0",
      "source": "https://commons.wikimedia.org/wiki/File:Bolsward_-_Marktstraat_6_-_anno_1715_-_rm_9854.jpg",
      "pins": []
+    },
+    {
+     "file": "bolsward-marktstraat-1962.jpg",
+     "caption": "The same front in Bolsward in 1962.",
+     "credit": "G.Th. Delemarre, 1962, Rijksdienst voor het Cultureel Erfgoed no. 20037956, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bolsward_-_20037956_-_RCE.jpg",
+     "title": "Bolsward, 1962",
+     "to": "nm"
+    },
+    {
+     "file": "bolsward-marktstraat-1964.jpg",
+     "caption": "The front in Bolsward with its neighbours, 1964.",
+     "credit": "G. Dukker, 1964, Rijksdienst voor het Cultureel Erfgoed no. 20037953, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Voorgevels_-_Bolsward_-_20037953_-_RCE.jpg",
+     "title": "Bolsward, 1964",
+     "to": "nm"
     }
    ],
    "envelope": {
@@ -170,11 +186,19 @@
     },
     {
      "label": "Provisional list of Dutch monuments, Friesland (1930): Bolsward, Marktstraat 6",
-     "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php"
+     "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php",
+     "proof": {
+      "type": "Book",
+      "node": "in"
+     }
     },
     {
      "label": "List of national monuments in Bolsward (no. 9854)",
-     "url": "https://nl.wikipedia.org/wiki/Lijst_van_rijksmonumenten_in_Bolsward"
+     "url": "https://nl.wikipedia.org/wiki/Lijst_van_rijksmonumenten_in_Bolsward",
+     "proof": {
+      "type": "List",
+      "node": "nm"
+     }
     },
     {
      "label": "Heritage photo of 1922, Bolsward",
@@ -458,6 +482,14 @@
      "credit": "Baykedevries, 2015, via Wikimedia Commons, CC BY-SA 4.0, our crop",
      "source": "https://commons.wikimedia.org/wiki/File:Woonhuis_in_Bolsward_uit_1740.JPG",
      "pins": []
+    },
+    {
+     "file": "bolsward-polstraat-1922.jpg",
+     "caption": "Polstraat 10 in Bolsward in 1922, with the carved panel above the double window.",
+     "credit": "Photographer unknown, 1922, Rijksdienst voor het Cultureel Erfgoed no. 20037970, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Polstr._10,_voorgevel_-_Bolsward_-_20037970_-_RCE.jpg",
+     "title": "Polstraat 10, 1922",
+     "to": "nm"
     }
    ],
    "envelope": {
@@ -533,11 +565,19 @@
     },
     {
      "label": "Provisional list of Dutch monuments, Friesland (1930): Bolsward, Polstraat 10",
-     "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php"
+     "url": "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0007.php",
+     "proof": {
+      "type": "Book",
+      "node": "in"
+     }
     },
     {
      "label": "Monuments in the Netherlands, Friesland: Bolsward (the street was Polstraat until 1950)",
-     "url": "https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0031.php"
+     "url": "https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0031.php",
+     "proof": {
+      "type": "Book",
+      "node": "st"
+     }
     },
     {
      "label": "Heritage photo of 1922, Polstraat 10",
@@ -553,7 +593,11 @@
     },
     {
      "label": "Jongemastraat 9 on Wikimedia Commons (monument no. 9834)",
-     "url": "https://commons.wikimedia.org/wiki/Category:Jongemastraat_9,_Bolsward"
+     "url": "https://commons.wikimedia.org/wiki/Category:Jongemastraat_9,_Bolsward",
+     "proof": {
+      "type": "Photos",
+      "node": "nm"
+     }
     }
    ],
    "log": [
@@ -960,11 +1004,19 @@
     },
     {
      "label": "Record at the National Archives, 905-7434",
-     "url": "https://hdl.handle.net/10648/a90c9d72-d0b4-102d-bcf8-003048976d84"
+     "url": "https://hdl.handle.net/10648/a90c9d72-d0b4-102d-bcf8-003048976d84",
+     "proof": {
+      "type": "Archive record",
+      "node": "rec"
+     }
     },
     {
      "label": "Zeeland Archives, photos of the Hoofdpoortstraat (see RK-1050, RK-1052 and RK-1551)",
-     "url": "https://www.archieven.nl/nl/zoeken?mivast=0&mizig=210&miadt=239&miview=inv2&milang=nl&micode=5874&mizk_alle=Hoofdpoortstraat"
+     "url": "https://www.archieven.nl/nl/zoeken?mivast=0&mizig=210&miadt=239&miview=inv2&milang=nl&micode=5874&mizk_alle=Hoofdpoortstraat",
+     "proof": {
+      "type": "Archive photos",
+      "node": "za"
+     }
     },
     {
      "label": "Mill De Haas, Zierikzee, May 1964",
@@ -1233,6 +1285,14 @@
        "label": "Door frame of the house next door"
       }
      ]
+    },
+    {
+     "file": "enkhuizen-wierdijk-1948-f05516.jpg",
+     "caption": "Another photo by the museum: buildings of the Binnenmuseum on the Wierdijk, 1948, before the restoration.",
+     "credit": "Zuiderzeemuseum F05516, 1948, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Gebouwen_Binnenmuseum_Wierdijk_voor_restauratie_zuiderzeemuseum_F055162.tif",
+     "title": "Wierdijk, 1948, second photo",
+     "to": "nm"
     }
    ],
    "envelope": {
@@ -2298,7 +2358,11 @@
     },
     {
      "label": "The museum's newest data for this photo",
-     "url": "https://data.rijksmuseum.nl/200473175"
+     "url": "https://data.rijksmuseum.nl/200473175",
+     "proof": {
+      "type": "Archive record",
+      "node": "m1"
+     }
     }
    ],
    "log": [
@@ -2917,6 +2981,14 @@
      "credit": "Parsifal2000, via Wikimedia Commons, CC BY-SA 3.0 NL, cropped",
      "source": "https://commons.wikimedia.org/wiki/File:Enkhuizen_Breedstraat_43.jpg",
      "pins": []
+    },
+    {
+     "file": "enkhuizen-breedstraat-41-1942.jpg",
+     "caption": "The neighbour, Breedstraat 41 in Enkhuizen, by the same photographer, May 1942. This record does name the street.",
+     "credit": "S.J. Bouma, 1942, Rijksdienst voor het Cultureel Erfgoed no. 20524703, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Burgerwoning,_speklagen_-_Unknown_-_20524703_-_RCE.jpg",
+     "title": "Breedstraat 41, 1942",
+     "to": "nb"
     }
    ],
    "envelope": {
@@ -3707,11 +3779,19 @@
     },
     {
      "label": "Record at Leiden University Libraries",
-     "url": "http://hdl.handle.net/1887.1/item:2004769"
+     "url": "http://hdl.handle.net/1887.1/item:2004769",
+     "proof": {
+      "type": "Archive record",
+      "node": "rec"
+     }
     },
     {
      "label": "History of the church (Archimon)",
-     "url": "https://archimon.nl/overijssel/oldenzaalhofkerk.html"
+     "url": "https://archimon.nl/overijssel/oldenzaalhofkerk.html",
+     "proof": {
+      "type": "Local history",
+      "to": "nm"
+     }
     }
    ],
    "log": [
@@ -4015,7 +4095,11 @@
     },
     {
      "label": "More photos of the Weduwenhof",
-     "url": "https://commons.wikimedia.org/wiki/Category:Weduwenhof_(Elburg)"
+     "url": "https://commons.wikimedia.org/wiki/Category:Weduwenhof_(Elburg)",
+     "proof": {
+      "type": "Photos",
+      "to": "nm"
+     }
     }
    ],
    "log": [
@@ -4334,7 +4418,11 @@
     },
     {
      "label": "The Maarten Maartenshuis on Wikipedia (in Dutch)",
-     "url": "https://nl.wikipedia.org/wiki/Maarten_Maartenshuis"
+     "url": "https://nl.wikipedia.org/wiki/Maarten_Maartenshuis",
+     "proof": {
+      "type": "Encyclopedia",
+      "to": "nm"
+     }
     }
    ],
    "log": [
@@ -4744,7 +4832,11 @@
     },
     {
      "label": "Postcards of the Beemsterbrug (Purmerend in het Verleden)",
-     "url": "https://www.purmerendsverleden.nl/straten/a-tm-e/de-oude-beemsterbrug/"
+     "url": "https://www.purmerendsverleden.nl/straten/a-tm-e/de-oude-beemsterbrug/",
+     "proof": {
+      "type": "Local history",
+      "to": "nm"
+     }
     },
     {
      "label": "Photo of 2019, monument on the Afsluitdijk",
@@ -4752,7 +4844,11 @@
     },
     {
      "label": "The archive's own record today",
-     "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/a94d1186-d0b4-102d-bcf8-003048976d84"
+     "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/a94d1186-d0b4-102d-bcf8-003048976d84",
+     "proof": {
+      "type": "Archive record",
+      "to": "nm"
+     }
     }
    ],
    "log": [
@@ -5491,7 +5587,11 @@
     },
     {
      "label": "The archive's own record today",
-     "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/a8946c44-d0b4-102d-bcf8-003048976d84"
+     "url": "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/a8946c44-d0b4-102d-bcf8-003048976d84",
+     "proof": {
+      "type": "Archive record",
+      "node": "m1"
+     }
     }
    ],
    "log": [
@@ -5852,7 +5952,11 @@
     },
     {
      "label": "What the sluice does (Visit Flevoland)",
-     "url": "https://www.visitflevoland.nl/en/locaties/1821499637/kadoeler-floodgate"
+     "url": "https://www.visitflevoland.nl/en/locaties/1821499637/kadoeler-floodgate",
+     "proof": {
+      "type": "Website",
+      "to": "nm"
+     }
     }
    ],
    "log": [
@@ -6209,7 +6313,11 @@
     },
     {
      "label": "Old postcard: R.K. Kerk te Rosmalen, about 1919",
-     "url": "https://www.bhic.nl/memorix/images/search/?q=1920-004701"
+     "url": "https://www.bhic.nl/memorix/images/search/?q=1920-004701",
+     "proof": {
+      "type": "Postcard",
+      "to": "nm"
+     }
     }
    ],
    "log": [
@@ -6549,7 +6657,11 @@
     },
     {
      "label": "History of the town hall (Wikipedia, Dutch)",
-     "url": "https://nl.wikipedia.org/wiki/Stadhuis_van_Heusden"
+     "url": "https://nl.wikipedia.org/wiki/Stadhuis_van_Heusden",
+     "proof": {
+      "type": "Encyclopedia",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -6655,11 +6767,19 @@
     },
     {
      "label": "The same photo at Eindhoven in Beeld, 23 July 2025 (Facebook)",
-     "url": "https://www.facebook.com/EiB040/posts/gemeentehuis-gestel-het-gemeentehuis-van-gestel-werd-in-1899-in-gebruik-genomen/748284581077572/"
+     "url": "https://www.facebook.com/EiB040/posts/gemeentehuis-gestel-het-gemeentehuis-van-gestel-werd-in-1899-in-gebruik-genomen/748284581077572/",
+     "proof": {
+      "type": "Local history",
+      "to": "."
+     }
     },
     {
      "label": "Booklet of the Eindhoven architecture centre, 2020, picture 3 on printed page 5 (PDF)",
-     "url": "https://www.architectuurcentrumeindhoven.nl/wp-content/uploads/2020/07/ACE-OMD-2020_WEB-1.pdf"
+     "url": "https://www.architectuurcentrumeindhoven.nl/wp-content/uploads/2020/07/ACE-OMD-2020_WEB-1.pdf",
+     "proof": {
+      "type": "Book",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -6856,7 +6976,11 @@
     },
     {
      "label": "Another photo of the couple in Baarn, with the town in the caption (Alamy)",
-     "url": "https://www.alamy.com/het-prinselijk-paar-prinses-juliana-en-prins-bernhard-in-een-open-rijtuig-op-bezoek-in-baarn-image644155069.html"
+     "url": "https://www.alamy.com/het-prinselijk-paar-prinses-juliana-en-prins-bernhard-in-een-open-rijtuig-op-bezoek-in-baarn-image644155069.html",
+     "proof": {
+      "type": "Photos",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -7066,7 +7190,12 @@
     },
     {
      "label": "Local newspaper of April 2018: the pump is back near the Haarstraat (in Dutch)",
-     "url": "https://www.hartvanrijssen.nl/algemeen/algemeen/25277/rijssense-stadspomp-weer-terug-op-oude-plek-op-het-plein-voor-winkelcentru"
+     "url": "https://www.hartvanrijssen.nl/algemeen/algemeen/25277/rijssense-stadspomp-weer-terug-op-oude-plek-op-het-plein-voor-winkelcentru",
+     "proof": {
+      "type": "Newspaper",
+      "to": "m2"
+     },
+     "text": "Hart van Rijssen, 14 April 2018. The pump is back on its old square by the Haarstraat. It once stood right by the former Baan garage, and on our photo the word GARAGE is behind the pump."
     }
    ],
    "log": [
@@ -7817,7 +7946,11 @@
     },
     {
      "label": "Church of Saints Michael and Clement, Dorpsweg 82, Rotterdam (Reliwiki, in Dutch)",
-     "url": "https://reliwiki.nl/index.php/Rotterdam,_Dorpsweg_82_-_Micha%C3%ABl_en_Clemens"
+     "url": "https://reliwiki.nl/index.php/Rotterdam,_Dorpsweg_82_-_Micha%C3%ABl_en_Clemens",
+     "proof": {
+      "type": "Database",
+      "node": "db"
+     }
     },
     {
      "label": "Postcard of the church and friary (Reliwiki)",
@@ -8204,7 +8337,11 @@
     },
     {
      "label": "History of half barriers in the Netherlands (seinwezen.net, in Dutch)",
-     "url": "https://seinwezen.net/index.php/geschiedenis/40-jaar-halve-overwegbomen"
+     "url": "https://seinwezen.net/index.php/geschiedenis/40-jaar-halve-overwegbomen",
+     "proof": {
+      "type": "Local history",
+      "node": "hb"
+     }
     }
    ],
    "log": [
@@ -8493,6 +8630,14 @@
      "credit": "Gouwenaar, 2011, via Wikimedia Commons, CC0",
      "source": "https://commons.wikimedia.org/wiki/File:Molen_de_Kaai_Sloten.jpg",
      "pins": []
+    },
+    {
+     "file": "sloten-de-kaai-20475547.jpg",
+     "caption": "Another photo from the same series, placed at this mill.",
+     "credit": "S.J. Bouma, Rijksdienst voor het Cultureel Erfgoed no. 20475547, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Molen_COLL.S.J.BOUMA,GR.VOOR_42_-_Unknown_-_20475547_-_RCE.jpg",
+     "title": "Same series",
+     "to": "nm"
     }
    ],
    "envelope": {
@@ -8581,11 +8726,19 @@
     },
     {
      "label": "History of the mill De Kaai",
-     "url": "https://nl.wikipedia.org/wiki/De_Kaai"
+     "url": "https://nl.wikipedia.org/wiki/De_Kaai",
+     "proof": {
+      "type": "Encyclopedia",
+      "node": "nm"
+     }
     },
     {
      "label": "The mill of Sloten near Amsterdam",
-     "url": "https://nl.wikipedia.org/wiki/Molen_van_Sloten"
+     "url": "https://nl.wikipedia.org/wiki/Molen_van_Sloten",
+     "proof": {
+      "type": "Encyclopedia",
+      "node": "am"
+     }
     }
    ],
    "log": [
@@ -8834,8 +8987,8 @@
     },
     {
      "file": "doesburg-gasthuisstraat-recent.jpg",
-     "caption": "A recent photo from the same spot, sent by the heritage agency with its answer. The brick house and the tall shop window on the right are still there. The yellow numbers were already on the picture.",
-     "credit": "Sent by the image bank of the Rijksdienst voor het Cultureel Erfgoed, December 2026, cropped",
+     "caption": "A recent photo from the same spot, sent by the heritage agency with its answer. The brick house and the tall shop window on the right are still there.",
+     "credit": "Sent by the image bank of the Rijksdienst voor het Cultureel Erfgoed, December 2026, cropped; three small yellow numbers removed",
      "source": "https://beeldbank.cultureelerfgoed.nl/",
      "pins": [
       {
@@ -8952,6 +9105,22 @@
      "credit": "Roger Veringmeier, 2020, via Wikimedia Commons, CC BY-SA 4.0",
      "source": "https://commons.wikimedia.org/wiki/File:Gasthuisstraat_met_links_de_Waag_en_op_de_achtergrond_de_Gasthuiskerk_Doesburg.jpg",
      "pins": []
+    },
+    {
+     "file": "doesburg-stadhuis-hof-gelria-1966.jpg",
+     "caption": "The neighbouring photo in the archive, 1966: the town hall and hotel Hof Gelria in Doesburg.",
+     "credit": "B. Rozendaal, 1966, Rijksdienst voor het Cultureel Erfgoed no. 20522378, CC BY-SA 4.0, cropped",
+     "source": "https://commons.wikimedia.org/wiki/File:Stadhuis_en_hotel_%22HOF_GELRIA%22_-_Unknown_-_20522378_-_RCE.jpg",
+     "title": "Hof Gelria, 1966",
+     "to": "nb"
+    },
+    {
+     "file": "doesburg-gasthuiskerk-2015.jpg",
+     "caption": "The Gasthuiskerk in Doesburg from the side, 2015.",
+     "credit": "Gouwenaar, 2015, Wikimedia Commons, CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:20150410_Gasthuiskerk_Doesburg.jpg",
+     "title": "Gasthuiskerk, 2015",
+     "to": "nm"
     }
    ],
    "envelope": {
@@ -9432,15 +9601,27 @@
     },
     {
      "label": "Schiedam - Hoek van Holland railway: electrified in 1935 with eight '35 trainsets",
-     "url": "https://nl.wikipedia.org/wiki/Spoorlijn_Schiedam_-_Hoek_van_Holland"
+     "url": "https://nl.wikipedia.org/wiki/Spoorlijn_Schiedam_-_Hoek_van_Holland",
+     "proof": {
+      "type": "Encyclopedia",
+      "node": "tr"
+     }
     },
     {
      "label": "List of windmills in Schiedam: the mill burnt down on 5 October 1944",
-     "url": "https://en.wikipedia.org/wiki/List_of_windmills_in_Schiedam"
+     "url": "https://en.wikipedia.org/wiki/List_of_windmills_in_Schiedam",
+     "proof": {
+      "type": "List",
+      "node": "nm"
+     }
     },
     {
      "label": "Vanished mills of the Netherlands (Cultural Heritage Agency, open data)",
-     "url": "https://data.overheid.nl/en/dataset/23987-verdwenen-molens"
+     "url": "https://data.overheid.nl/en/dataset/23987-verdwenen-molens",
+     "proof": {
+      "type": "Database",
+      "to": "nm"
+     }
     },
     {
      "label": "Topotijdreis (Kadaster): choose 1940 and Schiedam",
@@ -9448,7 +9629,11 @@
     },
     {
      "label": "The archive's own record today",
-     "url": "https://hetutrechtsarchief.nl/collectie/beeldmateriaal/catalogusnummer/160496"
+     "url": "https://hetutrechtsarchief.nl/collectie/beeldmateriaal/catalogusnummer/160496",
+     "proof": {
+      "type": "Archive record",
+      "node": "rv"
+     }
     }
    ],
    "log": [
@@ -9728,6 +9913,22 @@
        "label": "Where the photographer may have stood"
       }
      ]
+    },
+    {
+     "file": "visvliet-hilmahuister-1969.jpg",
+     "caption": "The mill in June 1969, without shutters in the sails.",
+     "credit": "Heydra, 1969, Rijksdienst voor het Cultureel Erfgoed no. 20242619, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Watermolen_Hilmahuistermolenpolder_-_Visvliet_-_20242619_-_RCE.jpg",
+     "title": "The mill, 1969",
+     "to": "nm"
+    },
+    {
+     "file": "visvliet-hilmahuister-2014-side.jpg",
+     "caption": "The mill in 2014: canal, window and door side by side.",
+     "credit": "Uberprutser, 2014, Wikimedia Commons, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Hilmahuistermolen,_Visvliet_4.jpg",
+     "title": "The mill, 2014",
+     "to": "nm"
     }
    ],
    "envelope": {
@@ -9815,15 +10016,27 @@
     },
     {
      "label": "Where the Wadloper trains ran from 1981 (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/D%C3%BCwag_Wadloper"
+     "url": "https://en.wikipedia.org/wiki/D%C3%BCwag_Wadloper",
+     "proof": {
+      "type": "Encyclopedia",
+      "node": "ln"
+     }
     },
     {
      "label": "History of the Hilmahuister mill, with the storm of 1972 and the restoration (IVN, PDF)",
-     "url": "https://ivn.nl/app/uploads/sites/124/2024/07/Poldermolen-de-Hilmahuister.pdf"
+     "url": "https://ivn.nl/app/uploads/sites/124/2024/07/Poldermolen-de-Hilmahuister.pdf",
+     "proof": {
+      "type": "Report",
+      "to": "nm"
+     }
     },
     {
      "label": "Interview with the miller: the mill is easy to see from the train and still has self-closing shutters (PDF, Dutch)",
-     "url": "https://groningermolens.nl/fileadmin/Molenfotos/user_upload/Interview_met_Marjan_Meijer.pdf"
+     "url": "https://groningermolens.nl/fileadmin/Molenfotos/user_upload/Interview_met_Marjan_Meijer.pdf",
+     "proof": {
+      "type": "Interview",
+      "to": "nm"
+     }
     },
     {
      "label": "The mill in 2010",
@@ -10475,15 +10688,27 @@
     },
     {
      "label": "Mill inventory: Het Fortuin",
-     "url": "https://www.molendatabase.nl/molens/ten-bruggencate-nr-01886-a"
+     "url": "https://www.molendatabase.nl/molens/ten-bruggencate-nr-01886-a",
+     "proof": {
+      "type": "Database",
+      "node": "mmill"
+     }
     },
     {
      "label": "Mill inventory: De Eendracht",
-     "url": "https://www.molendatabase.nl/molens/ten-bruggencate-nr-01886"
+     "url": "https://www.molendatabase.nl/molens/ten-bruggencate-nr-01886",
+     "proof": {
+      "type": "Database",
+      "node": "mmill"
+     }
     },
     {
      "label": "Tram line Middelharnis - Ouddorp (opened 1909)",
-     "url": "https://nl.wikipedia.org/wiki/Tramlijn_Middelharnis_-_Ouddorp"
+     "url": "https://nl.wikipedia.org/wiki/Tramlijn_Middelharnis_-_Ouddorp",
+     "proof": {
+      "type": "Encyclopedia",
+      "to": "myear"
+     }
     },
     {
      "label": "Local-history photo 37: Boezemweg toward the polder (1974 caption)",
@@ -10495,31 +10720,59 @@
     },
     {
      "label": "Local chronology 1795-1940 (1909 tram, 1912 Het Fortuin, 1915 polder mill, 1924 Boezemweg housing)",
-     "url": "https://www.geschiedenisvandirksland.com/geschiedenis/deel3.html"
+     "url": "https://www.geschiedenisvandirksland.com/geschiedenis/deel3.html",
+     "proof": {
+      "type": "Local history",
+      "to": "myear"
+     }
     },
     {
      "label": "Dirksland heritage description (RCE/MIP, scanned): polder mill of 1731 west of the village, cut down in 1915; De Eendracht 1846 on Vroonweg; a corn mill on Westhavendijk",
-     "url": "https://020apps.nl/mip/beschrijvingen/Dirksland.pdf"
+     "url": "https://020apps.nl/mip/beschrijvingen/Dirksland.pdf",
+     "proof": {
+      "type": "Report",
+      "to": "mmill"
+     }
     },
     {
      "label": "Eilanden-Nieuws, 1 Mar 1988: council votes to replace the Witte brug over the Boezem; 'double passage with finely laid brick arches'",
-     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19880301_005_ART_S001_CID001"
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19880301_005_ART_S001_CID001",
+     "proof": {
+      "type": "Newspaper",
+      "to": "mbridge"
+     }
     },
     {
      "label": "Eilanden-Nieuws, 5 Aug 1966: the Witte brug near the former tram station reopened after restoration",
-     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19660805_003_ART_S001_CID001"
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19660805_003_ART_S001_CID001",
+     "proof": {
+      "type": "Newspaper",
+      "to": "mbridge"
+     }
     },
     {
      "label": "Eilanden-Nieuws, 17 Mar 1989: the last days of the Boezem bridge (demolition for a dam)",
-     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19890317_002_ART_S001_CID001"
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19890317_002_ART_S001_CID001",
+     "proof": {
+      "type": "Newspaper",
+      "to": "mbridge"
+     }
     },
     {
      "label": "Eilanden-Nieuws, 21 Apr 2000: the stone bridge with two arches over the Boezem, the only one of its kind on the island",
-     "url": "https://zoeken.collectiezeeland.nl/issue/eni/2000-04-21/edition/null/page/19"
+     "url": "https://zoeken.collectiezeeland.nl/issue/eni/2000-04-21/edition/null/page/19",
+     "proof": {
+      "type": "Newspaper",
+      "to": "mbridge"
+     }
     },
     {
      "label": "Eilanden-Nieuws, 6 Apr 1990: tram station and Witte brug, the two landmarks at the village entrance for over 70 years",
-     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19900406_005_ART_S001_CID001"
+     "url": "https://www.digibron.nl/viewer/collectie/Digibron/id/Eilanden-Nieuws_19900406_005_ART_S001_CID001",
+     "proof": {
+      "type": "Newspaper",
+      "to": "mbridge"
+     }
     },
     {
      "label": "Streekarchief Goeree-Overflakkee: postcards and 1965 press photos of the bridge",
@@ -11114,7 +11367,11 @@
     },
     {
      "label": "The same photo in a book by E.L. van Olst, 1991, at the end of chapter 1 (DBNL)",
-     "url": "https://www.dbnl.org/tekst/olst003uilk02_01/olst003uilk02_01_0003.php"
+     "url": "https://www.dbnl.org/tekst/olst003uilk02_01/olst003uilk02_01_0003.php",
+     "proof": {
+      "type": "Book",
+      "to": "my"
+     }
     }
    ],
    "log": [
@@ -11476,11 +11733,19 @@
     },
     {
      "label": "The Gildehof in Doesburg, with photos of the shops",
-     "url": "https://achterhoek.nl/Gildehof-Doesburg"
+     "url": "https://achterhoek.nl/Gildehof-Doesburg",
+     "proof": {
+      "type": "Website",
+      "to": "."
+     }
     },
     {
      "label": "Café in the Gildehof, with its address on the Meipoortstraat",
-     "url": "https://gildecafedoesburg.nl/"
+     "url": "https://gildecafedoesburg.nl/",
+     "proof": {
+      "type": "Website",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -11602,19 +11867,35 @@
     },
     {
      "label": "Another photo of the same well (Pinterest)",
-     "url": "https://www.pinterest.com/pin/443323157046914438/"
+     "url": "https://www.pinterest.com/pin/443323157046914438/",
+     "proof": {
+      "type": "Photos",
+      "to": "."
+     }
     },
     {
      "label": "The well in a street panorama, May 2018 (Google Maps)",
-     "url": "https://www.google.com/maps/@52.0761624,6.1792592,3a,25y,313h,86t/data=!3m6!1e1!3m4!1sCIHM0ogKEICAgIDqi8n_owE!2e10!7i9608!8i4804"
+     "url": "https://www.google.com/maps/@52.0761624,6.1792592,3a,25y,313h,86t/data=!3m6!1e1!3m4!1sCIHM0ogKEICAgIDqi8n_owE!2e10!7i9608!8i4804",
+     "proof": {
+      "type": "Street panorama",
+      "to": "."
+     }
     },
     {
      "label": "The yard from the street in 2009 (Google Maps)",
-     "url": "https://www.google.com/maps/@52.0759551,6.1796393,3a,60y,290h,85t/data=!3m6!1e1!3m4!1sFMkqF2e_h_IDmvC7IGdQ5A!2e0!7i13312!8i6656"
+     "url": "https://www.google.com/maps/@52.0759551,6.1796393,3a,60y,290h,85t/data=!3m6!1e1!3m4!1sFMkqF2e_h_IDmvC7IGdQ5A!2e0!7i13312!8i6656",
+     "proof": {
+      "type": "Street panorama",
+      "to": "."
+     }
     },
     {
      "label": "Town permit of February 2018 that names the well (PDF, Dutch)",
-     "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2018-7291/currentItem"
+     "url": "https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2018-7291/currentItem",
+     "proof": {
+      "type": "Permit",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -11771,7 +12052,11 @@
     },
     {
      "label": "Ut Deevers Archief, local history of Wittelte",
-     "url": "http://www.dieversarchief.nl/bee-de-pompe-op-ut-plein-van-de-witteler-skoele/"
+     "url": "http://www.dieversarchief.nl/bee-de-pompe-op-ut-plein-van-de-witteler-skoele/",
+     "proof": {
+      "type": "Local history",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -12003,6 +12288,14 @@
        "label": "Brick gable, no wood and no finial"
       }
      ]
+    },
+    {
+     "file": "neeritter-driessensstraat-27-1970.jpg",
+     "caption": "Driessensstraat 27 in Neeritter, August 1970: a brick farmhouse, not the wooden house of the mystery photo.",
+     "credit": "L. Tangel, 1970, Rijksdienst voor het Cultureel Erfgoed no. 20163491, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Neeritter_-_20163491_-_RCE.jpg",
+     "title": "Neeritter, 1970",
+     "to": "out"
     }
    ],
    "envelope": {
@@ -12700,7 +12993,11 @@
     },
     {
      "label": "Ghent inventory entry (rejected)",
-     "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/20108"
+     "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/20108",
+     "proof": {
+      "type": "Database",
+      "node": "out"
+     }
     }
    ],
    "log": [
@@ -13053,31 +13350,59 @@
     },
     {
      "label": "How the Wilhelminakanaal was built (Wikipedia)",
-     "url": "https://nl.wikipedia.org/wiki/Ontstaansgeschiedenis_van_het_Wilhelminakanaal"
+     "url": "https://nl.wikipedia.org/wiki/Ontstaansgeschiedenis_van_het_Wilhelminakanaal",
+     "proof": {
+      "type": "Encyclopedia",
+      "to": "nm"
+     }
     },
     {
      "label": "Postcard of the loading place at Oosterhout, in use from 1912 (Tijdmachine Oosterhout)",
-     "url": "https://www.tijdmachineoosterhout.nl/detailview.aspx?id=6033"
+     "url": "https://www.tijdmachineoosterhout.nl/detailview.aspx?id=6033",
+     "proof": {
+      "type": "Postcard",
+      "node": "pc"
+     }
     },
     {
      "label": "Report on the bridges of the canal, 2017 (Rijkswaterstaat, PDF)",
-     "url": "https://open.rijkswaterstaat.nl/publish/pages/37995/2017-11-27_rapport_wilhelminak_markk_amertak_klein.pdf"
+     "url": "https://open.rijkswaterstaat.nl/publish/pages/37995/2017-11-27_rapport_wilhelminak_markk_amertak_klein.pdf",
+     "proof": {
+      "type": "Report",
+      "to": "nm"
+     }
     },
     {
      "label": "Yearbook De Oranjeboom, 1997: the harbour of Oosterhout (PDF)",
-     "url": "https://deoranjeboom.nl/wp-content/uploads/2015/02/Jb-50-1997-04.pdf"
+     "url": "https://deoranjeboom.nl/wp-content/uploads/2015/02/Jb-50-1997-04.pdf",
+     "proof": {
+      "type": "Book",
+      "to": "nm"
+     }
     },
     {
      "label": "Postcard of the Oosterhout arch (Brabant-Collectie)",
-     "url": "https://erfgoedbrabantverhalen.nl/erfgoedcollecties/?diw-id=brabantcloud_brabant-collectie-prent_715299"
+     "url": "https://erfgoedbrabantverhalen.nl/erfgoedcollecties/?diw-id=brabantcloud_brabant-collectie-prent_715299",
+     "proof": {
+      "type": "Postcard",
+      "node": "p2"
+     }
     },
     {
      "label": "How the canal came to Oirschot (Oirschots Heem, PDF)",
-     "url": "https://www.oirschotsheem.nl/pages/Wilhelminakanaal.pdf"
+     "url": "https://www.oirschotsheem.nl/pages/Wilhelminakanaal.pdf",
+     "proof": {
+      "type": "Local history",
+      "to": "r3"
+     }
     },
     {
      "label": "Postcard of the Oirschot arch, about 1925 (Heemkundekring De Heerlijkheid Oirschot)",
-     "url": "https://n2t.net/ark:86192/c47bb55a-8232-11e5-a0ac-733afd8e5c91"
+     "url": "https://n2t.net/ark:86192/c47bb55a-8232-11e5-a0ac-733afd8e5c91",
+     "proof": {
+      "type": "Postcard",
+      "node": "r3"
+     }
     }
    ],
    "log": [
@@ -14155,19 +14480,35 @@
     },
     {
      "label": "Kerkenveld on Wikipedia (old name Kerkenbovenveen)",
-     "url": "https://nl.wikipedia.org/wiki/Kerkenveld"
+     "url": "https://nl.wikipedia.org/wiki/Kerkenveld",
+     "proof": {
+      "type": "Encyclopedia",
+      "node": "name"
+     }
     },
     {
      "label": "Reliwiki: Kerkenveld (altered 1912)",
-     "url": "https://reliwiki.nl/index.php?title=Kerkenveld,_Jan_Haarstraat_36_-_Bethel"
+     "url": "https://reliwiki.nl/index.php?title=Kerkenveld,_Jan_Haarstraat_36_-_Bethel",
+     "proof": {
+      "type": "Database",
+      "to": "gable"
+     }
     },
     {
      "label": "Drenthe@ErfgoedCMS: Kerkenveld",
-     "url": "https://drenthe.erfgoedcms.nl/lemma/kerkenveld"
+     "url": "https://drenthe.erfgoedcms.nl/lemma/kerkenveld",
+     "proof": {
+      "type": "Database",
+      "node": "name"
+     }
     },
     {
      "label": "Orgels in Drenthe: 1930s photo of the chapel and dwelling",
-     "url": "https://orgelsindrenthe.nl/nederlands/kerkenveld.html"
+     "url": "https://orgelsindrenthe.nl/nederlands/kerkenveld.html",
+     "proof": {
+      "type": "Photos",
+      "to": "old"
+     }
     },
     {
      "label": "Village website Alteveer-Kerkenveld (old name, 1900 founding, 1912 enlargement; probably the same source as the book caption, so not independent)",
@@ -14175,7 +14516,11 @@
     },
     {
      "label": "Drents Archief beeldbank: Kerkenveld (BETHEL front, same turret; 1945 onward)",
-     "url": "https://www.drentsarchief.nl/onderzoeken/beeldbank?q=Kerkenveld"
+     "url": "https://www.drentsarchief.nl/onderzoeken/beeldbank?q=Kerkenveld",
+     "proof": {
+      "type": "Archive photos",
+      "to": "old"
+     }
     }
    ],
    "log": [

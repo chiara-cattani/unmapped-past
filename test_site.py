@@ -3,6 +3,7 @@ import json
 import re
 import tempfile
 import unittest
+import urllib.parse
 from pathlib import Path
 
 import build_site
@@ -118,12 +119,12 @@ class BuildTests(unittest.TestCase):
 
     def test_every_case_has_an_evidence_board_with_valid_links(self):
         for c in DATA["cases"]:
-            b = c.get("board") or build_site.auto_board(c)
+            b = build_site.full_board(c)
             ids = {n["id"] for n in b["nodes"]}
             files = {im["file"] for im in c["images"]}
             self.assertEqual(len(ids), len(b["nodes"]), c["id"])
             for n in b["nodes"]:
-                self.assertIn(n["kind"], ("photo", "note", "missing", "ruled"))
+                self.assertIn(n["kind"], ("photo", "note", "missing", "ruled", "paper"))
                 self.assertIn(n["state"], ("known", "likely", "missing"))
                 self.assertTrue(0 <= n["x"] <= 100 and 0 <= n["y"] <= 100, f"{c['id']} {n['id']}")
                 if n["kind"] == "photo":
@@ -140,6 +141,20 @@ class BuildTests(unittest.TestCase):
             text = (self.out / f"{c['slug']}.html").read_text(encoding="utf-8")
             self.assertIn("The Evidence Board", text)
             self.assertEqual(text.count('class="string '), len(b["links"]) + 3, c["id"])  # +3 legend strokes
+
+    def test_every_source_is_a_visible_proof(self):
+        """A source is shown as a picture, or as written proof on the board and among the exhibits."""
+        general = {"https://reliwiki.nl", "https://www.molendatabase.nl"}   # search sites, no proof of a place
+        norm = lambda s: urllib.parse.unquote(s).rstrip("/")
+        for c in DATA["cases"]:
+            pictures = {norm(im["source"]) for im in c["images"]} | {norm(c["forum"])}
+            on_board = {u for n in build_site.full_board(c)["nodes"] for u in n.get("urls", [])}
+            papers = build_site.papers_html(c)
+            for e in c["evidence"]:
+                if norm(e["url"]) in pictures or norm(e["url"]) in general:
+                    continue
+                self.assertIn(e["url"], on_board, f"{c['id']}: source not on the board")
+                self.assertIn(build_site.E(e["url"]), papers, c["id"])
 
     def test_assets_are_versioned_and_strings_never_render_black(self):
         text = (self.out / "index.html").read_text(encoding="utf-8")

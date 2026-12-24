@@ -63,6 +63,12 @@ h3{margin:.2em 0;font-weight:normal;font-size:20px}
 /* exhibits */
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:30px;margin-top:16px}
 .polaroid{margin:0;background:#fbf6e8;padding:12px 12px 14px;color:var(--ink);transform:rotate(var(--tilt));box-shadow:0 8px 18px #0008;position:relative}
+.papers-h{margin:34px 0 0}
+.papers{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:14px}
+.paper{background:#f4f0e6;color:var(--ink);border-top:5px double #3a3226;padding:12px 14px 14px;box-shadow:0 6px 14px #0007}
+.paper h3{margin:0 0 6px;font:bold 12px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblood)}
+.paper p{margin:0 0 8px;font:15px/1.45 Georgia,serif;overflow-wrap:anywhere}
+.paper a{color:var(--oxblood);font-size:14px}
 .polaroid::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:20px;margin-left:-35px;background:#d2b36aa8;transform:rotate(2deg)}
 .polaroid:hover{transform:rotate(0) scale(1.01);z-index:2}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
@@ -187,6 +193,9 @@ repeating-radial-gradient(circle at 37% 61%,#0000 0,#0000 3px,#0000000d 3px,#000
 .bnode.ruled p{text-decoration:line-through;text-decoration-color:#b3342b88}
 .bnode.missing{background:#f1e6c9d9;border:3px dashed #8e2c25}
 .bnode.missing h4::before{content:"? ";font-size:15px}
+.bnode.paper{padding:14px 11px 10px;background:#f4f0e6 linear-gradient(#0000 0 96%,#0001);font:12.5px/1.4 Georgia,serif;border-top:5px double #3a3226}
+.bnode.paper p{margin:0;font:12.5px/1.4 Georgia,serif;overflow-wrap:anywhere}
+.nsrc{font:600 11px system-ui,sans-serif;color:var(--oxblood);white-space:nowrap}
 @media(max-width:600px){.corkwrap{border-width:5px}}
 
 /* index: folders pinned on cork */
