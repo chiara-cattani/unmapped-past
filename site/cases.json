@@ -8824,6 +8824,44 @@
        "x": 17,
        "y": 31,
        "label": "Tall house with three windows upstairs"
+      },
+      {
+       "x": 80,
+       "y": 55,
+       "label": "Tall shop window and dark brick corner house"
+      }
+     ]
+    },
+    {
+     "file": "doesburg-gasthuisstraat-recent.jpg",
+     "caption": "A recent photo from the same spot, sent by the heritage agency with its answer. The brick house and the tall shop window on the right are still there. The yellow numbers were already on the picture.",
+     "credit": "Sent by the image bank of the Rijksdienst voor het Cultureel Erfgoed, December 2026, cropped",
+     "source": "https://beeldbank.cultureelerfgoed.nl/",
+     "pins": [
+      {
+       "x": 46.5,
+       "y": 39,
+       "label": "Two narrow belfry openings"
+      },
+      {
+       "x": 42,
+       "y": 50,
+       "label": "Church gable left of the tower"
+      },
+      {
+       "x": 53,
+       "y": 67,
+       "label": "House with a dormer at the end of the street"
+      },
+      {
+       "x": 18,
+       "y": 34,
+       "label": "Tall house with three windows upstairs"
+      },
+      {
+       "x": 71,
+       "y": 60,
+       "label": "Tall shop window and dark brick corner house"
       }
      ]
     },
@@ -8975,7 +9013,7 @@
     },
     {
      "title": "The last house",
-     "text": "The heritage agency solved what we could not: the brick house on the right should be the one on the corner with the Kerkstraat. Today there is a shop in it."
+     "text": "The heritage agency solved what we could not: the brick house on the right should be the one on the corner with the Kerkstraat. Today there is a shop in it. The agency also sent a recent photo from the same spot, and the house, the shop window and the tower line up."
     }
    ],
    "rejected": [
@@ -9109,6 +9147,16 @@
       "x": 50,
       "y": 74,
       "w": 24
+     },
+     {
+      "id": "d",
+      "kind": "photo",
+      "x": 84,
+      "y": 63,
+      "w": 21,
+      "state": "known",
+      "image": "doesburg-gasthuisstraat-recent.jpg",
+      "title": "Doesburg, today"
      }
     ],
     "links": [
@@ -9164,6 +9212,12 @@
       "a": "c",
       "b": "nm",
       "label": "same tower",
+      "style": "solid"
+     },
+     {
+      "a": "nm",
+      "b": "d",
+      "label": "",
       "style": "solid"
      }
     ]
@@ -13969,6 +14023,39 @@
        "label": "Dwelling: gabled dormer and shuttered windows"
       }
      ]
+    },
+    {
+     "file": "kerkenveld-chapel-bethel.jpg",
+     "caption": "The photo that the keeper of the local digital archive sent us. 'Kerkenveld, Kerk en Pastorie' (church and parsonage) is written on it. It shows the chapel after it was enlarged in 1912. The house beside it matches the mystery card.",
+     "credit": "Sent by Digitaal Alteveer en Kerkenveld, December 2026, photographer unknown",
+     "source": "https://alteveerkerkenveld.nl/wat-is-geweest/nederlandse-hervormde-kerk-van-kerkenveld/",
+     "pins": [
+      {
+       "x": 49.8,
+       "y": 24,
+       "label": "Open belfry turret with spire"
+      },
+      {
+       "x": 51,
+       "y": 54,
+       "label": "Another front: rectangular windows and the word BETHEL"
+      },
+      {
+       "x": 20,
+       "y": 63,
+       "label": "Tall arched windows along the side"
+      },
+      {
+       "x": 77.5,
+       "y": 46,
+       "label": "Dwelling: gabled dormer and shuttered windows"
+      },
+      {
+       "x": 12,
+       "y": 96,
+       "label": "The village name, written on the photo"
+      }
+     ]
     }
    ],
    "envelope": {
@@ -14162,13 +14249,13 @@
      },
      {
       "id": "old",
-      "kind": "note",
+      "kind": "photo",
       "x": 50,
-      "y": 40,
+      "y": 36,
       "w": 22,
-      "state": "likely",
-      "title": "1930s photo in a local-history book",
-      "text": "Same belfry turret, same dwelling on the right, same row of tall windows."
+      "state": "known",
+      "title": "KERKENVELD, 1930s",
+      "image": "kerkenveld-chapel-bethel.jpg"
      },
      {
       "id": "gable",
@@ -14194,7 +14281,7 @@
       "id": "h209",
       "kind": "missing",
       "x": 50,
-      "y": 64,
+      "y": 72,
       "w": 18,
       "state": "missing",
       "title": "'H209 BIJ BERRY'?",
