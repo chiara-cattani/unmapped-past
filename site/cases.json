@@ -11609,8 +11609,8 @@
    "slug": "jmel-0079-green-pump",
    "title": "The Green Pump with the Arrow",
    "place": "Gildehof, Doesburg, Gelderland",
-   "status": "strong-candidate",
-   "status_note": "Strong candidate, not confirmed. The arrow, the shops and the map all lead to one courtyard, but the heritage agency could not verify the exact spot of the pump. The case stays open.",
+   "status": "confirmed",
+   "status_note": "Solved. The heritage agency has taken over our finding.",
    "forum": "https://beeldbank.cultureelerfgoed.nl/rce-mediabank/detail/a3b0bc98-3c9f-6a4a-1a7b-8745f1db9961",
    "source_label": "Original photo record (heritage agency image bank)",
    "summary": "A green wooden pump against a brick pillar, photographed in 2009. The heritage agency knows that it is in Doesburg, but asks where exactly. A small sign on the pump gives it away.",
@@ -11687,7 +11687,7 @@
    ],
    "envelope": {
     "where": {
-     "state": "likely",
+     "state": "known",
      "answer": "The courtyard Gildehof, behind the Meipoortstraat in Doesburg"
     },
     "what": {
@@ -11716,11 +11716,15 @@
     {
      "title": "Compare the shops",
      "text": "Recent photos of the Gildehof show the same grey tiles, dark posts, cream walls and small panes. We link to them because they are not free to copy."
+    },
+    {
+     "title": "The agency looks again",
+     "text": "A colleague at the heritage agency followed our clues and searched for photos taken inside the courtyard. One of them shows the shops behind the pump, with the same small dormers with bird holes on the roof. That settled it for the agency."
     }
    ],
    "rejected": [],
    "open": [
-    "A labelled photo of the pump itself.",
+    "Where exactly in the courtyard does the pump stand?",
     "Is the pump still there?"
    ],
    "hints": [
@@ -11746,6 +11750,14 @@
       "type": "Website",
       "to": "."
      }
+    },
+    {
+     "label": "Photo of the shops in the Gildehof (Bezoek Doesburg on Facebook)",
+     "url": "https://www.facebook.com/bezoekdoesburg/posts/in-het-doesburgse-gildehof-kun-je-heerlijk-rondsnuffelen-tussen-oa-antiek-brocan/2331530900421320/",
+     "proof": {
+      "type": "Website",
+      "to": "."
+     }
     }
    ],
    "log": [
@@ -11756,6 +11768,10 @@
     {
      "date": "2026-12-24",
      "text": "The heritage agency could not verify the exact spot. The case stays open."
+    },
+    {
+     "date": "2026-12-28",
+     "text": "The heritage agency recognises the shops behind the pump on a photo of the courtyard and takes over the Gildehof. Case solved."
     }
    ],
    "map": {
@@ -11767,8 +11783,18 @@
      "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
      "date": "2026-12-24",
      "text": "I have adopted all your suggestions, except the pump in Doesburg. I could not work out its exact spot. So as far as I am concerned, that one stays open!"
+    },
+    {
+     "from": "Image bank of the Rijksdienst voor het Cultureel Erfgoed",
+     "date": "2026-12-28",
+     "text": "For me it is now clear that the pump we were looking for can be found on this square, and I am going to change this."
     }
-   ]
+   ],
+   "no_streetview": true,
+   "reviewed_by": {
+    "date": "2026-12-28",
+    "text": "On 28 December 2026 the Rijksdienst voor het Cultureel Erfgoed (the heritage agency), which keeps this photo, confirmed that the pump is in the Gildehof in Doesburg."
+   }
   },
   {
    "id": "JMel-0047",

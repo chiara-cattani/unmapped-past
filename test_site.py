@@ -208,8 +208,10 @@ class BuildTests(unittest.TestCase):
     def test_solved_cases_link_to_the_place_today(self):
         for c in DATA["cases"]:
             text = (self.out / f"{c['slug']}.html").read_text(encoding="utf-8")
-            self.assertEqual("map_action=pano" in text, c["status"] == "confirmed", c["id"])
-            if c["status"] == "confirmed":
+            # "no_streetview": Street View does not reach the place (a courtyard, for example).
+            expected = c["status"] == "confirmed" and not c.get("no_streetview")
+            self.assertEqual("map_action=pano" in text, expected, c["id"])
+            if expected:
                 s = c["streetview"]
                 self.assertLess(abs(s["lat"] - c["map"]["lat"]) + abs(s["lon"] - c["map"]["lon"]), 0.002, c["id"])
 
